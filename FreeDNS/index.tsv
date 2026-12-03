@@ -1,0 +1,624 @@
+depth	status	content_type	size_or_server	url	found_in
+2	skipped			http://domainr.com	https://freedns.afraid.org/resources/
+2	skipped			http://en.wikipedia.org/wiki/SHA-1	https://freedns.afraid.org/news/
+3	200	text/html	nginx	http://freedns.afraid.org/	http://freedns.afraid.org/domain/registry/
+3	200	text/html	nginx	http://freedns.afraid.org/about-us/	http://freedns.afraid.org/domain/registry/
+2	200	text/html	nginx	http://freedns.afraid.org/api/	https://freedns.afraid.org/news/
+3	200	text/html	nginx	http://freedns.afraid.org/contact/	http://freedns.afraid.org/domain/registry/
+3	200	text/html	nginx	http://freedns.afraid.org/domain/	http://freedns.afraid.org/domain/registry/
+3	200	text/html	nginx	http://freedns.afraid.org/domain/dnstrace.php	http://freedns.afraid.org/domain/registry/
+2	200	text/html	nginx	http://freedns.afraid.org/domain/registry/	https://freedns.afraid.org/faq/
+3	200	text/html	nginx	http://freedns.afraid.org/domain/registry/?sort=1&q=	http://freedns.afraid.org/domain/registry/
+3	200	text/html	nginx	http://freedns.afraid.org/domain/registry/?sort=2&q=	http://freedns.afraid.org/domain/registry/
+3	200	text/html	nginx	http://freedns.afraid.org/domain/registry/?sort=3&q=	http://freedns.afraid.org/domain/registry/
+3	200	text/html	nginx	http://freedns.afraid.org/domain/registry/?sort=4&q=	http://freedns.afraid.org/domain/registry/
+3	200	text/html	nginx	http://freedns.afraid.org/dynamic/	http://freedns.afraid.org/domain/registry/
+3	200	text/html	nginx	http://freedns.afraid.org/faq/	http://freedns.afraid.org/domain/registry/
+4	200	text/html	nginx	http://freedns.afraid.org/faq/#1	http://freedns.afraid.org/faq/
+4	200	text/html	nginx	http://freedns.afraid.org/faq/#10	http://freedns.afraid.org/faq/
+4	200	text/html	nginx	http://freedns.afraid.org/faq/#11	http://freedns.afraid.org/faq/
+4	200	text/html	nginx	http://freedns.afraid.org/faq/#12	http://freedns.afraid.org/faq/
+4	200	text/html	nginx	http://freedns.afraid.org/faq/#13	http://freedns.afraid.org/faq/
+4	200	text/html	nginx	http://freedns.afraid.org/faq/#14	http://freedns.afraid.org/faq/
+4	200	text/html	nginx	http://freedns.afraid.org/faq/#15	http://freedns.afraid.org/faq/
+4	200	text/html	nginx	http://freedns.afraid.org/faq/#16	http://freedns.afraid.org/faq/
+4	200	text/html	nginx	http://freedns.afraid.org/faq/#17	http://freedns.afraid.org/faq/
+4	200	text/html	nginx	http://freedns.afraid.org/faq/#2	http://freedns.afraid.org/faq/
+4	200	text/html	nginx	http://freedns.afraid.org/faq/#3	http://freedns.afraid.org/faq/
+4	200	text/html	nginx	http://freedns.afraid.org/faq/#4	http://freedns.afraid.org/faq/
+4	200	text/html	nginx	http://freedns.afraid.org/faq/#5	http://freedns.afraid.org/faq/
+4	200	text/html	nginx	http://freedns.afraid.org/faq/#6	http://freedns.afraid.org/faq/
+4	200	text/html	nginx	http://freedns.afraid.org/faq/#7	http://freedns.afraid.org/faq/
+4	200	text/html	nginx	http://freedns.afraid.org/faq/#8	http://freedns.afraid.org/faq/
+4	200	text/html	nginx	http://freedns.afraid.org/faq/#9	http://freedns.afraid.org/faq/
+3	404	text/html	nginx	http://freedns.afraid.org/forums/	http://freedns.afraid.org/domain/registry/
+3	200	text/html	nginx	http://freedns.afraid.org/guide/dd-wrt/	http://freedns.afraid.org/domain/registry/
+3	206	image/gif	bytes 0-1023/1443 nginx	http://freedns.afraid.org/images/exclaim.gif	http://freedns.afraid.org/domain/registry/
+3	206	image/gif	bytes 0-587/588 nginx	http://freedns.afraid.org/images/exclamation_yellow_tri_mini.gif	http://freedns.afraid.org/domain/registry/
+3	206	image/gif	bytes 0-1023/7203 nginx	http://freedns.afraid.org/images/powerani.gif	http://freedns.afraid.org/domain/registry/
+3	200	application/javascript	1137 nginx	http://freedns.afraid.org/include/fp1.js	http://freedns.afraid.org/premium/
+3	200	application/javascript	163 nginx	http://freedns.afraid.org/include/script1.js	http://freedns.afraid.org/signup/
+3	200	application/javascript	161 nginx	http://freedns.afraid.org/include/script2.js	http://freedns.afraid.org/signup/
+3	200	application/javascript	4611 nginx	http://freedns.afraid.org/include/script3.js	http://freedns.afraid.org/signup/
+3	200	text/html	nginx	http://freedns.afraid.org/logout/	http://freedns.afraid.org/domain/registry/
+3	200	text/html	nginx	http://freedns.afraid.org/menu/	http://freedns.afraid.org/domain/registry/
+3	200	text/html	nginx	http://freedns.afraid.org/news/	http://freedns.afraid.org/domain/registry/
+2	200	text/html	nginx	http://freedns.afraid.org/premium/	https://freedns.afraid.org/news/
+3	200	text/html	nginx	http://freedns.afraid.org/profile/	http://freedns.afraid.org/domain/registry/
+3	200	text/html	nginx	http://freedns.afraid.org/redirect/	http://freedns.afraid.org/domain/registry/
+3	200	text/html	nginx	http://freedns.afraid.org/resources/	http://freedns.afraid.org/domain/registry/
+3	200	text/html	nginx	http://freedns.afraid.org/reverse/	http://freedns.afraid.org/domain/registry/
+2	200	text/html	nginx	http://freedns.afraid.org/safety/	https://freedns.afraid.org/news/
+2	200	application/octet-stream	2031 nginx	http://freedns.afraid.org/scripts/lastip.phps	https://freedns.afraid.org/news/
+3	200	text/html	nginx	http://freedns.afraid.org/secondary/	http://freedns.afraid.org/domain/registry/
+3	200	image/png	nginx	http://freedns.afraid.org/securimage/securimage_show.php	http://freedns.afraid.org/signup/
+2	200	text/html	nginx	http://freedns.afraid.org/signup/	https://freedns.afraid.org/news/
+3	200	text/html	nginx	http://freedns.afraid.org/signup/?step=2	http://freedns.afraid.org/signup/
+4	200	text/html	nginx	http://freedns.afraid.org/signup/?step=2#	http://freedns.afraid.org/signup/?step=2
+3	200	text/html	nginx	http://freedns.afraid.org/signup/#	http://freedns.afraid.org/signup/
+3	200	text/html	nginx	http://freedns.afraid.org/signup/aup/	http://freedns.afraid.org/domain/registry/
+3	200	text/html	nginx	http://freedns.afraid.org/stats/	http://freedns.afraid.org/domain/registry/
+3	200	text/html	nginx	http://freedns.afraid.org/stats/?action=json	https://freedns.afraid.org/stats/main.js
+4	200	application/javascript	126781 nginx	http://freedns.afraid.org/stats/d3.v2.min.js	http://freedns.afraid.org/stats/
+4	200	application/javascript	2728 nginx	http://freedns.afraid.org/stats/main.js	http://freedns.afraid.org/stats/
+5	200	application/json	nginx	http://freedns.afraid.org/stats/stats.json	http://freedns.afraid.org/stats/main.js
+3	200	text/html	nginx	http://freedns.afraid.org/subdomain/	http://freedns.afraid.org/domain/registry/
+3	skipped			http://itmanagement.earthweb.com/secu/article.php/3349921	http://freedns.afraid.org/safety/
+3	skipped			http://pages.ebay.com/ebay%5Ftoolbar/	http://freedns.afraid.org/safety/
+3	skipped			http://pages.ebay.com/education/spooftutorial/index.html	http://freedns.afraid.org/safety/
+2	skipped			http://security.e-matters.de/advisories/012002.html	https://freedns.afraid.org/news/
+3	skipped			http://spamarrest.com/affl?397114	http://freedns.afraid.org/safety/
+2	skipped			http://virusscan.jotti.org/	https://freedns.afraid.org/resources/
+3	skipped			http://www.0000000000000000000000.com/	https://freedns.afraid.org/domain/registry/?sort=1&q=
+3	skipped			http://www.0000004.xyz/	https://freedns.afraid.org/domain/registry/?sort=1&q=
+3	skipped			http://www.00010010.org/	https://freedns.afraid.org/domain/registry/?sort=1&q=
+3	skipped			http://www.0001124.xyz/	https://freedns.afraid.org/domain/registry/?sort=1&q=
+3	skipped			http://www.001-lab.space/	https://freedns.afraid.org/domain/registry/?sort=1&q=
+3	skipped			http://www.00z.us/	https://freedns.afraid.org/domain/registry/?sort=1&q=
+3	skipped			http://www.01010101.xyz/	https://freedns.afraid.org/domain/registry/?sort=1&q=
+3	skipped			http://www.010939.xyz/	https://freedns.afraid.org/domain/registry/?sort=1&q=
+3	skipped			http://www.01sw.net/	https://freedns.afraid.org/domain/registry/?sort=1&q=
+3	skipped			http://www.02ipo.com/	https://freedns.afraid.org/domain/registry/?sort=1&q=
+3	skipped			http://www.051390.xyz/	https://freedns.afraid.org/domain/registry/?sort=1&q=
+3	skipped			http://www.0696969.xyz/	https://freedns.afraid.org/domain/registry/?sort=1&q=
+3	skipped			http://www.0fg.co/	https://freedns.afraid.org/domain/registry/?sort=1&q=
+3	skipped			http://www.0hop.com/	https://freedns.afraid.org/domain/registry/?sort=1&q=
+3	skipped			http://www.0lsons.com/	https://freedns.afraid.org/domain/registry/?sort=1&q=
+3	skipped			http://www.0o1.es/	https://freedns.afraid.org/domain/registry/?sort=1&q=
+3	skipped			http://www.0psi.net/	https://freedns.afraid.org/domain/registry/?sort=1&q=
+3	skipped			http://www.0psilab.com/	https://freedns.afraid.org/domain/registry/?sort=1&q=
+3	skipped			http://www.0rganize1nfo.eu/	https://freedns.afraid.org/domain/registry/?sort=1&q=
+2	skipped			http://www.0x.no/	https://freedns.afraid.org/domain/registry/
+3	skipped			http://www.0x00000001.de/	https://freedns.afraid.org/domain/registry/?sort=1&q=
+3	skipped			http://www.0x0a.ru/	https://freedns.afraid.org/domain/registry/?sort=1&q=
+3	skipped			http://www.0x35a4e4f5.cc/	https://freedns.afraid.org/domain/registry/?sort=1&q=
+3	skipped			http://www.0x55.me/	https://freedns.afraid.org/domain/registry/?sort=1&q=
+3	skipped			http://www.0xdeadbeef.info/	https://freedns.afraid.org/domain/registry/?sort=1&q=
+3	skipped			http://www.0xe4.ru/	https://freedns.afraid.org/domain/registry/?sort=1&q=
+3	skipped			http://www.0xee.eu/	https://freedns.afraid.org/domain/registry/?sort=1&q=
+3	skipped			http://www.100-p.ru/	https://freedns.afraid.org/domain/registry/?sort=1&q=
+3	skipped			http://www.100003.xyz/	https://freedns.afraid.org/domain/registry/?sort=1&q=
+3	skipped			http://www.1000doors.com/	https://freedns.afraid.org/domain/registry/?sort=1&q=
+3	skipped			http://www.1000pizzas.com/	https://freedns.afraid.org/domain/registry/?sort=1&q=
+3	skipped			http://www.1000views.com/	https://freedns.afraid.org/domain/registry/?sort=1&q=
+3	skipped			http://www.100baek.ru/	https://freedns.afraid.org/domain/registry/?sort=1&q=
+3	skipped			http://www.100dessins.ca/	https://freedns.afraid.org/domain/registry/?sort=1&q=
+3	skipped			http://www.100mountain.com/	https://freedns.afraid.org/domain/registry/?sort=1&q=
+3	skipped			http://www.100pilot.ru/	https://freedns.afraid.org/domain/registry/?sort=1&q=
+3	skipped			http://www.100secretsforlife.com/	https://freedns.afraid.org/domain/registry/?sort=1&q=
+3	skipped			http://www.100secretsforselling.com/	https://freedns.afraid.org/domain/registry/?sort=1&q=
+3	skipped			http://www.104lr.xyz/	https://freedns.afraid.org/domain/registry/?sort=1&q=
+3	skipped			http://www.10bucksandchange.com/	https://freedns.afraid.org/domain/registry/?sort=1&q=
+3	skipped			http://www.113spacial.com/	https://freedns.afraid.org/domain/registry/?sort=1&q=
+3	skipped			http://www.11442424.xyz/	https://freedns.afraid.org/domain/registry/?sort=1&q=
+3	skipped			http://www.116610.xyz/	https://freedns.afraid.org/domain/registry/?sort=1&q=
+3	skipped			http://www.118iranian.com/	https://freedns.afraid.org/domain/registry/?sort=1&q=
+3	skipped			http://www.11thcircle.com/	https://freedns.afraid.org/domain/registry/?sort=1&q=
+3	skipped			http://www.120buntu.eu/	https://freedns.afraid.org/domain/registry/?sort=1&q=
+2	skipped			http://www.120v.ac/	https://freedns.afraid.org/domain/registry/
+3	skipped			http://www.12316.io/	https://freedns.afraid.org/domain/registry/?sort=1&q=
+3	skipped			http://www.123voip.com/	https://freedns.afraid.org/domain/registry/?sort=1&q=
+3	skipped			http://www.124488.xyz/	https://freedns.afraid.org/domain/registry/?sort=1&q=
+3	skipped			http://www.124489.xyz/	https://freedns.afraid.org/domain/registry/?sort=1&q=
+3	skipped			http://www.127broadband.net/	https://freedns.afraid.org/domain/registry/?sort=1&q=
+2	skipped			http://www.1337.cx/	https://freedns.afraid.org/domain/registry/
+3	skipped			http://www.1337.moe/	https://freedns.afraid.org/domain/registry/?sort=1&q=
+3	skipped			http://www.13h.tw/	https://freedns.afraid.org/domain/registry/?sort=1&q=
+3	skipped			http://www.1419.ro/	https://freedns.afraid.org/domain/registry/?sort=1&q=
+3	skipped			http://www.14east.co.uk/	https://freedns.afraid.org/domain/registry/?sort=1&q=
+3	skipped			http://www.14khawaii.com/	https://freedns.afraid.org/domain/registry/?sort=1&q=
+3	skipped			http://www.152824.xyz/	https://freedns.afraid.org/domain/registry/?sort=1&q=
+3	skipped			http://www.16mm.ro/	https://freedns.afraid.org/domain/registry/?sort=1&q=
+3	skipped			http://www.1776arms.com/	https://freedns.afraid.org/domain/registry/?sort=1&q=
+3	skipped			http://www.18yytermination.com/	https://freedns.afraid.org/domain/registry/?sort=1&q=
+3	skipped			http://www.1904281.xyz/	https://freedns.afraid.org/domain/registry/?sort=1&q=
+3	skipped			http://www.193edgemontscouts.ca/	https://freedns.afraid.org/domain/registry/?sort=1&q=
+3	skipped			http://www.19970627.xyz/	https://freedns.afraid.org/domain/registry/?sort=1&q=
+3	skipped			http://www.1ax.us/	https://freedns.afraid.org/domain/registry/?sort=1&q=
+3	skipped			http://www.1buy.ir/	https://freedns.afraid.org/domain/registry/?sort=1&q=
+3	skipped			http://www.1call.space/	https://freedns.afraid.org/domain/registry/?sort=1&q=
+3	skipped			http://www.1copa.com/	https://freedns.afraid.org/domain/registry/?sort=1&q=
+3	skipped			http://www.1fk.in/	https://freedns.afraid.org/domain/registry/?sort=1&q=
+3	skipped			http://www.1glr.co.uk/	https://freedns.afraid.org/domain/registry/?sort=1&q=
+3	skipped			http://www.1hrmarriage.com/	https://freedns.afraid.org/domain/registry/?sort=1&q=
+3	skipped			http://www.1logistics.co.uk/	https://freedns.afraid.org/domain/registry/?sort=1&q=
+3	skipped			http://www.1on1technology.com/	https://freedns.afraid.org/domain/registry/?sort=1&q=
+3	skipped			http://www.1otc.com/	https://freedns.afraid.org/domain/registry/?sort=1&q=
+3	skipped			http://www.1p1.ro/	https://freedns.afraid.org/domain/registry/?sort=1&q=
+3	skipped			http://www.1projekts.lv/	https://freedns.afraid.org/domain/registry/?sort=1&q=
+3	skipped			http://www.1ssquared.com/	https://freedns.afraid.org/domain/registry/?sort=1&q=
+3	skipped			http://www.1stag.com/	https://freedns.afraid.org/domain/registry/?sort=1&q=
+3	skipped			http://www.1stbdc.pt/	https://freedns.afraid.org/domain/registry/?sort=1&q=
+3	skipped			http://www.1stdatalink.com/	https://freedns.afraid.org/domain/registry/?sort=1&q=
+3	skipped			http://www.1sthaverfordwestscoutgroup.org.uk/	https://freedns.afraid.org/domain/registry/?sort=1&q=
+3	skipped			http://www.1sttimberlea.ca/	https://freedns.afraid.org/domain/registry/?sort=1&q=
+3	skipped			http://www.1tec.cl/	https://freedns.afraid.org/domain/registry/?sort=1&q=
+3	skipped			http://www.20060620.xyz/	https://freedns.afraid.org/domain/registry/?sort=1&q=
+3	skipped			http://www.200ok.co.za/	https://freedns.afraid.org/domain/registry/?sort=1&q=
+3	skipped			http://www.201012026.xyz/	https://freedns.afraid.org/domain/registry/?sort=1&q=
+3	skipped			http://www.201291.xyz/	https://freedns.afraid.org/domain/registry/?sort=1&q=
+3	skipped			http://www.2028.cl/	https://freedns.afraid.org/domain/registry/?sort=1&q=
+3	skipped			http://www.20aniversario.es/	https://freedns.afraid.org/domain/registry/?sort=1&q=
+3	skipped			http://www.20hr53.fr/	https://freedns.afraid.org/domain/registry/?sort=1&q=
+3	skipped			http://www.20pack.com/	https://freedns.afraid.org/domain/registry/?sort=1&q=
+3	skipped			http://www.21boy.com/	https://freedns.afraid.org/domain/registry/?sort=1&q=
+3	skipped			http://www.21daystocode.com/	https://freedns.afraid.org/domain/registry/?sort=1&q=
+3	skipped			http://www.21stcenturythought.com/	https://freedns.afraid.org/domain/registry/?sort=1&q=
+3	skipped			http://www.226vitech.com/	https://freedns.afraid.org/domain/registry/?sort=1&q=
+3	skipped			http://www.237775.xyz/	https://freedns.afraid.org/domain/registry/?sort=1&q=
+2	skipped			http://www.24-7.ro/	https://freedns.afraid.org/domain/registry/
+3	skipped			http://www.24-hourrpo.com/	https://freedns.afraid.org/domain/registry/?sort=1&q=
+3	skipped			http://www.24callout.co.uk/	https://freedns.afraid.org/domain/registry/?sort=1&q=
+3	skipped			http://www.2of1.org/	https://freedns.afraid.org/domain/registry/?sort=3&q=
+3	skipped			http://www.2to1agri.com/	https://freedns.afraid.org/domain/registry/?sort=3&q=
+3	skipped			http://www.360technologies.ca/	https://freedns.afraid.org/domain/registry/?sort=2&q=
+2	skipped			http://www.404.mn/	https://freedns.afraid.org/domain/registry/
+3	skipped			http://www.4040.idv.tw/	https://freedns.afraid.org/domain/registry/?sort=2&q=
+3	skipped			http://www.4twenty.us/	https://freedns.afraid.org/domain/registry/?sort=2&q=
+3	skipped			http://www.7dejunio.com.ar/	https://freedns.afraid.org/domain/registry/?sort=2&q=
+2	skipped			http://www.8bit.ca/	https://freedns.afraid.org/domain/registry/
+2	skipped			http://www.aber.ir/	https://freedns.afraid.org/domain/registry/
+3	skipped			http://www.adamsalem.com/	https://freedns.afraid.org/domain/registry/?sort=4&q=
+3	skipped			http://www.ai1490.com/	https://freedns.afraid.org/domain/registry/?sort=3&q=
+3	skipped			http://www.aintno.info/	https://freedns.afraid.org/domain/registry/?sort=2&q=
+2	skipped			http://www.allisons.org/	https://freedns.afraid.org/domain/registry/
+3	skipped			http://www.andyluse.com/	https://freedns.afraid.org/domain/registry/?sort=4&q=
+3	skipped			http://www.appmine.com/	https://freedns.afraid.org/domain/registry/?sort=4&q=
+3	skipped			http://www.ariely.info/	https://freedns.afraid.org/domain/registry/?sort=3&q=
+3	skipped			http://www.armeniaincentives.com/	https://freedns.afraid.org/domain/registry/?sort=3&q=
+3	skipped			http://www.auraria.org/	https://freedns.afraid.org/domain/registry/?sort=2&q=
+2	skipped			http://www.awiki.org/	https://freedns.afraid.org/domain/registry/
+3	skipped			http://www.awltovhc.com/image-1275023-10310247	http://freedns.afraid.org/safety/
+2	skipped			http://www.axsetubal.pt/	https://freedns.afraid.org/domain/registry/
+3	skipped			http://www.ayitey.com/	https://freedns.afraid.org/domain/registry/?sort=4&q=
+2	skipped			http://www.bad.mn/	https://freedns.afraid.org/domain/registry/
+3	skipped			http://www.badell.com/	https://freedns.afraid.org/domain/registry/?sort=4&q=
+3	skipped			http://www.badlands.eu/	https://freedns.afraid.org/domain/registry/?sort=3&q=
+2	skipped			http://www.barabesta.is/	https://freedns.afraid.org/domain/registry/
+2	skipped			http://www.baselinux.net/	https://freedns.afraid.org/domain/registry/
+3	skipped			http://www.beekerland.com/	https://freedns.afraid.org/domain/registry/?sort=4&q=
+3	skipped			http://www.beekerworld.com/	https://freedns.afraid.org/domain/registry/?sort=4&q=
+3	skipped			http://www.bernot.org/	https://freedns.afraid.org/domain/registry/?sort=4&q=
+3	skipped			http://www.bipinmaharjan.com.np/	https://freedns.afraid.org/domain/registry/?sort=3&q=
+3	skipped			http://www.blacknapkins.org/	https://freedns.afraid.org/domain/registry/?sort=2&q=
+3	skipped			http://www.blumenthalgroup.com/	https://freedns.afraid.org/domain/registry/?sort=4&q=
+3	skipped			http://www.boiler.tw/	https://freedns.afraid.org/domain/registry/?sort=3&q=
+3	skipped			http://www.boostmetabolism.com/	https://freedns.afraid.org/domain/registry/?sort=4&q=
+3	skipped			http://www.borderlinereckless.com/	https://freedns.afraid.org/domain/registry/?sort=4&q=
+3	skipped			http://www.borodox.com/	https://freedns.afraid.org/domain/registry/?sort=4&q=
+2	skipped			http://www.bot.nu/	https://freedns.afraid.org/domain/registry/
+2	skipped			http://www.boxathome.net/	https://freedns.afraid.org/domain/registry/
+3	skipped			http://www.breadtime.com.my/	https://freedns.afraid.org/domain/registry/?sort=3&q=
+3	skipped			http://www.btc.pub/	https://freedns.afraid.org/domain/registry/?sort=3&q=
+3	skipped			http://www.buenofood.ro/	https://freedns.afraid.org/domain/registry/?sort=3&q=
+3	skipped			http://www.bulubulu.cn/	https://freedns.afraid.org/domain/registry/?sort=3&q=
+3	skipped			http://www.butterweasel.com/	https://freedns.afraid.org/domain/registry/?sort=4&q=
+3	skipped			http://www.buzzphotography.com/	https://freedns.afraid.org/domain/registry/?sort=4&q=
+2	skipped			http://www.byte4byte.com/	https://freedns.afraid.org/domain/registry/
+3	skipped			http://www.caccese.com/	https://freedns.afraid.org/domain/registry/?sort=4&q=
+3	skipped			http://www.campminnetonka.us/	https://freedns.afraid.org/domain/registry/?sort=4&q=
+3	skipped			http://www.caokk.tk/	https://freedns.afraid.org/domain/registry/?sort=3&q=
+3	skipped			http://www.carluciocruzfotografia.com.br/	https://freedns.afraid.org/domain/registry/?sort=3&q=
+3	skipped			http://www.celsolobo.com/	https://freedns.afraid.org/domain/registry/?sort=3&q=
+3	skipped			http://www.cenografiabrasil.com/	https://freedns.afraid.org/domain/registry/?sort=3&q=
+2	skipped			http://www.centrodiagnosticogenetico.com/	https://freedns.afraid.org/domain/registry/
+3	skipped			http://www.chekanov.net/	https://freedns.afraid.org/domain/registry/?sort=2&q=
+2	skipped			http://www.chickenkiller.com/	https://freedns.afraid.org/domain/registry/
+3	skipped			http://www.chinn.org/	https://freedns.afraid.org/domain/registry/?sort=4&q=
+2	skipped			http://www.cidr-report.org/	https://freedns.afraid.org/resources/
+3	skipped			http://www.cinderedmonkey.com/	https://freedns.afraid.org/domain/registry/?sort=3&q=
+3	skipped			http://www.comercioandino.cl/	https://freedns.afraid.org/domain/registry/?sort=3&q=
+3	skipped			http://www.compuinter.com/	https://freedns.afraid.org/domain/registry/?sort=2&q=
+2	skipped			http://www.computersforpeace.net/	https://freedns.afraid.org/domain/registry/
+3	skipped			http://www.contem.bz/	https://freedns.afraid.org/domain/registry/?sort=2&q=
+3	skipped			http://www.coreytech.com/	https://freedns.afraid.org/domain/registry/?sort=2&q=
+2	skipped			http://www.crabdance.com/	https://freedns.afraid.org/domain/registry/
+3	skipped			http://www.csdconsulting.ca/	https://freedns.afraid.org/domain/registry/?sort=4&q=
+2	skipped			http://www.csproject.org/	https://freedns.afraid.org/domain/registry/
+3	skipped			http://www.cuetara.name/	https://freedns.afraid.org/domain/registry/?sort=2&q=
+2	skipped			http://www.d-n-s.name/	https://freedns.afraid.org/domain/registry/
+3	skipped			http://www.d-n-s.org.uk/	https://freedns.afraid.org/domain/registry/?sort=2&q=
+3	skipped			http://www.dark-mirror.com/	https://freedns.afraid.org/domain/registry/?sort=4&q=
+3	skipped			http://www.darquemusic.com/	https://freedns.afraid.org/domain/registry/?sort=2&q=
+3	skipped			http://www.darvin.one.pl/	https://freedns.afraid.org/domain/registry/?sort=2&q=
+3	skipped			http://www.davehensley.net/	https://freedns.afraid.org/domain/registry/?sort=4&q=
+3	skipped			http://www.davidokoli.com/	https://freedns.afraid.org/domain/registry/?sort=3&q=
+2	skipped			http://www.dd-wrt.com/	https://freedns.afraid.org/guide/dd-wrt/
+2	skipped			http://www.dd-wrt.com/wiki/index.php/Dynamic_DNS#freedns.afraid.org	https://freedns.afraid.org/guide/dd-wrt/
+3	skipped			http://www.debattista.info/	https://freedns.afraid.org/domain/registry/?sort=4&q=
+3	skipped			http://www.decresenzo.com/	https://freedns.afraid.org/domain/registry/?sort=4&q=
+3	skipped			http://www.demoview.ru/	https://freedns.afraid.org/domain/registry/?sort=3&q=
+3	skipped			http://www.depletionmode.com/	https://freedns.afraid.org/domain/registry/?sort=3&q=
+2	skipped			http://www.destroyerkisscover.com.br/	https://freedns.afraid.org/domain/registry/
+3	skipped			http://www.detecta.ca/	https://freedns.afraid.org/domain/registry/?sort=4&q=
+3	skipped			http://www.dimitrijones.com/	https://freedns.afraid.org/domain/registry/?sort=3&q=
+3	skipped			http://www.directnode.xyz/	https://freedns.afraid.org/domain/registry/?sort=3&q=
+3	skipped			http://www.directsale.ch/	https://freedns.afraid.org/domain/registry/?sort=4&q=
+3	skipped			http://www.dirtydog.no/	https://freedns.afraid.org/domain/registry/?sort=4&q=
+3	skipped			http://www.diselec.com.ar/	https://freedns.afraid.org/domain/registry/?sort=3&q=
+3	skipped			http://www.doan-consulting.com/	https://freedns.afraid.org/domain/registry/?sort=4&q=
+3	skipped			http://www.doanlong.com/	https://freedns.afraid.org/domain/registry/?sort=4&q=
+3	skipped			http://www.donlafferty.net/	https://freedns.afraid.org/domain/registry/?sort=2&q=
+3	skipped			http://www.dpbolvw.net/click-1275023-10360453	http://freedns.afraid.org/safety/
+3	skipped			http://www.drbeat.li/	https://freedns.afraid.org/domain/registry/?sort=4&q=
+2	skipped			http://www.dynet.com/	https://freedns.afraid.org/domain/registry/
+3	skipped			http://www.e-m-a-i-l.org/	https://freedns.afraid.org/domain/registry/?sort=2&q=
+3	skipped			http://www.ebay.com/ebay_toolbar	http://freedns.afraid.org/safety/
+3	skipped			http://www.eduardomellofotografia.com.br/	https://freedns.afraid.org/domain/registry/?sort=3&q=
+3	skipped			http://www.eeeertwfvsgs.xyz/	https://freedns.afraid.org/domain/registry/?sort=3&q=
+3	skipped			http://www.ejkcreative.com/	https://freedns.afraid.org/domain/registry/?sort=3&q=
+3	skipped			http://www.eliseoarraras.com/	https://freedns.afraid.org/domain/registry/?sort=3&q=
+3	skipped			http://www.embeddedonline.org/	https://freedns.afraid.org/domain/registry/?sort=2&q=
+3	skipped			http://www.encore.tw/	https://freedns.afraid.org/domain/registry/?sort=3&q=
+3	skipped			http://www.engels.lu/	https://freedns.afraid.org/domain/registry/?sort=4&q=
+3	skipped			http://www.enoesis.com/	https://freedns.afraid.org/domain/registry/?sort=4&q=
+3	skipped			http://www.esperanto.eu.org/	https://freedns.afraid.org/domain/registry/?sort=4&q=
+3	skipped			http://www.eugeny.org/	https://freedns.afraid.org/domain/registry/?sort=3&q=
+3	skipped			http://www.everich-airfreight.com/	https://freedns.afraid.org/domain/registry/?sort=3&q=
+2	skipped			http://www.evils.in/	https://freedns.afraid.org/domain/registry/
+2	skipped			http://www.ext.io/	https://freedns.afraid.org/domain/registry/
+3	skipped			http://www.faintv.com/	https://freedns.afraid.org/domain/registry/?sort=3&q=
+3	skipped			http://www.faintv.tv/	https://freedns.afraid.org/domain/registry/?sort=3&q=
+3	skipped			http://www.fantome.net/	https://freedns.afraid.org/domain/registry/?sort=4&q=
+2	skipped			http://www.farted.net/	https://freedns.afraid.org/domain/registry/
+3	skipped			http://www.fernando-botero-sculpture.com/	https://freedns.afraid.org/domain/registry/?sort=2&q=
+2	skipped			http://www.fin-tech.com/	https://freedns.afraid.org/domain/registry/
+3	skipped			http://www.finestead.com/	https://freedns.afraid.org/domain/registry/?sort=4&q=
+3	skipped			http://www.fintech-llc.com/	https://freedns.afraid.org/domain/registry/?sort=2&q=
+2	skipped			http://www.finxstudio.fi/	https://freedns.afraid.org/domain/registry/
+3	skipped			http://www.fishinwater.ru/	https://freedns.afraid.org/domain/registry/?sort=3&q=
+3	skipped			http://www.frankengels.net/	https://freedns.afraid.org/domain/registry/?sort=4&q=
+3	skipped			http://www.frankengels.org/	https://freedns.afraid.org/domain/registry/?sort=4&q=
+3	skipped			http://www.fredhome.net/	https://freedns.afraid.org/domain/registry/?sort=4&q=
+1	skipped			http://www.freebsd.org/	https://freedns.afraid.org/
+3	skipped			http://www.freshmilk.co.za/	https://freedns.afraid.org/domain/registry/?sort=3&q=
+2	skipped			http://www.ftp.sh/	https://freedns.afraid.org/domain/registry/
+3	skipped			http://www.fyn.io/	https://freedns.afraid.org/domain/registry/?sort=3&q=
+3	skipped			http://www.g33k.com.ve/	https://freedns.afraid.org/domain/registry/?sort=2&q=
+3	skipped			http://www.galitec.es/	https://freedns.afraid.org/domain/registry/?sort=2&q=
+3	skipped			http://www.garayfamily.com/	https://freedns.afraid.org/domain/registry/?sort=4&q=
+3	skipped			http://www.gatesweb.info/	https://freedns.afraid.org/domain/registry/?sort=2&q=
+3	skipped			http://www.gens.cl/	https://freedns.afraid.org/domain/registry/?sort=3&q=
+3	skipped			http://www.gensup.net/	https://freedns.afraid.org/domain/registry/?sort=3&q=
+3	skipped			http://www.gestionacademica.cl/	https://freedns.afraid.org/domain/registry/?sort=3&q=
+3	skipped			http://www.gigaportal.pl/	https://freedns.afraid.org/domain/registry/?sort=2&q=
+3	skipped			http://www.gn0m.info/	https://freedns.afraid.org/domain/registry/?sort=3&q=
+3	skipped			http://www.got2buyit.com/	https://freedns.afraid.org/domain/registry/?sort=4&q=
+3	skipped			http://www.got2havit.com/	https://freedns.afraid.org/domain/registry/?sort=4&q=
+2	skipped			http://www.govt.hu/	https://freedns.afraid.org/domain/registry/
+3	skipped			http://www.greg-jones.ca/	https://freedns.afraid.org/domain/registry/?sort=3&q=
+2	skipped			http://www.groups.id/	https://freedns.afraid.org/domain/registry/
+3	skipped			http://www.grupompr.com/	https://freedns.afraid.org/domain/registry/?sort=2&q=
+2	skipped			http://www.h-o-s-t.name/	https://freedns.afraid.org/domain/registry/
+2	skipped			http://www.hackquest.com/	https://freedns.afraid.org/domain/registry/
+3	skipped			http://www.haell.com/	https://freedns.afraid.org/domain/registry/?sort=4&q=
+3	skipped			http://www.havefun.ch/	https://freedns.afraid.org/domain/registry/?sort=4&q=
+2	skipped			http://www.hbmc.net/	https://freedns.afraid.org/domain/registry/
+2	skipped			http://www.he.net/	https://freedns.afraid.org/resources/
+3	skipped			http://www.headenugz.org/	https://freedns.afraid.org/domain/registry/?sort=4&q=
+2	skipped			http://www.heroinewarrior.com/	https://freedns.afraid.org/domain/registry/
+2	skipped			http://www.home.kg/	https://freedns.afraid.org/domain/registry/
+2	skipped			http://www.homelinuxserver.org/	https://freedns.afraid.org/domain/registry/
+3	skipped			http://www.homeoncloud.ca/	https://freedns.afraid.org/domain/registry/?sort=3&q=
+2	skipped			http://www.hornburst.com/	https://freedns.afraid.org/domain/registry/
+2	skipped			http://www.host2go.net/	https://freedns.afraid.org/domain/registry/
+2	skipped			http://www.hs.vc/	https://freedns.afraid.org/domain/registry/
+2	skipped			http://www.iceage.com.my/	https://freedns.afraid.org/domain/registry/
+3	skipped			http://www.icemail.me.uk/	https://freedns.afraid.org/domain/registry/?sort=2&q=
+2	skipped			http://www.ignorelist.com/	https://freedns.afraid.org/domain/registry/
+2	skipped			http://www.iiiii.info/	https://freedns.afraid.org/domain/registry/
+2	skipped			http://www.img.com.ar/	https://freedns.afraid.org/domain/registry/
+2	skipped			http://www.info.gf/	https://freedns.afraid.org/domain/registry/
+3	skipped			http://www.innobate.com/	https://freedns.afraid.org/domain/registry/?sort=4&q=
+3	skipped			http://www.internet-slackers.us/	https://freedns.afraid.org/domain/registry/?sort=2&q=
+3	skipped			http://www.ipv6.me.uk/	https://freedns.afraid.org/domain/registry/?sort=2&q=
+3	skipped			http://www.iranrahyaft.ir/	https://freedns.afraid.org/domain/registry/?sort=3&q=
+3	skipped			http://www.itlogistica.ru/	https://freedns.afraid.org/domain/registry/?sort=3&q=
+2	skipped			http://www.iz.rs/	https://freedns.afraid.org/domain/registry/
+3	skipped			http://www.jaytex.org/	https://freedns.afraid.org/domain/registry/?sort=2&q=
+3	skipped			http://www.jerkface.net/	https://freedns.afraid.org/domain/registry/?sort=2&q=
+3	skipped			http://www.jezercic.com/	https://freedns.afraid.org/domain/registry/?sort=3&q=
+3	skipped			http://www.jlengineering.se/	https://freedns.afraid.org/domain/registry/?sort=2&q=
+2	skipped			http://www.joe.dj/	https://freedns.afraid.org/domain/registry/
+3	skipped			http://www.joseulloa.cl/	https://freedns.afraid.org/domain/registry/?sort=2&q=
+2	skipped			http://www.jumpingcrab.com/	https://freedns.afraid.org/domain/registry/
+3	skipped			http://www.justminers.com/	https://freedns.afraid.org/domain/registry/?sort=3&q=
+2	skipped			http://www.k.vu/	https://freedns.afraid.org/domain/registry/
+2	skipped			http://www.k22.su/	https://freedns.afraid.org/domain/registry/
+2	skipped			http://www.kalbas.com.vn/	https://freedns.afraid.org/domain/registry/
+3	skipped			http://www.kan-do.org/	https://freedns.afraid.org/domain/registry/?sort=4&q=
+3	skipped			http://www.karlw.com/	https://freedns.afraid.org/domain/registry/?sort=4&q=
+3	skipped			http://www.keine-panik.net/	https://freedns.afraid.org/domain/registry/?sort=2&q=
+2	skipped			http://www.kir22.ru/	https://freedns.afraid.org/domain/registry/
+3	skipped			http://www.kishankc.com.np/	https://freedns.afraid.org/domain/registry/?sort=3&q=
+3	skipped			http://www.kpores.ru/	https://freedns.afraid.org/domain/registry/?sort=3&q=
+3	skipped			http://www.ks-psy.ru/	https://freedns.afraid.org/domain/registry/?sort=3&q=
+3	skipped			http://www.largent.org/	https://freedns.afraid.org/domain/registry/?sort=2&q=
+2	skipped			http://www.ldtp.com/	https://freedns.afraid.org/domain/registry/
+3	skipped			http://www.lduhtrp.net/image-1275023-10360453	http://freedns.afraid.org/safety/
+3	skipped			http://www.lehcloud.com/	https://freedns.afraid.org/domain/registry/?sort=3&q=
+3	skipped			http://www.linuts.com/	https://freedns.afraid.org/domain/registry/?sort=4&q=
+3	skipped			http://www.litecsys.com/	https://freedns.afraid.org/domain/registry/?sort=2&q=
+3	skipped			http://www.lopezsalvans.com.ar/	https://freedns.afraid.org/domain/registry/?sort=3&q=
+3	skipped			http://www.lostgumball.com/	https://freedns.afraid.org/domain/registry/?sort=2&q=
+3	skipped			http://www.lovethosetrains.com/	https://freedns.afraid.org/domain/registry/?sort=2&q=
+3	skipped			http://www.lrrr.us/	https://freedns.afraid.org/domain/registry/?sort=3&q=
+3	skipped			http://www.ltu.one.pl/	https://freedns.afraid.org/domain/registry/?sort=2&q=
+3	skipped			http://www.luckypackets.co.za/	https://freedns.afraid.org/domain/registry/?sort=3&q=
+3	skipped			http://www.lutein.tw/	https://freedns.afraid.org/domain/registry/?sort=3&q=
+2	skipped			http://www.madhacker.biz/	https://freedns.afraid.org/domain/registry/
+3	skipped			http://www.magumbu.net/	https://freedns.afraid.org/domain/registry/?sort=4&q=
+2	skipped			http://www.malam.or.id/	https://freedns.afraid.org/domain/registry/
+3	skipped			http://www.marcus-mesquita.com/	https://freedns.afraid.org/domain/registry/?sort=3&q=
+3	skipped			http://www.margutm.su/	https://freedns.afraid.org/domain/registry/?sort=3&q=
+3	skipped			http://www.mateusz.info/	https://freedns.afraid.org/domain/registry/?sort=4&q=
+3	skipped			http://www.matheusarruda.com/	https://freedns.afraid.org/domain/registry/?sort=3&q=
+3	skipped			http://www.mcmcraft.net/	https://freedns.afraid.org/domain/registry/?sort=3&q=
+2	skipped			http://www.microsoft.com/mscorp/twc/privacy/spam_senderid.mspx	https://freedns.afraid.org/news/
+3	skipped			http://www.middlefinger.com/	https://freedns.afraid.org/domain/registry/?sort=4&q=
+2	skipped			http://www.mikata.ru/	https://freedns.afraid.org/domain/registry/
+2	skipped			http://www.mine.bz/	https://freedns.afraid.org/domain/registry/
+2	skipped			http://www.minecraft.pe/	https://freedns.afraid.org/domain/registry/
+2	skipped			http://www.minecraftr.us/	https://freedns.afraid.org/domain/registry/
+3	skipped			http://www.monkeyspannered.com/	https://freedns.afraid.org/domain/registry/?sort=4&q=
+2	skipped			http://www.mooo.com/	https://freedns.afraid.org/domain/registry/
+2	skipped			http://www.mooo.info/	https://freedns.afraid.org/domain/registry/
+3	skipped			http://www.moosehuntbc.com/	https://freedns.afraid.org/domain/registry/?sort=3&q=
+3	skipped			http://www.mossad.se/	https://freedns.afraid.org/domain/registry/?sort=3&q=
+3	skipped			http://www.mouse-hole.com/	https://freedns.afraid.org/domain/registry/?sort=4&q=
+3	skipped			http://www.mrblack.pp.ru/	https://freedns.afraid.org/domain/registry/?sort=3&q=
+3	skipped			http://www.multicop.com.ar/	https://freedns.afraid.org/domain/registry/?sort=2&q=
+2	skipped			http://www.my.to/	https://freedns.afraid.org/domain/registry/
+3	skipped			http://www.myjamesonline.net/	https://freedns.afraid.org/domain/registry/?sort=2&q=
+3	skipped			http://www.mylogisoft.com/	https://freedns.afraid.org/domain/registry/?sort=2&q=
+3	skipped			http://www.myok.eu/	https://freedns.afraid.org/domain/registry/?sort=3&q=
+3	skipped			http://www.n-e-t.name/	https://freedns.afraid.org/domain/registry/?sort=2&q=
+3	skipped			http://www.nastyn8.com/	https://freedns.afraid.org/domain/registry/?sort=2&q=
+2	skipped			http://www.national-net.com/	https://freedns.afraid.org/news/
+2	skipped			http://www.naughtybaptistbrewery.com/	https://freedns.afraid.org/domain/registry/
+3	skipped			http://www.nazari.org/	https://freedns.afraid.org/domain/registry/?sort=4&q=
+3	skipped			http://www.niresh.com/	https://freedns.afraid.org/domain/registry/?sort=4&q=
+3	skipped			http://www.njhurst.com/	https://freedns.afraid.org/domain/registry/?sort=4&q=
+3	skipped			http://www.njhurst.org/	https://freedns.afraid.org/domain/registry/?sort=4&q=
+2	skipped			http://www.nya.pub/	https://freedns.afraid.org/domain/registry/
+3	skipped			http://www.o-times.com/	https://freedns.afraid.org/domain/registry/?sort=2&q=
+3	skipped			http://www.ofmdirect.com/	https://freedns.afraid.org/domain/registry/?sort=2&q=
+2	skipped			http://www.ohbah.com/	https://freedns.afraid.org/domain/registry/
+2	skipped			http://www.okzk.com/	https://freedns.afraid.org/domain/registry/
+3	skipped			http://www.omanuela.com/	https://freedns.afraid.org/domain/registry/?sort=4&q=
+2	skipped			http://www.oops.wtf/	https://freedns.afraid.org/domain/registry/
+3	skipped			http://www.optland.com/	https://freedns.afraid.org/domain/registry/?sort=4&q=
+2	skipped			http://www.ortodont-katalinic.com/	https://freedns.afraid.org/domain/registry/
+2	skipped			http://www.pagostepeapulco.gob.mx/	https://freedns.afraid.org/domain/registry/
+2	skipped			http://www.pakasak.com/	https://freedns.afraid.org/domain/registry/
+2	skipped			http://www.panel-laboralcj.gob.mx/	https://freedns.afraid.org/domain/registry/
+3	skipped			http://www.panozzogroup.com/	https://freedns.afraid.org/domain/registry/?sort=4&q=
+2	skipped			http://www.parisweb.it/	https://freedns.afraid.org/domain/registry/
+3	skipped			http://www.paulinga.com/	https://freedns.afraid.org/domain/registry/?sort=3&q=
+3	skipped			http://www.paulkelly.org/	https://freedns.afraid.org/domain/registry/?sort=2&q=
+3	skipped			http://www.payroll.se/	https://freedns.afraid.org/domain/registry/?sort=4&q=
+3	skipped			http://www.pcsecurityshield.com	http://freedns.afraid.org/safety/
+3	skipped			http://www.pgstreams.com/	https://freedns.afraid.org/domain/registry/?sort=3&q=
+2	skipped			http://www.photo-frame.com/	https://freedns.afraid.org/domain/registry/
+2	skipped			http://www.pii.at/	https://freedns.afraid.org/domain/registry/
+3	skipped			http://www.plugs.it/	https://freedns.afraid.org/domain/registry/?sort=4&q=
+2	skipped			http://www.port0.org/	https://freedns.afraid.org/domain/registry/
+3	skipped			http://www.powermotors.com.br/	https://freedns.afraid.org/domain/registry/?sort=2&q=
+3	skipped			http://www.princesaleia.cl/	https://freedns.afraid.org/domain/registry/?sort=2&q=
+2	skipped			http://www.privatedns.org/	https://freedns.afraid.org/domain/registry/
+3	skipped			http://www.pyroelectric.net/	https://freedns.afraid.org/domain/registry/?sort=4&q=
+2	skipped			http://www.qvd.com.br/	https://freedns.afraid.org/domain/registry/
+2	skipped			http://www.r-o-o-t.net/	https://freedns.afraid.org/domain/registry/
+3	skipped			http://www.radio-zvez.info/	https://freedns.afraid.org/domain/registry/?sort=2&q=
+2	skipped			http://www.raspberryip.com/	https://freedns.afraid.org/domain/registry/
+3	skipped			http://www.rayray.hk/	https://freedns.afraid.org/domain/registry/?sort=2&q=
+3	skipped			http://www.re20b.com/	https://freedns.afraid.org/domain/registry/?sort=3&q=
+2	skipped			http://www.record-point.com.au/	https://freedns.afraid.org/domain/registry/
+3	skipped			http://www.renoirmanagement.com/	https://freedns.afraid.org/domain/registry/?sort=3&q=
+3	skipped			http://www.ripoche.org/	https://freedns.afraid.org/domain/registry/?sort=4&q=
+3	skipped			http://www.robbieb.me.uk/	https://freedns.afraid.org/domain/registry/?sort=2&q=
+3	skipped			http://www.robroderia.ro/	https://freedns.afraid.org/domain/registry/?sort=3&q=
+2	skipped			http://www.root.sx/	https://freedns.afraid.org/domain/registry/
+3	skipped			http://www.rwbcode.com/	https://freedns.afraid.org/domain/registry/?sort=2&q=
+3	skipped			http://www.ryanjlowe.us/	https://freedns.afraid.org/domain/registry/?sort=2&q=
+3	skipped			http://www.ryansommer.com/	https://freedns.afraid.org/domain/registry/?sort=4&q=
+3	skipped			http://www.santimedici.com/	https://freedns.afraid.org/domain/registry/?sort=4&q=
+3	skipped			http://www.scallex.net/	https://freedns.afraid.org/domain/registry/?sort=3&q=
+3	skipped			http://www.schmidhuberj.de/	https://freedns.afraid.org/domain/registry/?sort=3&q=
+3	skipped			http://www.seclinet.org/	https://freedns.afraid.org/domain/registry/?sort=4&q=
+3	skipped			http://www.sequoiapartners.com/	https://freedns.afraid.org/domain/registry/?sort=2&q=
+2	skipped			http://www.servernux.com/	https://freedns.afraid.org/domain/registry/
+2	skipped			http://www.serverpit.com/	https://freedns.afraid.org/domain/registry/
+3	skipped			http://www.shklovski.net/	https://freedns.afraid.org/domain/registry/?sort=4&q=
+3	skipped			http://www.showmyhomes.com/	https://freedns.afraid.org/domain/registry/?sort=2&q=
+3	skipped			http://www.siamoinguerra.com/	https://freedns.afraid.org/domain/registry/?sort=3&q=
+2	skipped			http://www.silksky.com/	https://freedns.afraid.org/domain/registry/
+3	skipped			http://www.slackoverflow.org/	https://freedns.afraid.org/domain/registry/?sort=3&q=
+2	skipped			http://www.smelly.cc/	https://freedns.afraid.org/domain/registry/
+3	skipped			http://www.smiledentalcareva.com/	https://freedns.afraid.org/domain/registry/?sort=3&q=
+2	skipped			http://www.soon.it/	https://freedns.afraid.org/domain/registry/
+3	skipped			http://www.soussa-csc.com/	https://freedns.afraid.org/domain/registry/?sort=2&q=
+2	skipped			http://www.southern.com.my/	https://freedns.afraid.org/domain/registry/
+3	skipped			http://www.southforkfd.com/	https://freedns.afraid.org/domain/registry/?sort=4&q=
+2	skipped			http://www.spacetechnology.net/	https://freedns.afraid.org/domain/registry/
+3	skipped			http://www.spoof-o-matic.com/	https://freedns.afraid.org/domain/registry/?sort=4&q=
+3	skipped			http://www.spoof-o-rama.com/	https://freedns.afraid.org/domain/registry/?sort=4&q=
+3	skipped			http://www.spoofomatic.com/	https://freedns.afraid.org/domain/registry/?sort=4&q=
+3	skipped			http://www.spooforama.com/	https://freedns.afraid.org/domain/registry/?sort=4&q=
+3	skipped			http://www.srev.com/	https://freedns.afraid.org/domain/registry/?sort=4&q=
+3	skipped			http://www.srirupa.com/	https://freedns.afraid.org/domain/registry/?sort=3&q=
+3	skipped			http://www.st1200arg.club/	https://freedns.afraid.org/domain/registry/?sort=3&q=
+3	skipped			http://www.steropes.info/	https://freedns.afraid.org/domain/registry/?sort=4&q=
+3	skipped			http://www.stormyland.org/	https://freedns.afraid.org/domain/registry/?sort=3&q=
+2	skipped			http://www.strangled.net/	https://freedns.afraid.org/domain/registry/
+3	skipped			http://www.streetsamurai.com/	https://freedns.afraid.org/domain/registry/?sort=4&q=
+3	skipped			http://www.stupid.one.pl/	https://freedns.afraid.org/domain/registry/?sort=4&q=
+3	skipped			http://www.superr.cc/	https://freedns.afraid.org/domain/registry/?sort=3&q=
+2	skipped			http://www.surfnet.ca/	https://freedns.afraid.org/domain/registry/
+3	skipped			http://www.sv-italia.it/	https://freedns.afraid.org/domain/registry/?sort=2&q=
+3	skipped			http://www.svansen.se/	https://freedns.afraid.org/domain/registry/?sort=2&q=
+3	skipped			http://www.tada-entertainment.com/	https://freedns.afraid.org/domain/registry/?sort=3&q=
+3	skipped			http://www.tas-network.com/	https://freedns.afraid.org/domain/registry/?sort=4&q=
+3	skipped			http://www.teakwondo.one.pl/	https://freedns.afraid.org/domain/registry/?sort=2&q=
+3	skipped			http://www.tecnova.com.br/	https://freedns.afraid.org/domain/registry/?sort=2&q=
+3	skipped			http://www.tedfullwood.com/	https://freedns.afraid.org/domain/registry/?sort=2&q=
+3	skipped			http://www.telem.ch/	https://freedns.afraid.org/domain/registry/?sort=3&q=
+3	skipped			http://www.texasmath.org/	https://freedns.afraid.org/domain/registry/?sort=2&q=
+3	skipped			http://www.theappventure.xyz/	https://freedns.afraid.org/domain/registry/?sort=3&q=
+2	skipped			http://www.thehomeserver.net/	https://freedns.afraid.org/domain/registry/
+3	skipped			http://www.thesleepwalker.org/	https://freedns.afraid.org/domain/registry/?sort=4&q=
+3	skipped			http://www.tkqlhce.com/click-1275023-10310247	http://freedns.afraid.org/safety/
+3	skipped			http://www.tomar.ca/	https://freedns.afraid.org/domain/registry/?sort=4&q=
+3	skipped			http://www.toogoofy.com/	https://freedns.afraid.org/domain/registry/?sort=4&q=
+3	skipped			http://www.treyhome.com/	https://freedns.afraid.org/domain/registry/?sort=4&q=
+3	skipped			http://www.ts-clan-103vk.nl/	https://freedns.afraid.org/domain/registry/?sort=3&q=
+3	skipped			http://www.tunguyen.ca/	https://freedns.afraid.org/domain/registry/?sort=3&q=
+2	skipped			http://www.tunnelbroker.net/	https://freedns.afraid.org/resources/
+3	skipped			http://www.tuoitrevn.es/	https://freedns.afraid.org/domain/registry/?sort=3&q=
+3	skipped			http://www.tuoitrevn.nl/	https://freedns.afraid.org/domain/registry/?sort=3&q=
+2	skipped			http://www.twilightparadox.com/	https://freedns.afraid.org/domain/registry/
+3	skipped			http://www.tworiverssoftware.com/	https://freedns.afraid.org/domain/registry/?sort=2&q=
+3	skipped			http://www.tx2600.net/	https://freedns.afraid.org/domain/registry/?sort=2&q=
+3	skipped			http://www.tyden.name/	https://freedns.afraid.org/domain/registry/?sort=2&q=
+2	skipped			http://www.undo.it/	https://freedns.afraid.org/domain/registry/
+3	skipped			http://www.unibutton.com/	https://freedns.afraid.org/domain/registry/?sort=2&q=
+3	skipped			http://www.valahiaturism.ro/	https://freedns.afraid.org/domain/registry/?sort=3&q=
+2	skipped			http://www.verymad.net/	https://freedns.afraid.org/domain/registry/
+3	skipped			http://www.virtuania.com/	https://freedns.afraid.org/domain/registry/?sort=4&q=
+3	skipped			http://www.vlagor-iptv.com/	https://freedns.afraid.org/domain/registry/?sort=3&q=
+2	skipped			http://www.vr.lt/	https://freedns.afraid.org/domain/registry/
+3	skipped			http://www.w3.org/1999/xhtml	https://freedns.afraid.org/stats/d3.v2.min.js
+3	skipped			http://www.w3.org/1999/xlink	https://freedns.afraid.org/stats/d3.v2.min.js
+3	skipped			http://www.w3.org/2000/svg	https://freedns.afraid.org/stats/d3.v2.min.js
+3	skipped			http://www.w3.org/2000/xmlns/	https://freedns.afraid.org/stats/d3.v2.min.js
+3	skipped			http://www.w3.org/XML/1998/namespace	https://freedns.afraid.org/stats/d3.v2.min.js
+3	skipped			http://www.w9ro.com/	https://freedns.afraid.org/domain/registry/?sort=3&q=
+3	skipped			http://www.warna.ch/	https://freedns.afraid.org/domain/registry/?sort=4&q=
+3	skipped			http://www.web-sec.co.za/	https://freedns.afraid.org/domain/registry/?sort=3&q=
+3	skipped			http://www.webcandy.eu/	https://freedns.afraid.org/domain/registry/?sort=3&q=
+2	skipped			http://www.webs.vc/	https://freedns.afraid.org/domain/registry/
+3	skipped			http://www.wfgresearch.org/	https://freedns.afraid.org/domain/registry/?sort=3&q=
+3	skipped			http://www.wherecaniride.com/	https://freedns.afraid.org/domain/registry/?sort=3&q=
+2	skipped			http://www.wiki.gd/	https://freedns.afraid.org/domain/registry/
+3	skipped			http://www.winkel.com.ar/	https://freedns.afraid.org/domain/registry/?sort=2&q=
+3	skipped			http://www.wirzan.com/	https://freedns.afraid.org/domain/registry/?sort=4&q=
+3	skipped			http://www.with.mirkforce.de/	https://freedns.afraid.org/domain/registry/?sort=4&q=
+3	skipped			http://www.xfoo.net/	https://freedns.afraid.org/domain/registry/?sort=4&q=
+3	skipped			http://www.xn--weinraritten-ocb.ch/	https://freedns.afraid.org/domain/registry/?sort=3&q=
+3	skipped			http://www.xshosting.org/	https://freedns.afraid.org/domain/registry/?sort=3&q=
+2	skipped			http://www.yao.cl/	https://freedns.afraid.org/domain/registry/
+3	skipped			http://www.yourvaluedhomes.com/	https://freedns.afraid.org/domain/registry/?sort=2&q=
+2	skipped			http://www.zanity.net/	https://freedns.afraid.org/domain/registry/
+3	skipped			http://www.zeleznock.net/	https://freedns.afraid.org/domain/registry/?sort=2&q=
+3	skipped			http://www.zwergli-werkstatt.ch/	https://freedns.afraid.org/domain/registry/?sort=3&q=
+2	skipped			https://app.any.run/	https://freedns.afraid.org/resources/
+2	skipped			https://dd-wrt.com/	https://freedns.afraid.org/resources/
+0	200	text/html	nginx	https://freedns.afraid.org/	
+1	200	text/html	nginx	https://freedns.afraid.org/about-us/	https://freedns.afraid.org/
+1	200	text/html	nginx	https://freedns.afraid.org/contact/	https://freedns.afraid.org/
+1	200	text/html	nginx	https://freedns.afraid.org/domain/	https://freedns.afraid.org/
+1	200	text/html	nginx	https://freedns.afraid.org/domain/dnstrace.php	https://freedns.afraid.org/
+1	200	text/html	nginx	https://freedns.afraid.org/domain/registry/	https://freedns.afraid.org/
+2	200	text/html	nginx	https://freedns.afraid.org/domain/registry/?sort=1&q=	https://freedns.afraid.org/domain/registry/
+2	200	text/html	nginx	https://freedns.afraid.org/domain/registry/?sort=2&q=	https://freedns.afraid.org/domain/registry/
+2	200	text/html	nginx	https://freedns.afraid.org/domain/registry/?sort=3&q=	https://freedns.afraid.org/domain/registry/
+2	200	text/html	nginx	https://freedns.afraid.org/domain/registry/?sort=4&q=	https://freedns.afraid.org/domain/registry/
+1	error		UND_ERR_CONNECT_TIMEOUT	https://freedns.afraid.org/dynamic/	https://freedns.afraid.org/
+1	200	text/html	nginx	https://freedns.afraid.org/faq/	https://freedns.afraid.org/
+2	200	text/html	nginx	https://freedns.afraid.org/faq/#1	https://freedns.afraid.org/faq/
+2	200	text/html	nginx	https://freedns.afraid.org/faq/#10	https://freedns.afraid.org/faq/
+2	200	text/html	nginx	https://freedns.afraid.org/faq/#11	https://freedns.afraid.org/faq/
+2	200	text/html	nginx	https://freedns.afraid.org/faq/#12	https://freedns.afraid.org/faq/
+2	200	text/html	nginx	https://freedns.afraid.org/faq/#13	https://freedns.afraid.org/faq/
+2	200	text/html	nginx	https://freedns.afraid.org/faq/#14	https://freedns.afraid.org/faq/
+2	200	text/html	nginx	https://freedns.afraid.org/faq/#15	https://freedns.afraid.org/faq/
+2	200	text/html	nginx	https://freedns.afraid.org/faq/#16	https://freedns.afraid.org/faq/
+2	200	text/html	nginx	https://freedns.afraid.org/faq/#17	https://freedns.afraid.org/faq/
+2	200	text/html	nginx	https://freedns.afraid.org/faq/#2	https://freedns.afraid.org/faq/
+2	200	text/html	nginx	https://freedns.afraid.org/faq/#3	https://freedns.afraid.org/faq/
+2	200	text/html	nginx	https://freedns.afraid.org/faq/#4	https://freedns.afraid.org/faq/
+2	200	text/html	nginx	https://freedns.afraid.org/faq/#5	https://freedns.afraid.org/faq/
+2	200	text/html	nginx	https://freedns.afraid.org/faq/#6	https://freedns.afraid.org/faq/
+2	200	text/html	nginx	https://freedns.afraid.org/faq/#7	https://freedns.afraid.org/faq/
+2	200	text/html	nginx	https://freedns.afraid.org/faq/#8	https://freedns.afraid.org/faq/
+2	200	text/html	nginx	https://freedns.afraid.org/faq/#9	https://freedns.afraid.org/faq/
+1	404	text/html	nginx	https://freedns.afraid.org/forums/	https://freedns.afraid.org/
+1	200	text/html	nginx	https://freedns.afraid.org/guide/dd-wrt/	https://freedns.afraid.org/
+1	206	image/gif	bytes 0-1023/1443 nginx	https://freedns.afraid.org/images/exclaim.gif	https://freedns.afraid.org/
+1	206	image/gif	bytes 0-587/588 nginx	https://freedns.afraid.org/images/exclamation_yellow_tri_mini.gif	https://freedns.afraid.org/
+1	206	image/gif	bytes 0-1023/7203 nginx	https://freedns.afraid.org/images/powerani.gif	https://freedns.afraid.org/
+3	206	image/png	bytes 0-1023/4239 nginx	https://freedns.afraid.org/images/selectbutton.png	https://freedns.afraid.org/pricing/
+2	200	application/javascript	1137 nginx	https://freedns.afraid.org/include/fp1.js	https://freedns.afraid.org/reverse/
+5	200	application/javascript	163 nginx	https://freedns.afraid.org/include/script1.js	https://freedns.afraid.org/signup/
+5	200	application/javascript	161 nginx	https://freedns.afraid.org/include/script2.js	https://freedns.afraid.org/signup/
+5	200	application/javascript	4611 nginx	https://freedns.afraid.org/include/script3.js	https://freedns.afraid.org/signup/
+1	200	text/html	nginx	https://freedns.afraid.org/logout/	https://freedns.afraid.org/
+1	200	text/html	nginx	https://freedns.afraid.org/menu/	https://freedns.afraid.org/
+1	200	text/html	nginx	https://freedns.afraid.org/news/	https://freedns.afraid.org/
+2	200	text/html	nginx	https://freedns.afraid.org/pricing/	https://freedns.afraid.org/signup/moreinfo/
+1	error		UND_ERR_CONNECT_TIMEOUT	https://freedns.afraid.org/profile/	https://freedns.afraid.org/
+1	200	text/html	nginx	https://freedns.afraid.org/redirect/	https://freedns.afraid.org/
+1	200	text/html	nginx	https://freedns.afraid.org/resources/	https://freedns.afraid.org/
+1	200	text/html	nginx	https://freedns.afraid.org/reverse/	https://freedns.afraid.org/
+1	200	text/html	nginx	https://freedns.afraid.org/secondary/	https://freedns.afraid.org/
+5	200	image/png	nginx	https://freedns.afraid.org/securimage/securimage_show.php	https://freedns.afraid.org/signup/
+4	200	text/html	nginx	https://freedns.afraid.org/signup/	https://freedns.afraid.org/zc.php?step=2
+5	200	text/html	nginx	https://freedns.afraid.org/signup/?step=2	https://freedns.afraid.org/signup/
+5	200	text/html	nginx	https://freedns.afraid.org/signup/#	https://freedns.afraid.org/signup/
+1	200	text/html	nginx	https://freedns.afraid.org/signup/aup/	https://freedns.afraid.org/
+1	200	text/html	nginx	https://freedns.afraid.org/signup/moreinfo/	https://freedns.afraid.org/
+1	200	text/html	nginx	https://freedns.afraid.org/stats/	https://freedns.afraid.org/
+2	200	application/javascript	126781 nginx	https://freedns.afraid.org/stats/d3.v2.min.js	https://freedns.afraid.org/stats/
+2	200	application/javascript	2728 nginx	https://freedns.afraid.org/stats/main.js	https://freedns.afraid.org/stats/
+3	200	application/json	nginx	https://freedns.afraid.org/stats/stats.json	https://freedns.afraid.org/stats/main.js
+1	error		UND_ERR_CONNECT_TIMEOUT	https://freedns.afraid.org/subdomain/	https://freedns.afraid.org/
+2	200	text/html	nginx	https://freedns.afraid.org/subdomain/save.php?step=2	https://freedns.afraid.org/faq/
+3	200	text/html	nginx	https://freedns.afraid.org/zc.php?from=L3ByaWNpbmcv	https://freedns.afraid.org/pricing/
+3	200	text/html	nginx	https://freedns.afraid.org/zc.php?step=2	http://freedns.afraid.org/premium/
+2	skipped			https://github.com/Neilpang/acme.sh/blob/master/dnsapi/dns_freedns.sh	https://freedns.afraid.org/faq/
+2	skipped			https://hybrid-analysis.com/	https://freedns.afraid.org/resources/
+2	skipped			https://js-naked-day.org/	https://freedns.afraid.org/news/
+2	skipped			https://learn.microsoft.com/en-us/sysinternals/downloads/process-explorer	https://freedns.afraid.org/resources/
+2	skipped			https://lookup.icann.org/en	https://freedns.afraid.org/resources/
+2	skipped			https://mxtoolbox.com/	https://freedns.afraid.org/resources/
+2	skipped			https://nextcloud.com/	https://freedns.afraid.org/resources/
+2	skipped			https://openvpn.net/	https://freedns.afraid.org/resources/
+2	skipped			https://openwrt.org/	https://freedns.afraid.org/resources/
+2	skipped			https://ping.pe	https://freedns.afraid.org/resources/
+2	skipped			https://route64.org/en	https://freedns.afraid.org/resources/
+2	skipped			https://subnetonline.com/pages/ipv6-network-tools/online-ipv6-ping.php	https://freedns.afraid.org/resources/
+1	skipped			https://sync.afraid.org/u/CyTXMbtq5cPnLjEg5vKHTPDE/	https://freedns.afraid.org/
+2	skipped			https://tools.wordtothewise.com/	https://freedns.afraid.org/resources/
+2	skipped			https://unraid.net/	https://freedns.afraid.org/resources/
+2	skipped			https://urlscan.io/	https://freedns.afraid.org/resources/
+2	skipped			https://whois.domaintools.com/	https://freedns.afraid.org/resources/
+2	skipped			https://www.allhandsandhearts.org/	https://freedns.afraid.org/news/
+2	skipped			https://www.intodns.com/	https://freedns.afraid.org/resources/
+2	skipped			https://www.mail-tester.com/	https://freedns.afraid.org/resources/
+2	skipped			https://www.pfsense.org/	https://freedns.afraid.org/resources/
+2	skipped			https://www.proxmox.com/en/	https://freedns.afraid.org/resources/
+2	skipped			https://www.truenas.com/	https://freedns.afraid.org/resources/
+2	skipped			https://www.virustotal.com/	https://freedns.afraid.org/resources/
+2	skipped			https://www.wireguard.com/	https://freedns.afraid.org/resources/
+2	skipped			mailto:dnsadmin@afraid.org?subject=Activating%20sites%20for%20Google	https://freedns.afraid.org/faq/
+3	skipped			mailto:isthisascam@afraid.org	http://freedns.afraid.org/safety/

@@ -1,0 +1,377 @@
+<HTML LANG="EN">
+<HEAD>
+<TITLE>Send IP changes to DNS automatically with your router</TITLE>
+<style type="text/css">
+.storeuserData {behavior:url(#default#userData);}
+
+body, td, p { font-family: Verdana, Helvetica, Arial; font-size: 13px; color: #000000; }
+
+body { background: cornflowerblue; }
+
+a:link, a:active { color: #000000; }
+a:visited { color: #808080; }
+
+h1 { text-decoration: none;  font-size: 16px;  font-family: Verdana,Helvetica,Arial; font-style: normal; font-weight: bold; }
+
+.error_dialog {
+	text-align: center;
+	margin-top: 0px; 
+}
+.error_exclamation_text {
+  background-image:url('http://freedns.afraid.org/images/exclamation_yellow_tri_mini.gif');
+  background-repeat:no-repeat;
+  padding-left: 25px;
+}
+
+.trd td { background: #CCCCCC; }
+.trl td { background: #EEEEEE; }
+.trd span, .trl span { font-size: smaller; }
+.trd a:link, .trd a:visited, .trl a:link, .trl a:visited { color: #000000; text-decoration: underline; }
+
+
+
+.btn-group .button {
+  background-color: #ffffff;
+  color: black;
+  border: 2px solid #000000;
+  padding: 11px 28px;
+  text-align: center;
+  text-decoration: none;
+  display: inline-block;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  margin: 0px 0px;
+}
+
+.btn-group .button:hover {
+  background-color: #000000;
+  color: white;
+  border: none;
+  padding: 13px 30px;
+}
+
+.button {border-radius: 4px;}
+</style><meta http-equiv="content-type" content="text/html; charset=iso-8859-1">
+<META NAME="Keywords" CONTENT="freedns, free dns, dns, dns hosting, domain hosting, free domain hosting, live dns hosting, fast dns hosting, dynamic dns">
+<META NAME="Description" CONTENT="Free DNS hosting, lets you fully manage your own domain.  Dynamic DNS and Static DNS services available.  You may also create hosts off other domains that we host upon the domain owners consent, we have several domains to choose from!">
+<META NAME="Author" CONTENT="dnsadmin@afraid.org">
+<script type="text/javascript">
+<!--
+function windowOpener() {
+	window.open("/faq/type.php","shockscreen","width=500,height=320,resizable=no,status=no,scrollbars=1");
+}
+
+function windowOpener2() {
+	window.open("/faq/subclone.php","shockscreen","width=500,height=320,resizable=no,status=no,scrollbars=1");
+}
+function focusNClearInput(inputObject) {
+
+    var hasBeenFocused = inputObject.getAttribute("hasBeenFocused") != null;
+
+    if (!hasBeenFocused) {
+        inputObject.setAttribute("hasBeenFocused", "true");
+        inputObject.style.color = "#000000";
+        inputObject.value = "";
+        var thisForm = inputObject.form;
+        for (ii = 0;  ii < thisForm.elements.length; ii++) {
+            if (thisForm.elements[ii].type == "submit"){
+                thisForm.elements[ii].disabled = false;
+            }
+        }
+
+    }
+}
+-->
+</script>
+
+</HEAD>
+<body text="#000000" bgcolor="cornflowerblue" link="#000000" vlink="#808080" alink="#000000">
+
+
+<table border="0" width="100%" cellspacing="5" height="100%">
+
+<tr><td align="right" colspan="3" bgcolor=white><font size="5"><b>Send IP changes to DNS automatically with your router</b></font></td></tr>
+<tr><td bgcolor="white" valign="top" align="center" width="15%">
+<b>For Members:</b>
+<hr>
+<table width="80%">
+<tr><td>[</td><td align=center><a href="/menu/">Main Menu</a></td><td>]</td></tr>
+<tr><td>[</td><td align=center><a href="/domain/">Domains</a></td><td>]</td></tr>
+<tr><td>[</td><td align=center><a href="/subdomain/">Subdomains</a></td><td>]</td></tr>
+<tr><td>[</td><td align=center><a href="/redirect/">Web Forward</a></td><td>]</td></tr>
+<tr><td>[</td><td align=center><a href="/dynamic/">Dynamic DNS</a></td><td>]</td></tr>
+<tr><td>[</td><td align=center><a href="/reverse/">IPv6 Reverse</a></td><td>]</td></tr>
+<tr><td>[</td><td align=center><a href="/secondary/">Backup DNS</a></td><td>]</td></tr>
+<tr><td>[</td><td align=center><a href="/profile/">Preferences</a></td><td>]</td></tr>
+<tr><td>[</td><td align=center><a href="/domain/registry/">Registry</a></td><td>]</td></tr>
+<tr><td>[</td><td align=center><a href="/logout/">Logout</a></td><td>]</td></tr>
+</table>
+<br><br>
+
+<b>For Everybody:</b>
+<hr>
+<table width="80%">
+<tr><td>[</td><td align=center><a href="/">Home</a></td><td>]</td></tr>
+<tr><td>[</td><td align=center><a href="/resources/">Resources</a></td><td>]</td></tr>
+<tr><td>[</td><td align=center><a href="/about-us/">About Us</a></td><td>]</td></tr>
+<tr><td>[</td><td align=center><a href="/faq/">FAQ</a></td><td>]</td></tr>
+<tr><td>[</td><td align=center><a href="/news/">News</a></td><td>]</td></tr>
+<!-- <tr><td>[</td><td align=center><a href="/forums/">Forums</a></td><td>]</td></tr> -->
+<tr><td>[</td><td align=center><a href="/stats/">DNS Stats</a></td><td>]</td></tr>
+<tr><td>[</td><td align=center><a href="/signup/aup/">AUP/TOS</a></td><td>]</td></tr>
+<tr><td>[</td><td align=center><a href="/contact/">Contact</a></td><td>]</td></tr>
+<tr><td colspan=2>&nbsp;</td></tr>
+<tr><td>[</td><td align=center><a href="/guide/dd-wrt/">Router Setup Guide</a></td><td>]</td></tr>
+
+</table>
+
+<br>
+
+
+
+
+<br>
+
+
+
+
+</td><td bgcolor="white">
+<br>
+<center>
+
+<!--
+<table border=0><tr><td>
+<font color=blue face=verdana size=2>
+
+Thanks for everyone who has signed up as a <a href=/premium/>Premium Member</a> for server re-infastructuring.<br>
+Enough has been raised for 1 1/2 servers in 1 short week.  The new server will <br>
+be up soon.  Additional premium memberships will still go to the 2nd additional server.<br>
+
+Thank you all, <b>seriously</b>. This is going to add further stability, and be a joy to work<br>
+ with an improved infastructure.<br><br>
+<font color=green>8/26/06 - The new server is now alive!  ns3.afraid.org.</font>
+
+</font>
+</td></tr></table>
+<br>
+-->
+
+
+<!--
+<font color=blue face=verdana size=2>
+
+Raising funds for
+server re-infastructuring.<br>
+
+All premium
+membership benefits are doubled!<br>
+
+Ends Aug 25 at 12AM
+
+<a href=/premium/>Sign Up Here!</a><br><br>
+<font color=orange>8/23/06 - 1 server has been paid for 1 year. <font color=green>(STATUS: Ordered)</font></font> - Thank you all<br>
+Server #2 <font color=orange>is now <font color=red><b>46%</b></font> paid for</font>.  <a href=/premium/>Go Premium</a>
+</font>
+<br>
+<br>
+-->
+<center><table width=80%><tr><td><table width=100% border=0>
+<tr><td colspan=2 align=center>
+<font size=5>Automatic DNS changes via your router!</font><br>
+<br><br>
+</td></tr>
+<tr><td>
+
+Point any DNS name to your dynamic/changing IP address, and
+have your router keep the DNS entry up to date automatically!<br><br>
+
+For this short tutorial I am using the Buffalo WZR-600DHP, which is pre-loaded with the awesome and featureful <a href=http://www.dd-wrt.com/>DD-WRT firmware</a>.<br><br><br>
+
+<b>Additional Tips:</b><br>
+DD-WRT also has their own directions for setting up <a href=http://www.dd-wrt.com/wiki/index.php/Dynamic_DNS#freedns.afraid.org>DD-WRT with FreeDNS.afraid.org</a><br><br>
+
+You can also install DD-WRT on many router models, find other models with DD-WRT already loaded, run any one of the <a href=/scripts/freedns.clients.php>Dynamic DNS clients</a> on a number of different platforms (including for the cloud), or easily roll your own thin update client.<br><br>
+
+</td><td align=right valign=top width=1%>
+
+<img width=250 height=250 align=right src=/images/buffalo_router.jpg>
+</td></tr>
+</table>
+
+<br>
+
+<font size=4>Step 1, Make a DNS record in your FreeDNS account.</font>
+<hr>
+
+<p>
+
+<ul>
+<li>Make your account -> freedns.afraid.org -> <a href=/pricing/>Signup</a><br>
+<li>Make a dns record (<a href=/subdomain/>subdomains</a> -> add -> save)<br>
+(You'll see your entry appear in the 'subdomains' page)
+</ul>
+
+</p>
+
+<p>Your detected IP address will be pre-filled, and a unique update key will automatically be made for you.</p>
+
+<p>That's all it takes to get up and running with a DNS name!</p>
+<br>
+
+<b>Additional Tips</b>:<br>
+To use your own domain, rather then a subdomain of an existing domain, check out the '<a href=/domain/>domains</a>' section to add/register your own domain.
+
+<p>The full list of shared domains is in FreeDNS's <a href=/domain/registry/>Registry</a>.  Clicking on a domain allows you to attach a subdomain to it.</p>
+
+<p><b>A word about the update cache:</b> Beware that there is a short (only 2 minute long) frontend cache for repeat updates (> 3 updates) to the same update URL (which mitigates the very large volume of repeated requests to the backend), so when you are setting up a new update client, the safest method for testing updates is to point to an invalid address initially, and let your client solely do the first update to the correct address - this should provide assurances that your configuration is proper.  (Otherwise, you can generate a new key for the record, or wait for old caches to expire)</p>
+
+
+
+<br>
+
+<p><font size=4>Step 2, Router stuff</font></p>
+<hr>
+
+<p>All you need is your update key from FreeDNS, so lets get that.</p>
+
+<ul>
+<p>
+
+<li>Navigate to FreeDNS -> '<a href=/dynamic/>Dynamic DNS</a>'.
+<li>Copy the 'Direct URL' link.
+
+</p>
+</ul>
+
+<p>You want the 'update key', which is the part after the '?' in the URL.</p>
+
+<p>Next, in your router's admin interface [<a href=/images/ddwrt-ss1.png>Screenshot Here</a>]:
+
+<ul>
+Navigate to : <b>Setup</b> tab -> <b>DDNS</b> subtab ...</p>
+</ul>
+
+Select 'freedns.afraid.org' in the drop down menu, then enter:<br>
+<ul>
+<table width=60%>
+<tr><td align=right bgcolor=eeeeee>Username:</td><td bgcolor=eeeeee>guest</td></tr>
+<tr><td align=right bgcolor=eeeeee>Password:</td><td bgcolor=eeeeee>guest</td></tr>
+<tr><td align=right valign=top bgcolor=eeeeee><b>Hostname</b>:</td><td bgcolor=eeeeee><b>dns_name</b>,<b>update_key</b></b></td></tr>
+<tr><td align=center colspan=2>(Example: zeus.afraid.org,AFFEEFFFCCDDEEEFFFCC==)</td></tr>
+</table>
+</ul>
+
+<p>The router just ignores the username and password fields, so
+do not worry about those.  The 'dns_name', and 'update key', and
+its placement after the comma are the most important thing.</p>
+
+<p>Hit <b>Save</b>, then <b>Apply changes</b>.  Within 30 seconds or so it will come back
+up, automatically do an update, then display the update log to you on the same page.
+</p>
+
+<p>Congratulations!  You're done.  Thats it!</p>
+
+<br>
+
+<hr>
+
+<p><b>Additional Tips</b>: If you change your password, or you
+delete your DNS within FreeDNS, your key WILL change, and you
+will have to put your new 'update key' in your router.</p>
+
+
+</td></tr></table></center><br>
+</center>
+</td>
+
+<td valign="top" bgcolor="white" width="15%">
+<br>
+
+<center>
+<form action="/domain/dnstrace.php">
+<table>
+<tr><td bgcolor="cornflowerblue"><font face="verdana, Helvetica, Arial" size="2" color="white">DNS Auth Trace</font></td></tr>
+<tr><td bgcolor="#eeeeee" align="center"><input onFocus="focusNClearInput(this)" style="color:red;" type="text" name="domain" value="your.domain.com"></td></tr>
+<tr><td align="right" bgcolor="cornflowerblue" colspan="2"><input type="submit" name="submit" value="Trace"></td></tr>
+</table>
+</form>
+</center>
+
+<center>
+<table bgcolor="#cccccc">
+<tr><td bgcolor="#eeeeee">Members:</td><td bgcolor="#eeeeee" align="right"><font color="red">7,801,206</font></td></tr>
+<tr><td bgcolor="#eeeeee">Premium:</td><td bgcolor="#eeeeee" align="right"><font color="red">5,614</font></td></tr>
+<tr><td bgcolor="#eeeeee">Records:</td><td bgcolor="#eeeeee" align="right"><font color="red">13,914,155</font></td></tr>
+<tr><td bgcolor="#eeeeee">Zones:</td><td bgcolor="#eeeeee" align="right"><font color="red">1,277,749</font></td></tr>
+</table>
+</center>
+
+<br>
+
+<center>
+<table>
+<tr><td>
+<font face="Verdana, Helvetica, Arial" size=1>
+
++50 subdomains<br>
++3 stealth flags<br>
+<b><font color=red>W</font><font color=orange>i</font><font color=yellow>l</font><font color=green>d</font><font color=blue>c</font><font color=indigo>a</font><font color=violet>r</font><font color=red>d</font></b> DNS<br>
+Just $5 a month!<br>
+<a href=/premium/>Go premium today!</a>
+<br>
+<br>
+
+<center>
+<a href=/premium/bitcoin/><font size=1>Now accepting Bitcoin</font></a><br>
+<a border=0 href=/premium/bitcoin/><img height=20 width=20 src=/images/bitcoin-logo.jpg></a><br>
+<br>
+</center><!--
+<br>
+<center>
+<a href=/hurricane-harvey/>Join FreeDNS and Support<br>Hurricane Harvey Relief</a><br>
+Raised: $713.52</b>
+</center>
+-->
+</font>
+</td></tr>
+</table>
+</center>
+
+
+</td>
+
+
+</tr>
+<tr><td colspan="3" align="center" bgcolor="white">
+
+<table width="100%" height="100%" border="0" bgcolor="#eeeeee" cellspacing="5">
+	<tr>
+		<td width="50%" align="center" bgcolor="white">
+
+		<table width="80%" border="0">
+		<tr><td width="32"><img alt="exclamation" src="/images/exclaim.gif"></td><td><b>Tip #1</b><br>Keep your email address current in the preferences area.  If you forget your password, the only way you will be able to recover your account, is via the supplied email address.</td></tr>
+		</table>
+
+		</td>
+
+		<td width="50%" align="center" bgcolor="white">
+			<a href="http://www.freebsd.org/"><img border="0" alt="Powered By FreeBSD" src="/images/powerani.gif"></a>
+		</td>
+	</tr>
+</table>
+
+
+
+
+</td></tr>
+<tr><td colspan="3" bgcolor="white">
+<center>
+&copy; 2001-2026 Joshua Anderson, <a href="http://freedns.afraid.org/">Free DNS</a> is currently processing 7,404 DNS queries per second.  (5 min average).<br>
+</center>
+</td></tr>
+<tr><td align="center" colspan="3" bgcolor="white">Rendered in 0.001 seconds</td></tr></table>
+
+
+</body>
+</html>

@@ -1,0 +1,650 @@
+<HTML LANG="EN">
+<HEAD>
+<TITLE>Banned abuser</TITLE>
+<style type="text/css">
+.storeuserData {behavior:url(#default#userData);}
+
+body, td, p { font-family: Verdana, Helvetica, Arial; font-size: 13px; color: #000000; }
+
+body { background: cornflowerblue; }
+
+a:link, a:active { color: #000000; }
+a:visited { color: #808080; }
+
+h1 { text-decoration: none;  font-size: 16px;  font-family: Verdana,Helvetica,Arial; font-style: normal; font-weight: bold; }
+
+.error_dialog {
+	text-align: center;
+	margin-top: 0px; 
+}
+.error_exclamation_text {
+  background-image:url('http://freedns.afraid.org/images/exclamation_yellow_tri_mini.gif');
+  background-repeat:no-repeat;
+  padding-left: 25px;
+}
+
+.trd td { background: #CCCCCC; }
+.trl td { background: #EEEEEE; }
+.trd span, .trl span { font-size: smaller; }
+.trd a:link, .trd a:visited, .trl a:link, .trl a:visited { color: #000000; text-decoration: underline; }
+
+
+
+.btn-group .button {
+  background-color: #ffffff;
+  color: black;
+  border: 2px solid #000000;
+  padding: 11px 28px;
+  text-align: center;
+  text-decoration: none;
+  display: inline-block;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  margin: 0px 0px;
+}
+
+.btn-group .button:hover {
+  background-color: #000000;
+  color: white;
+  border: none;
+  padding: 13px 30px;
+}
+
+.button {border-radius: 4px;}
+</style><meta http-equiv="content-type" content="text/html; charset=iso-8859-1">
+<META NAME="Keywords" CONTENT="freedns, free dns, dns, dns hosting, domain hosting, free domain hosting, live dns hosting, fast dns hosting, dynamic dns">
+<META NAME="Description" CONTENT="Free DNS hosting, lets you fully manage your own domain.  Dynamic DNS and Static DNS services available.  You may also create hosts off other domains that we host upon the domain owners consent, we have several domains to choose from!">
+<META NAME="Author" CONTENT="dnsadmin@afraid.org">
+<script type="text/javascript">
+<!--
+function windowOpener() {
+	window.open("/faq/type.php","shockscreen","width=500,height=320,resizable=no,status=no,scrollbars=1");
+}
+
+function windowOpener2() {
+	window.open("/faq/subclone.php","shockscreen","width=500,height=320,resizable=no,status=no,scrollbars=1");
+}
+function focusNClearInput(inputObject) {
+
+    var hasBeenFocused = inputObject.getAttribute("hasBeenFocused") != null;
+
+    if (!hasBeenFocused) {
+        inputObject.setAttribute("hasBeenFocused", "true");
+        inputObject.style.color = "#000000";
+        inputObject.value = "";
+        var thisForm = inputObject.form;
+        for (ii = 0;  ii < thisForm.elements.length; ii++) {
+            if (thisForm.elements[ii].type == "submit"){
+                thisForm.elements[ii].disabled = false;
+            }
+        }
+
+    }
+}
+-->
+</script>
+
+</HEAD>
+<body text="#000000" bgcolor="cornflowerblue" link="#000000" vlink="#808080" alink="#000000">
+
+
+<table border="0" width="100%" cellspacing="5" height="100%">
+
+<tr><td align="right" colspan="3" bgcolor=white><font size="5"><b>Banned abuser</b></font></td></tr>
+<tr><td bgcolor="white" valign="top" align="center" width="15%">
+<b>For Members:</b>
+<hr>
+<table width="80%">
+<tr><td>[</td><td align=center><a href="/menu/">Main Menu</a></td><td>]</td></tr>
+<tr><td>[</td><td align=center><a href="/domain/">Domains</a></td><td>]</td></tr>
+<tr><td>[</td><td align=center><a href="/subdomain/">Subdomains</a></td><td>]</td></tr>
+<tr><td>[</td><td align=center><a href="/redirect/">Web Forward</a></td><td>]</td></tr>
+<tr><td>[</td><td align=center><a href="/dynamic/">Dynamic DNS</a></td><td>]</td></tr>
+<tr><td>[</td><td align=center><a href="/reverse/">IPv6 Reverse</a></td><td>]</td></tr>
+<tr><td>[</td><td align=center><a href="/secondary/">Backup DNS</a></td><td>]</td></tr>
+<tr><td>[</td><td align=center><a href="/profile/">Preferences</a></td><td>]</td></tr>
+<tr><td>[</td><td align=center><a href="/domain/registry/">Registry</a></td><td>]</td></tr>
+<tr><td>[</td><td align=center><a href="/logout/">Logout</a></td><td>]</td></tr>
+</table>
+<br><br>
+
+<b>For Everybody:</b>
+<hr>
+<table width="80%">
+<tr><td>[</td><td align=center><a href="/">Home</a></td><td>]</td></tr>
+<tr><td>[</td><td align=center><a href="/resources/">Resources</a></td><td>]</td></tr>
+<tr><td>[</td><td align=center><a href="/about-us/">About Us</a></td><td>]</td></tr>
+<tr><td>[</td><td align=center><a href="/faq/">FAQ</a></td><td>]</td></tr>
+<tr><td>[</td><td align=center><a href="/news/">News</a></td><td>]</td></tr>
+<!-- <tr><td>[</td><td align=center><a href="/forums/">Forums</a></td><td>]</td></tr> -->
+<tr><td>[</td><td align=center><a href="/stats/">DNS Stats</a></td><td>]</td></tr>
+<tr><td>[</td><td align=center><a href="/signup/aup/">AUP/TOS</a></td><td>]</td></tr>
+<tr><td>[</td><td align=center><a href="/contact/">Contact</a></td><td>]</td></tr>
+<tr><td colspan=2>&nbsp;</td></tr>
+<tr><td>[</td><td align=center><a href="/guide/dd-wrt/">Router Setup Guide</a></td><td>]</td></tr>
+
+</table>
+
+<br>
+
+
+
+
+<br>
+
+
+
+
+</td><td bgcolor="white">
+<br>
+<center>
+
+<!--
+<table border=0><tr><td>
+<font color=blue face=verdana size=2>
+
+Thanks for everyone who has signed up as a <a href=/premium/>Premium Member</a> for server re-infastructuring.<br>
+Enough has been raised for 1 1/2 servers in 1 short week.  The new server will <br>
+be up soon.  Additional premium memberships will still go to the 2nd additional server.<br>
+
+Thank you all, <b>seriously</b>. This is going to add further stability, and be a joy to work<br>
+ with an improved infastructure.<br><br>
+<font color=green>8/26/06 - The new server is now alive!  ns3.afraid.org.</font>
+
+</font>
+</td></tr></table>
+<br>
+-->
+
+
+<!--
+<font color=blue face=verdana size=2>
+
+Raising funds for
+server re-infastructuring.<br>
+
+All premium
+membership benefits are doubled!<br>
+
+Ends Aug 25 at 12AM
+
+<a href=/premium/>Sign Up Here!</a><br><br>
+<font color=orange>8/23/06 - 1 server has been paid for 1 year. <font color=green>(STATUS: Ordered)</font></font> - Thank you all<br>
+Server #2 <font color=orange>is now <font color=red><b>46%</b></font> paid for</font>.  <a href=/premium/>Go Premium</a>
+</font>
+<br>
+<br>
+-->
+
+<table width=80% border=0>
+<tr><td>
+
+<center>
+<img src=/images/apple.gif><br><br>
+<font face=verdana, Helvetica, Arial size=4>Whoa there! How did you get here?</font>
+</center>
+
+<br>
+
+<font face="verdana, Helvetica, Arial" size="2">
+
+<b>I'll tell you how you got here...</b>  you were almost
+scammed.  Someone just attempted to deceive you into giving up
+some personal information.  I see these all the time, chances are
+likely however that you do not, so I want to take this
+opportunity to explain some things to you.<br><br>
+
+<center>
+The link you clicked to get here translates into: <b><font color=red>default.host.name</font></b>.
+</center>
+<br>
+
+Fortunately, if you are reading this, then the malicious site has
+already been discovered and taken down.<br><br>
+
+Potential victims are redirected to this page in an effort to
+educate any potential victims such as yourself on ways to avoid
+such scams.<br><br>
+
+The original scammer has been <b>banned</b> for attempting to
+commit identity theft to you, and perhaps others.<br><br>
+
+<font size=4>Educate yourself with identity theft on the Internet</font>
+
+<ul>
+<b>Identity Theft Statistics</b><br>
+<li>9,000,000+ ID Theft victims last year
+<li>$50 billion cost to businesses and victims annually
+<li>28% identity theft committed by credit card fraud
+<li>635,000 fraud and ID theft complaints made to the Federal Trade Commission in 2004
+<li>5th consecutive year that identity theft has been the top consumer complaint reported to the FTC
+<li>61% of the victims did not notify the police
+<br><br>
+
+ Sources: Federal Trade Commission,<br>
+ California Department of Consumer Affairs
+</ul>
+
+This is a rapidly growing threat, as the Internet continues to
+grow.  There is 6 billion people on the planet, and there are
+about 1 billion people now using the Internet.<br><br>
+
+The techniques used to steal people's identity are continually
+evolving, so unfortunately there is not any 1 silver bullet to
+keep you 100% protected.  <b>You must be alert / educated to what
+is going on</b>, thats the best way to stay safe.  Here I have
+done lots of research on the Internet and used many of these
+tools listed below myself that will combined with your
+understanding from this guide keep you out of harms way.<br><br>
+
+If you are inexperienced with the threats on the Internet, then I
+recommend you bookmark this page and re-visit here to fully
+absorb all the information here, or print it out, and take it
+with you.  The information is free, and centralized in 1 location
+for your benefit.  The objective is to raise awareness
+<b>BEFORE</b> you become victim.  As the saying goes:<br><br>
+
+<center>
+<font size=3><b><i>...an ounce of prevention is worth a pound of cure.</i></b></font><br><br>
+</center>
+<br>
+
+
+<font size=4>Never Click on Hyperlinks within emails</font><br><br>
+
+Scammers obfuscate links into emails to appear like legitimate
+websites when they are really not.  Never click a link from an
+email.  Always go to them directly by typing their website into
+your web browser.<br><br>
+
+Remember, deception is this type of individuals most powerful
+weapon.  They make their living off deception, they're going to
+try and <b>look</b> as official as possible and typically use
+<b>fear</b> to motivate victims from volunteering their personal
+information, so don't let them scare you into giving up any
+personal information, fear is the tool most commonly used to
+drive consumers into their trap.<br><br>
+
+When it comes to email correspondance, most real companies will
+address you by your <b>real name</b>, not a generic &quot;Dear
+verified member&quot; or the equivalent.  This is one of the most
+simple and effective ways to spot a scam from a mile away which
+requires no technical knowledge whatsoever!<br><br> <br>
+
+
+<font size=4>Use Anti-Virus Software</font><br><br>
+
+Anti-virus software can protect you against worms and trojans
+before they're even ran on your computer.  Once someone has
+control over your computer, they can &quot;bounce&quot; their
+malicious traffic through your computer and make it look like you
+are the one hacking other people!  It's important to make sure
+your anti-virus software is kept up to date with the vendor to
+stay current with the latest threats.<br><br>
+
+If your not running a firewall (explained below), and someone
+manages to exploit your computer and start loading your computer
+up with trojans viruses and worms, a anti-virus program will stop
+them before they are permitted to be ran on your computer, and
+also alert you to the activity.<br><br>
+
+
+<font size=4>Use a Personal Firewall</font><br><br>
+
+A firewall is a piece of software that gives you complete control
+over what communication your computer sends and receives.  This
+way no <b>hidden</b> communication is permitted to happen
+whatsoever without your expressed permission.<br><br>
+
+Firewalls makes it easy to spot when your computer is infected
+with a trojan, even if it's a new strain that none of the
+anti-virus programs you may be running may not yet recognize
+(remember new viruses come out every day).  Firewalls will alert
+you, and give you the chance to deny any program from connecting
+out to the Internet, whether hidden, or not.  This in turn can
+protect your identity, as well as alert you that something is
+happening that should not be.<br><br>
+
+A firewall can also block unauthorized incoming traffic and
+malicious individuals scanning for exploitable computers to hack
+into your computer, where they may try to plant their malicious
+software that allows them to steal your personal information and
+move onto the next guy.  Firewalls can also be useful if your
+computer is not kept up to date with the latest security patches
+from vendors.<br><br>
+
+We strongly recommend you install the <a href="http://www.dpbolvw.net/click-1275023-10360453" target="_top">ZoneAlarm Security Suite</a><img src="http://www.lduhtrp.net/image-1275023-10360453" width="1" height="1" border="0"> for it's easy to use powerful firewall protection.
+<br>
+<br>
+
+<center>
+<a href="http://www.dpbolvw.net/click-1275023-10360453" target="_top">ZoneAlarm Security Suite</a><img src="http://www.lduhtrp.net/image-1275023-10360453" width="1" height="1" border="0">
+</center>
+<br>
+<br>
+
+<font size=4>Always look for &quot;https&quot; and a padlock on sites that request personal info</font><br><br>
+
+
+This is another important and simple thing you can check without technical knowledge.<br><br>
+
+Website addresses that start with <b>https://</b> and have a
+padlock icon indicate your sensitive data is protected from
+interception by a 3rd party.<br><br>
+
+<b>Always</b> look for these two items on websites when
+submitting personal and confidential information.  A website
+without these items is definately not secure, and most likely not
+legitimate.<br><br>
+
+<center>
+<table border=0 width=90%>
+<tr><td width=50% colspan=2 bgcolor=#cccccc align=center><font face="verdana, Helvetica, Arial" size="2" color="black"><font size=4>2 ways to check for secured communication</font></font></td></tr>
+<tr><td width=50% align=middle bgcolor=#cccccc><img src=/images/safety1.gif></td><td align=center bgcolor=#eeeeee>
+
+<table width=60%><tr><td>
+<font face="verdana, Helvetica, Arial" size="2">
+<b>Figure 1:</b><br>
+Checking for <b>https://</b><br>
+http:// = <font color=red><b>insecure</b></font><br>
+https:// = <font color=green><b>secured</b></font><br>
+</font>
+</td></tr></table>
+
+</td></tr>
+<tr><td width=50% align=center bgcolor=#eeeeee>
+
+<table width=60%><tr><td>
+<font face="verdana, Helvetica, Arial" size="2">
+<b>Figure 2:</b><br>
+Checking for <b>padlock</b> in bottom right corner of web browser
+</font>
+</td></tr></table>
+
+</td><td width=50% align=middle bgcolor=#cccccc><img src=/images/safety2.gif></td></tr>
+</table>
+</center>
+<br><br>
+
+
+<font size=4>Check Your Credit Report</font><br><br>
+
+
+If you have responded to a fraudulent email or submitted any
+personal info to a fraudulent website, you should check your
+credit report to make sure you are not a victim of identity
+theft.<br><br>
+
+I'm sorry to say identity theft doesn't stop there.  Some emails
+contain viruses that can transmit your personal information over
+the Internet as well, if you've tried to open any suspicious
+attachments, or have not kept your computer up to date with the
+latest patches, then listen carefully.  Stealing of your personal
+info can happen while you are accessing a <b>legitimate</b>
+website if you are infected with a virus/trojan through keystroke
+logging.  A firewall would prevent a program of this type from
+being able to transmit this type of data over the Internet.  If
+I were to only choose 1 program to use for protection, I would
+recommend
+
+the firewall <a href="http://www.dpbolvw.net/click-1275023-10360453" target="_top">ZoneAlarm Security Suite</a><img src="http://www.lduhtrp.net/image-1275023-10360453" width="1" height="1" border="0">.<br><br>
+
+
+<br>
+
+
+
+<font size=4>Keep your software up to date</font><br><br>
+
+
+New bugs and exploits hackers can use to gain access to your
+system and personal files are being discovered all the time in
+modern computer operating systems, especially this day in age as
+more and more inexperienced computer users are introduced to the
+Internet.  As new software is written, new bugs are introduced.
+It is essential that you keep your software up to date and
+current with the latest versions available as possible.  We
+highly recommend you enable 'auto-updates' on your
+computer.<br><br> <br>
+
+
+<font size=4>Use Spam Filtering</font><br><br>
+
+One study concludes that <a href=http://itmanagement.earthweb.com/secu/article.php/3349921>82% of all email sent is SPAM</a>!  SPAM is not only time consuming, but costs money.  SPAM is also the delivery method for many other malicious types of programs and attachments too.<br><br>
+
+We recommend:<br><br>
+
+<a href="http://spamarrest.com/affl?397114">Spam Arrest</a> - Put a stop to spam, and malicious email viruses.<br><br>
+
+Spam Arrest is very easy to use, and brings spam to a halt.  You
+don't have to install any software.  You run your mail through
+it's service, and it will begin working for you instantly.  Spam
+Arrest has a 30 day free trial so you can check out how useful it
+is, and draw your own conclusion.  Check it out this hot
+service's offerings.<br><br>
+
+It's a simple yet extremely effective concept requiring users to
+do a 1 time verification that they are a real person before they
+are allowed to send you email.  Don't worry, your mail won't be
+lost either, it's easy to perfect your lists of who is allowed to
+send you mail.  You can still receive any emails from mailing
+lists or company mailings.<br><br>
+
+<a href="http://spamarrest.com/affl?397114">Spam Arrest</a> - Put a stop to spam, and malicious email viruses.<br><br>
+
+<font size=4>Keep your computer clean from malicious software</font><br><br>
+
+<center><font color=red><b>Informative!</b></font></center><br>
+
+
+Spyware and Adware allow companies to monitor your computer
+usage, and force advertisements on you to try and make money off
+of you.  These guys will usually be very sneaky on how they get
+these programs onto your computer.  Even "experts" can be
+surprised to find that they have fallen victim to the will of
+these malicious acts.  <b>The Internet never sleeps, and is
+continually advancing</b>.<br><br>
+
+The most common place to acquire these dangerous programs, is
+through emails, and peer to peer file sharing networks.<br><br>
+
+It's also possible to get infected due to not keeping your
+computer up to date with the latest security updates.  Hackers
+are constantly scanning the Internet for un-updated/unpatched
+computers to hack into, and install this software.  New bugs come
+out all the time, it is <b>imparitive</b> you stay up to
+date.<br><br>
+
+Many of these guys do this for a living, literally survive off
+unsuspecting users!  If you have adware/spyware installed on your
+computer via this method, there is MUCH more dangerous things
+hackers can be doing with your computer, such as identity theft,
+logging your passwords to sensitive sites, even commanding your
+computer to attack other computers (blackmailing companies /
+obliterating internet-business competition).  This is stepping
+beyond the line of trying to make a dollar off you, and outright
+stealing or using your computer to commit crime.<br><br>
+
+If your computer is used in this method, you are at risk for
+identity theft, and also as a catalyst for acts of computer crime
+to be commited from your computer.  This is <b>not a scare
+tactic</b> by any means, I see this all the time.  If you catch
+someone doing this by taking the proper precautions in this
+guide, it is punishable by law.
+
+If you've downloaded from the Internet and noticed your now
+getting annoying pop up ads, this sounds like you cound infected
+with spyware or adware, especially if you notice it happening
+when you are not actively surfing.  Yes I too have fallen victim
+to this.<br><br>
+
+
+<br>
+<font size=4>For eBay and Paypal scams</font><br><br>
+
+Ebay spoofs can be forwarded to spoof@ebay.com<br>
+Paypal spoofs can be forwarded to spoof@paypal.com<br><br>
+
+These organizations <b>DO</b> check these email accounts.  We
+highly recommend you forward your emails to these common targeted
+companies to the above appropriate addresses every time, even if
+you know without a doubt the email is a scam.  Informing them
+helps them get the scammer shut down, and perhaps can save
+someone else from getting ripped off.<br><br>
+
+Also remember, Paypal/eBay in particular will always use your
+real name when they send you an email, nothing like <b>Dear
+Verified Member</b> or the equivalent.<br><br>
+
+For more information on how to protect yourself in the future from
+these types of scams, you may find this site of use:<br><br>
+
+<a href=http://pages.ebay.com/education/spooftutorial/index.html><font face="verdana, Helvetica, Arial" size="2">http://pages.ebay.com/education/spooftutorial/index.html</font></a><br><br>
+
+Report spoof sites, get them shut down at their source!<br><br>
+
+This is from eBay:  To help our members better protect themselves
+from spoof Web sites, we have developed a new feature for the eBay
+Toolbar called "Account Guard." Account Guard includes an indicator
+of when you are on an eBay or PayPal Website, buttons to report
+fake eBay Websites, and a password notification feature that warns
+you when you may be entering your eBay password into an unverified
+site. To learn more about the eBay Toolbar with Account Guard, open
+a new browser and type <a
+href=http://www.ebay.com/ebay_toolbar>www.ebay.com/ebay_toolbar</a> into
+the address bar. Note that eBay will never send you an email that
+includes a download as an attachment or a link that goes to a page
+with a download.<br><br>
+
+
+
+<br>
+<font size=4>If in doubt, ask us!</font><br><br>
+
+If you think you have received a fraudulent email, you can
+forward the email to us to check out.  This is a free service we
+offer to the public to help reduce internet crime, and deter
+theives from using us to faciliate their criminal behavior since
+as we take the pro-active approach, we'll also gladly work with
+other hosting companies and law enforcement agencies to get the
+malicious site shut down.<br><br>
+
+You can forward your email and questions to us at <a href="mailto:isthisascam@afraid.org">isthisascam@afraid.org</a>.<br><br>
+
+
+<font size=4>In Review:</font><br><br>
+
+<a href="http://www.dpbolvw.net/click-1275023-10360453" target="_top">ZoneAlarm Security Suite</a><img src="http://www.lduhtrp.net/image-1275023-10360453" width="1" height="1" border="0"> - For it's easy to use powerful firewall protection.<br>
+<br>
+
+
+<a href="http://spamarrest.com/affl?397114">Spam Arrest</a> - Put a stop to spam, and malicious email viruses.<br><br>
+
+<a href="http://www.tkqlhce.com/click-1275023-10310247" target="_top" onmouseover="window.status='http://www.pcsecurityshield.com';return true;" onmouseout="window.status=' ';return true;">The Shield Pro 2005</a> - Provides you essential protection from viruses, hackers, and privacy threats.<img src="http://www.awltovhc.com/image-1275023-10310247" width="1" height="1" border="0"><br><br>
+
+<a href=http://pages.ebay.com/ebay%5Ftoolbar/>eBay Toolbar</a> - Packed with features for use with eBay.  Also includes <b>account guard</b> which is the reason it made this list.<br><br>
+
+<br><br>
+<center>
+The contents of this document may absolutely be reproduced/modified without any expressed permission whatsoever.
+</center>
+
+
+</font>
+</td></tr>
+</table>
+<br>
+</center>
+</td>
+
+<td valign="top" bgcolor="white" width="15%">
+<br>
+
+<center>
+<form action="/domain/dnstrace.php">
+<table>
+<tr><td bgcolor="cornflowerblue"><font face="verdana, Helvetica, Arial" size="2" color="white">DNS Auth Trace</font></td></tr>
+<tr><td bgcolor="#eeeeee" align="center"><input onFocus="focusNClearInput(this)" style="color:red;" type="text" name="domain" value="your.domain.com"></td></tr>
+<tr><td align="right" bgcolor="cornflowerblue" colspan="2"><input type="submit" name="submit" value="Trace"></td></tr>
+</table>
+</form>
+</center>
+
+<center>
+<table bgcolor="#cccccc">
+<tr><td bgcolor="#eeeeee">Members:</td><td bgcolor="#eeeeee" align="right"><font color="red">7,801,206</font></td></tr>
+<tr><td bgcolor="#eeeeee">Premium:</td><td bgcolor="#eeeeee" align="right"><font color="red">5,614</font></td></tr>
+<tr><td bgcolor="#eeeeee">Records:</td><td bgcolor="#eeeeee" align="right"><font color="red">13,914,155</font></td></tr>
+<tr><td bgcolor="#eeeeee">Zones:</td><td bgcolor="#eeeeee" align="right"><font color="red">1,277,749</font></td></tr>
+</table>
+</center>
+
+<br>
+
+<center>
+<table>
+<tr><td>
+<font face="Verdana, Helvetica, Arial" size=1>
+
++50 subdomains<br>
++3 stealth flags<br>
+<b><font color=red>W</font><font color=orange>i</font><font color=yellow>l</font><font color=green>d</font><font color=blue>c</font><font color=indigo>a</font><font color=violet>r</font><font color=red>d</font></b> DNS<br>
+Just $5 a month!<br>
+<a href=/premium/>Go premium today!</a>
+<br>
+<br>
+
+<center>
+<a href=/premium/bitcoin/><font size=1>Now accepting Bitcoin</font></a><br>
+<a border=0 href=/premium/bitcoin/><img height=20 width=20 src=/images/bitcoin-logo.jpg></a><br>
+<br>
+</center><!--
+<br>
+<center>
+<a href=/hurricane-harvey/>Join FreeDNS and Support<br>Hurricane Harvey Relief</a><br>
+Raised: $713.52</b>
+</center>
+-->
+</font>
+</td></tr>
+</table>
+</center>
+
+
+</td>
+
+
+</tr>
+<tr><td colspan="3" align="center" bgcolor="white">
+
+<table width="100%" height="100%" border="0" bgcolor="#eeeeee" cellspacing="5">
+	<tr>
+		<td width="50%" align="center" bgcolor="white">
+
+		<table width="80%" border="0">
+		<tr><td width="32"><img alt="exclamation" src="/images/exclaim.gif"></td><td><b>Tip #1</b><br>Keep your email address current in the preferences area.  If you forget your password, the only way you will be able to recover your account, is via the supplied email address.</td></tr>
+		</table>
+
+		</td>
+
+		<td width="50%" align="center" bgcolor="white">
+			<a href="http://www.freebsd.org/"><img border="0" alt="Powered By FreeBSD" src="/images/powerani.gif"></a>
+		</td>
+	</tr>
+</table>
+
+
+
+
+</td></tr>
+<tr><td colspan="3" bgcolor="white">
+<center>
+&copy; 2001-2026 Joshua Anderson, <a href="http://freedns.afraid.org/">Free DNS</a> is currently processing 7,404 DNS queries per second.  (5 min average).<br>
+</center>
+</td></tr>
+<tr><td align="center" colspan="3" bgcolor="white">Rendered in 0.001 seconds</td></tr></table>
+
+
+</body>
+</html>

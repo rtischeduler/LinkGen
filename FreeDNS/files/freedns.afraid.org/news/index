@@ -1,0 +1,1001 @@
+<HTML LANG="EN">
+<HEAD>
+<TITLE>News!</TITLE>
+<style type="text/css">
+.storeuserData {behavior:url(#default#userData);}
+
+body, td, p { font-family: Verdana, Helvetica, Arial; font-size: 13px; color: #000000; }
+
+body { background: cornflowerblue; }
+
+a:link, a:active { color: #000000; }
+a:visited { color: #808080; }
+
+h1 { text-decoration: none;  font-size: 16px;  font-family: Verdana,Helvetica,Arial; font-style: normal; font-weight: bold; }
+
+.error_dialog {
+	text-align: center;
+	margin-top: 0px; 
+}
+.error_exclamation_text {
+  background-image:url('http://freedns.afraid.org/images/exclamation_yellow_tri_mini.gif');
+  background-repeat:no-repeat;
+  padding-left: 25px;
+}
+
+.trd td { background: #CCCCCC; }
+.trl td { background: #EEEEEE; }
+.trd span, .trl span { font-size: smaller; }
+.trd a:link, .trd a:visited, .trl a:link, .trl a:visited { color: #000000; text-decoration: underline; }
+
+
+
+.btn-group .button {
+  background-color: #ffffff;
+  color: black;
+  border: 2px solid #000000;
+  padding: 11px 28px;
+  text-align: center;
+  text-decoration: none;
+  display: inline-block;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  margin: 0px 0px;
+}
+
+.btn-group .button:hover {
+  background-color: #000000;
+  color: white;
+  border: none;
+  padding: 13px 30px;
+}
+
+.button {border-radius: 4px;}
+</style><meta http-equiv="content-type" content="text/html; charset=iso-8859-1">
+<META NAME="Keywords" CONTENT="freedns, free dns, dns, dns hosting, domain hosting, free domain hosting, live dns hosting, fast dns hosting, dynamic dns">
+<META NAME="Description" CONTENT="Free DNS hosting, lets you fully manage your own domain.  Dynamic DNS and Static DNS services available.  You may also create hosts off other domains that we host upon the domain owners consent, we have several domains to choose from!">
+<META NAME="Author" CONTENT="dnsadmin@afraid.org">
+<script type="text/javascript">
+<!--
+function windowOpener() {
+	window.open("/faq/type.php","shockscreen","width=500,height=320,resizable=no,status=no,scrollbars=1");
+}
+
+function windowOpener2() {
+	window.open("/faq/subclone.php","shockscreen","width=500,height=320,resizable=no,status=no,scrollbars=1");
+}
+function focusNClearInput(inputObject) {
+
+    var hasBeenFocused = inputObject.getAttribute("hasBeenFocused") != null;
+
+    if (!hasBeenFocused) {
+        inputObject.setAttribute("hasBeenFocused", "true");
+        inputObject.style.color = "#000000";
+        inputObject.value = "";
+        var thisForm = inputObject.form;
+        for (ii = 0;  ii < thisForm.elements.length; ii++) {
+            if (thisForm.elements[ii].type == "submit"){
+                thisForm.elements[ii].disabled = false;
+            }
+        }
+
+    }
+}
+-->
+</script>
+
+</HEAD>
+<body text="#000000" bgcolor="cornflowerblue" link="#000000" vlink="#808080" alink="#000000">
+
+
+<table border="0" width="100%" cellspacing="5" height="100%">
+
+<tr><td align="right" colspan="3" bgcolor=white><font size="5"><b>News!</b></font></td></tr>
+<tr><td bgcolor="white" valign="top" align="center" width="15%">
+<b>For Members:</b>
+<hr>
+<table width="80%">
+<tr><td>[</td><td align=center><a href="/menu/">Main Menu</a></td><td>]</td></tr>
+<tr><td>[</td><td align=center><a href="/domain/">Domains</a></td><td>]</td></tr>
+<tr><td>[</td><td align=center><a href="/subdomain/">Subdomains</a></td><td>]</td></tr>
+<tr><td>[</td><td align=center><a href="/redirect/">Web Forward</a></td><td>]</td></tr>
+<tr><td>[</td><td align=center><a href="/dynamic/">Dynamic DNS</a></td><td>]</td></tr>
+<tr><td>[</td><td align=center><a href="/reverse/">IPv6 Reverse</a></td><td>]</td></tr>
+<tr><td>[</td><td align=center><a href="/secondary/">Backup DNS</a></td><td>]</td></tr>
+<tr><td>[</td><td align=center><a href="/profile/">Preferences</a></td><td>]</td></tr>
+<tr><td>[</td><td align=center><a href="/domain/registry/">Registry</a></td><td>]</td></tr>
+<tr><td>[</td><td align=center><a href="/logout/">Logout</a></td><td>]</td></tr>
+</table>
+<br><br>
+
+<b>For Everybody:</b>
+<hr>
+<table width="80%">
+<tr><td>[</td><td align=center><a href="/">Home</a></td><td>]</td></tr>
+<tr><td>[</td><td align=center><a href="/resources/">Resources</a></td><td>]</td></tr>
+<tr><td>[</td><td align=center><a href="/about-us/">About Us</a></td><td>]</td></tr>
+<tr><td>[</td><td align=center><a href="/faq/">FAQ</a></td><td>]</td></tr>
+<tr><td>[</td><td align=center><a href="/news/">News</a></td><td>]</td></tr>
+<!-- <tr><td>[</td><td align=center><a href="/forums/">Forums</a></td><td>]</td></tr> -->
+<tr><td>[</td><td align=center><a href="/stats/">DNS Stats</a></td><td>]</td></tr>
+<tr><td>[</td><td align=center><a href="/signup/aup/">AUP/TOS</a></td><td>]</td></tr>
+<tr><td>[</td><td align=center><a href="/contact/">Contact</a></td><td>]</td></tr>
+<tr><td colspan=2>&nbsp;</td></tr>
+<tr><td>[</td><td align=center><a href="/guide/dd-wrt/">Router Setup Guide</a></td><td>]</td></tr>
+
+</table>
+
+<br>
+
+
+
+
+<br>
+
+
+
+
+</td><td bgcolor="white">
+<br>
+<center>
+
+<!--
+<table border=0><tr><td>
+<font color=blue face=verdana size=2>
+
+Thanks for everyone who has signed up as a <a href=/premium/>Premium Member</a> for server re-infastructuring.<br>
+Enough has been raised for 1 1/2 servers in 1 short week.  The new server will <br>
+be up soon.  Additional premium memberships will still go to the 2nd additional server.<br>
+
+Thank you all, <b>seriously</b>. This is going to add further stability, and be a joy to work<br>
+ with an improved infastructure.<br><br>
+<font color=green>8/26/06 - The new server is now alive!  ns3.afraid.org.</font>
+
+</font>
+</td></tr></table>
+<br>
+-->
+
+
+<!--
+<font color=blue face=verdana size=2>
+
+Raising funds for
+server re-infastructuring.<br>
+
+All premium
+membership benefits are doubled!<br>
+
+Ends Aug 25 at 12AM
+
+<a href=/premium/>Sign Up Here!</a><br><br>
+<font color=orange>8/23/06 - 1 server has been paid for 1 year. <font color=green>(STATUS: Ordered)</font></font> - Thank you all<br>
+Server #2 <font color=orange>is now <font color=red><b>46%</b></font> paid for</font>.  <a href=/premium/>Go Premium</a>
+</font>
+<br>
+<br>
+-->
+<center><table width=80%><tr><td bgcolor=cornflowerblue><font face="verdana, Helvetica, Arial" size="2" color="white"><b>2024-04-24 08:59:27, 2 years  ago</b></font></td></tr><tr><td bgcolor=#eeeeee><font face="verdana, Helvetica, Arial" size="2" color="black">April 24 is <a href=https://js-naked-day.org/>JavaScript Naked Day</a>!<br />
+<br />
+Seeing this site that is dedicated to raise awareness of the issue got me to reflect on the state of the web these days.  I also continue to believe the web should fundamentally be able to work without JavaScript.<br />
+<br />
+I also believe scrollbars, pagination, and forward/back buttons should work consistently.</font></td></tr><tr><td>&nbsp;</td></tr><tr><td bgcolor=cornflowerblue><font face="verdana, Helvetica, Arial" size="2" color="white"><b>2023-04-20 09:30:51, 3 years  ago</b></font></td></tr><tr><td bgcolor=#eeeeee><font face="verdana, Helvetica, Arial" size="2" color="black">The node has been upgraded to 2 new SSD drives in a RAID configuration this morning.  The previous disk that has been replaced had device errors, and reached complete failure around 3AM last night.<br />
+<br />
+Traffic continues to be re-routed to an alternate standby system while the rebuild continues taking place.</font></td></tr><tr><td>&nbsp;</td></tr><tr><td bgcolor=cornflowerblue><font face="verdana, Helvetica, Arial" size="2" color="white"><b>2023-04-19 18:24:54, 3 years  ago</b></font></td></tr><tr><td bgcolor=#eeeeee><font face="verdana, Helvetica, Arial" size="2" color="black">The site UI was unavailable due to an issue with one of the frontend systems, this has been identified and being worked on now.</font></td></tr><tr><td>&nbsp;</td></tr><tr><td bgcolor=cornflowerblue><font face="verdana, Helvetica, Arial" size="2" color="white"><b>2022-09-15 11:58:06, 4 years  ago</b></font></td></tr><tr><td bgcolor=#eeeeee><font face="verdana, Helvetica, Arial" size="2" color="black">There was some traffic impact this morning from an unavailable node which affected some networks -- loads have been redistributed this morning in response, something that normally should occur automatically but in this case it did not!  That issue is fixed, and new tests are created against the condition.<br />
+<br />
+The original affected node is also expected to return today.</font></td></tr><tr><td>&nbsp;</td></tr><tr><td bgcolor=cornflowerblue><font face="verdana, Helvetica, Arial" size="2" color="white"><b>2022-06-28 22:37:51, 4 years  ago</b></font></td></tr><tr><td bgcolor=#eeeeee><font face="verdana, Helvetica, Arial" size="2" color="black">I've contacted the registrar regarding the 2 affected domains, and the support staff forwarded it to their engineers.  I've been told to expect a response within 24 hours.<br />
+<br />
+Update 6/29 @ 2:20pm PDT: Just a note to share that I have been reaching out to them periodically for updates yesterday, and today.  They told me they have an escalated ticket open, and they've advised me that they're working on it.<br />
+<br />
+Update 6/29 @ 7:30pm PDT: No response yet, the issue is escalated to the registrar by the registration provider within their platform, I have been advised by support staff that it can take up to 48 hours, rather then 24 hours<br />
+<br />
+Update 6/30 @ 3pm PDT: Escalated support has now responded, working toward resolution.<br />
+<br />
+Update 6/30 @ 6pm PDT: Called in after replying to prior escalation team ticket, verbally confirmed my reply was received by them from 3pm, awaiting their response/resolution (45 mins on phone).<br />
+<br />
+Update 7/1 @ 10am PDT: Called in, re-escalated issue, was advised I would receive a response within 24 hours, emphasized this is affecting a lot of people.<br />
+<br />
+<b>For dynamic dns users, updates to the UI are still functioning, so you can still find the IPs in your account to access via IP</b>.<br />
+<br />
+Despite being quoted short timelines this morning I'm not sure how long this is going to take.  <b>I'd recommend no one delete their existing entries, but if you're in a position to, you may wish to create entries on alternate domains here (or you can use your own domain)</b>.  I will not stop working on this end toward restoration meanwhile.<br />
+<br />
+Update 7/1 @ 4:45pm PDT (35 mins): Called in, support rep noted ticket was already escalated, and rep told me the escalation team also acknowledged it, and knows I keep calling, as was the comment added to the ticket said that they would follow up.<br />
+<br />
+Update 7/2 @ 11:42am PDT (32 mins): Called in, support rep noted no updates, confirmed the existing escalation ticket is still open, waiting for registrar team to respond<br />
+<br />
+Update 7/3 @ 4:30pm PDT : Called in, support rep noted domain has valid contact info and passed verification and saw my attempts to update its info, client-hold is still in place, rep said ticket was moved to registrar administrator, rep apologized advising the registrar is not working on the 4th of July holiday and to not expect a response until after the holiday, and that they're the only ones that can restore its function<br />
+<br />
+Update 7/4 @ 11:32am PDT : Received notification strangled.net has been put into service at 11:01 PDT - responded to this continuing to request assistance regarding ignorelist.com<br />
+<br />
+Update 7/5 @ 2:24pm PDT : Sent another email to registrar requesting an update on status for ignorelist.com in the response to the email that confirmed strangled.net was placed into service yesterday from the registrar.  Preparing to follow up with a phone call today.<br />
+<br />
+Update 7/5 @ 4:42pm PDT : Called in, I was told the status of the ticket was closed.  Rep re-opened the ticket.  Rep attempted to have a verification email sent while I was on the phone, it didn't arrive.  Rep said to wait 24 hours and he will follow up with it, and saw I have called in a number of times.<br />
+<br />
+After call I updated the email to a new one for this domain and and re-verified it again for good measure as was done yesterday.<br />
+<br />
+Update 7/6 @ 11:05am PDT : I received an email from the registrar that the domain ignorelist.com has been placed back into service, and can confirm it is operating again!<br />
+<br />
+Update 7/13 @ 3pm PDT : Looks like jumpingcrab.com is affected similarly, called in regarding this issue, rep advised they escalated it internally, and to wait 1 hour and to call back if its not resolved<br />
+<br />
+Update 7/13 @ 4pm PDT : Called in, looks like there is an escalation open that I was not notified of that led to this domain being deactivated.  Working toward resolution, followed up with written email as I was advised.<br />
+<br />
+Update 7/14 @ 12:30pm PDT : Called in to check status, rep confirmed my last written response I sent was received, and re-opened the escalation and updated the ticket to note I also called in requesting status update, awaiting assistance/response<br />
+<br />
+Update 7/15 @ 8:33am PDT (40 mins) : Called in to check status, rep noted no response yet from their backend ticket and updated the ticket indicating I've been contacting them<br />
+<br />
+Update 7/16 @ 11:03am PDT (19 mins) : Called in to check status, rep confirmed the case is still open and being processed, that its been moved to the appropriate team, and rep was able to coordinate with the registrar themselves, that the other team does not work on the weekends, so I should expect a response on Monday at the earliest, rep noted I have contacted them for followup again in the ticket<br />
+<br />
+Update 7/18 @ 10:20am PDT (15 mins) : Called in, rep noted ticket is still open and has not received updates from the backend team yet, verified contact info, advised to wait 24 hours<br />
+<br />
+Update 7/19 @ 3:42pm PDT (1h 18mins) : Called in, rep contacted his manager, and his manager contacted another team, rep opened new ticket with backend team, given new ticket # - was advised it can take 1-2 business days, backend team noted the ticket was received and they're working on it<br />
+<br />
+Update 7/20 @ 2pm PDT : The registrar seems to not immediately be willing to place this domain back into service despite numerous contact attempts so far.  I'm looking for more options to get additional support on this issue now.  I would recommend not removing the existing entries.  If you are in a position to use another domain name, that may be a quick way to bring service back online for you.  If this is affecting you, I would appreciate if you sent a summary of how you were using the domain name, here's my <a href=/tools/contact.php?user_id=1&subject=jumpingcrab.com>quick contact form</a><br />
+<br />
+Update 7/26 @ 12pm : Great news, jumpingcrab.com has been restored!  This domain is being transferred out now after the level of unsatisfactory service and support that was experienced from the upstream provider.<br />
+<br />
+Thanks everyone who was affected for your kind words, support, and patience and especially the <a href=/pricing/>premium support</a> throughout this process from those who are able!</font></td></tr><tr><td>&nbsp;</td></tr><tr><td bgcolor=cornflowerblue><font face="verdana, Helvetica, Arial" size="2" color="white"><b>2022-06-28 21:43:16, 4 years  ago</b></font></td></tr><tr><td bgcolor=#eeeeee><font face="verdana, Helvetica, Arial" size="2" color="black">2 domains (ignorelist.com, and strangled.net) are currently experiencing a delegation issue and are not resolving, I'm working with the registrar to find out more</font></td></tr><tr><td>&nbsp;</td></tr><tr><td bgcolor=cornflowerblue><font face="verdana, Helvetica, Arial" size="2" color="white"><b>2021-09-03 20:40:38, 5 years  ago</b></font></td></tr><tr><td bgcolor=#eeeeee><font face="verdana, Helvetica, Arial" size="2" color="black">There has been a IP change - ns1. has been redeployed to 150.238.42.12</font></td></tr><tr><td>&nbsp;</td></tr><tr><td bgcolor=cornflowerblue><font face="verdana, Helvetica, Arial" size="2" color="white"><b>2021-06-21 10:43:33, 5 years  ago</b></font></td></tr><tr><td bgcolor=#eeeeee><font face="verdana, Helvetica, Arial" size="2" color="black">Today there is a scheduled datacenter move.  The site's UI and web interface may be unreachable for what could be up to 4 hours, (though the aim is 2 hours or less, dns will continue to function meanwhile).<br />
+<br />
+The site UI will be unreachable for the duration.  (The UI server is being physically migrated to a new facility today).  Thanks for your patience.<br />
+<br />
+UPDATE (3:55PM): Migration of the UI to its new home has been successfully completed!  Time taken was about 2 hours.</font></td></tr><tr><td>&nbsp;</td></tr><tr><td bgcolor=cornflowerblue><font face="verdana, Helvetica, Arial" size="2" color="white"><b>2020-05-31 15:23:15, 6 years  ago</b></font></td></tr><tr><td bgcolor=#eeeeee><font face="verdana, Helvetica, Arial" size="2" color="black">The intermediary chains here have all been updated today.  This issue affected a lot of sites across the Internet and was documented on many forums and blogs.<br />
+<br />
+It turned out the intermediary chain was 20 years old, and was still being bundled together with new issued certificates, even for mine which were all refreshed only 3 months ago.<br />
+<br />
+Today's change should help with any older installations / out of date root stores to work properly again.</font></td></tr><tr><td>&nbsp;</td></tr><tr><td bgcolor=cornflowerblue><font face="verdana, Helvetica, Arial" size="2" color="white"><b>2020-05-30 10:42:52, 6 years  ago</b></font></td></tr><tr><td bgcolor=#eeeeee><font face="verdana, Helvetica, Arial" size="2" color="black">if you have an out of date CA root store in your TLS client, automatic dynamic updates (over TLS only) may not be working for you starting today due to a upstream TLS provider chain key change.<br />
+<br />
+The current keys are valid, and rigorously tested/verified to work for all modern updated installations and browsers and test as grade A, though the change is upstream in the signing chain.<br />
+<br />
+If this affects you, in a pinch you could update your TLS installation, or in the case of wget use the --no-check-certificate option, or do plaintext updates as a stopgap.  (The keys are easily changeable).<br />
+<br />
+Meanwhile, in light of many legacy devices making unattended updates, I'm evaluating acquiring keys from a different TLS provider in the interim that may exist in older client installs.<br />
+<br />
+Update: It turns out this issue is affecting a lot of sites all across the Internet due to a 20 year old chain certification expiration.  Updates to the intermediary chain are in the works now.</font></td></tr><tr><td>&nbsp;</td></tr><tr><td bgcolor=cornflowerblue><font face="verdana, Helvetica, Arial" size="2" color="white"><b>2020-04-24 18:35:56, 6 years  ago</b></font></td></tr><tr><td bgcolor=#eeeeee><font face="verdana, Helvetica, Arial" size="2" color="black">Today's upgrades to the site have been finished!  FreeDNS is now operating on more powerful hardware.<br />
+<br />
+I believe most of the transitional issues have been identified and fixed today, but some tasks still do remain, I will continue to monitor and work through any remaining ongoing issues as some of the final adaptations to the transition and tunings are worked through and completed.<br />
+<br />
+<3 you all, and hope you're staying safe.  Feel free to reach out to me there is anything I can help you out with.<br />
+<br />
+Thank you for your love and continued <a href=/pricing/>premium support</a> as well for those who are able to contribute!</font></td></tr><tr><td>&nbsp;</td></tr><tr><td bgcolor=cornflowerblue><font face="verdana, Helvetica, Arial" size="2" color="white"><b>2019-10-25 22:02:18, 7 years  ago</b></font></td></tr><tr><td bgcolor=#eeeeee><font face="verdana, Helvetica, Arial" size="2" color="black">The web forwarder where free accounts live is on is under maintenance by the provider as of today.<br />
+<br />
+As a reminder having a <a href=/pricing/>premium account</a> here does use multiple web forwarding servers for redundancy, and are provisioned immediately.<br />
+<br />
+Update Nov 4, 2019: Shifting traffic to another temporary system while provider still continues to address the original system issue.<br />
+<br />
+Update Nov 5, 2019: Service has been restored to new location, original system has also had a chassis change, and been restored.</font></td></tr><tr><td>&nbsp;</td></tr><tr><td bgcolor=cornflowerblue><font face="verdana, Helvetica, Arial" size="2" color="white"><b>2019-03-30 09:31:44, 7 years  ago</b></font></td></tr><tr><td bgcolor=#eeeeee><font face="verdana, Helvetica, Arial" size="2" color="black">The web forwarder where free accounts live is on is physically being moved to a new building location since 2:30am PST due to a provider equipment consolidation.<br />
+<br />
+They are working to restore it in the new facility and re-attach it and bring it back up.<br />
+<br />
+As a reminder having a <a href=/pricing/>premium account</a> here does use multiple web forwarding servers for redundancy, and are provisioned immediately.</font></td></tr><tr><td>&nbsp;</td></tr><tr><td bgcolor=cornflowerblue><font face="verdana, Helvetica, Arial" size="2" color="white"><b>2019-03-06 17:20:37, 7 years  ago</b></font></td></tr><tr><td bgcolor=#eeeeee><font face="verdana, Helvetica, Arial" size="2" color="black">The 'backup dns' implementation is in the process of being relocated, and will be coming online with a new IP address.<br />
+<br />
+A notification with the new IP will be sent to affected users.</font></td></tr><tr><td>&nbsp;</td></tr><tr><td bgcolor=cornflowerblue><font face="verdana, Helvetica, Arial" size="2" color="white"><b>2018-07-19 21:11:53, 8 years  ago</b></font></td></tr><tr><td bgcolor=#eeeeee><font face="verdana, Helvetica, Arial" size="2" color="black">Thank you members for your generous support during Hurricane Harvey's fundraiser last year!<br />
+<br />
+Most of it went to <a href=https://www.allhandsandhearts.org/>All Hands and Hearts</a> (an all volunteer non-profit organization).<br />
+<br />
+The remaining portion went to the HEB grocery chain, they were swift on the scene with deployments of mobile kitchens based on their emergency preparedness plan out of the gate.<br />
+<br />
+<img src=/images/ah_card_inside.jpg><br><br />
+<img src=/images/ah_card_front.jpg><br></font></td></tr><tr><td>&nbsp;</td></tr><tr><td bgcolor=cornflowerblue><font face="verdana, Helvetica, Arial" size="2" color="white"><b>2018-06-13 13:51:30, 8 years  ago</b></font></td></tr><tr><td bgcolor=#eeeeee><font face="verdana, Helvetica, Arial" size="2" color="black">Maintenance has been in progress for ns1. since yesterday morning.<br />
+<br />
+The datacenter performed scheduled maintenance around 2AM, physically moving the server (the entire physical rack) within their datacenter, and it seems for one reason or another, the system did not survive the move, and was damaged in the process.<br />
+<br />
+It is in the process of being rebuilt and brought online now.<br />
+<br />
+Impact: This has had some effects on the IPv6-only update interface, and the nightly broken check, and to outgoing mails.  These affected items should now be restored.</font></td></tr><tr><td>&nbsp;</td></tr><tr><td bgcolor=cornflowerblue><font face="verdana, Helvetica, Arial" size="2" color="white"><b>2017-09-04 22:18:45, 9 years  ago</b></font></td></tr><tr><td bgcolor=#eeeeee><font face="verdana, Helvetica, Arial" size="2" color="black">Not DNS related, but a PSA... did you know the EPA mandates your local water be tested and those results be made available to you?  I learned my water company published this data which contains numerous carcinogens and some registered radioactivity that is being fed to the region.  Check yours, and respond appropriately to protect you and your family.  Much of the contamination is not on purpose, there's no conspiracy, but is still an issue.  Take advantage of the data in your area to make well informed decisions.</font></td></tr><tr><td>&nbsp;</td></tr><tr><td bgcolor=cornflowerblue><font face="verdana, Helvetica, Arial" size="2" color="white"><b>2017-04-09 14:19:50, 9 years  ago</b></font></td></tr><tr><td bgcolor=#eeeeee><font face="verdana, Helvetica, Arial" size="2" color="black">Support for CAA records has been added.</font></td></tr><tr><td>&nbsp;</td></tr><tr><td bgcolor=cornflowerblue><font face="verdana, Helvetica, Arial" size="2" color="white"><b>2017-02-23 10:56:20, 9 years  ago</b></font></td></tr><tr><td bgcolor=#eeeeee><font face="verdana, Helvetica, Arial" size="2" color="black">The web forwarder where free accounts live is on a network which is having a problem since this AM.  They are working to resolve the issue, and I am continuing to monitor the situation with them.<br />
+<br />
+As a reminder having a <a href=/premium/>premium account</a> here does use multiple web forwarding servers for redundancy, and are provisioned immediately.</font></td></tr><tr><td>&nbsp;</td></tr><tr><td bgcolor=cornflowerblue><font face="verdana, Helvetica, Arial" size="2" color="white"><b>2016-11-18 14:15:10, 10 years  ago</b></font></td></tr><tr><td bgcolor=#eeeeee><font face="verdana, Helvetica, Arial" size="2" color="black">mooo.com was yanked from freedns.afraid.org by the registrar this AM.  I was able to re-acquire delegation again very rapidly and sort out the details with the registrar and confirm delegations were corrected around 11AM today.  A users site on this domain created the issue that led to it.<br />
+<br />
+Due to DNS caching there may be lingering effects on some networks, which is normal anytime any domain nameserver delegations are messed with for any domain for any reason - this is because TLD level caching at the .com level, not because the issue hasn't already been fixed several hours ago.<br />
+<br />
+Unfortunately I had no warning, I did share about the disproportional impact to my users due to DNS caching to the registrar, hopefully such a issue does not re-occur.  They have not given me much trouble in the past for many years of reliable service however I do not want this to happen again from them.<br />
+<br />
+I also want to say thank you for several of you very proactive/responsive in observing and quickly emailing me about it, which I sincerely appreciate, even though I couldn't individually respond at that moment - it absolutely painted a very clear picture very quickly and helped get it rapidly restored and I consider your messages helpful to the process.</font></td></tr><tr><td>&nbsp;</td></tr><tr><td bgcolor=cornflowerblue><font face="verdana, Helvetica, Arial" size="2" color="white"><b>2016-03-10 10:40:07, 10 years  ago</b></font></td></tr><tr><td bgcolor=#eeeeee><font face="verdana, Helvetica, Arial" size="2" color="black">The web forwarder where free accounts live is on a network which is having a problem today.  Their site and ticket system are down, but they have acknowledged the problem on Twitter and are working to restore it.<br />
+<br />
+If you run a critical service, having a <a href=/premium/>premium account</a> here does use multiple web forwarding servers for redundancy, and are provisioned immediately.</font></td></tr><tr><td>&nbsp;</td></tr><tr><td bgcolor=cornflowerblue><font face="verdana, Helvetica, Arial" size="2" color="white"><b>2016-03-05 07:01:39, 10 years  ago</b></font></td></tr><tr><td bgcolor=#eeeeee><font face="verdana, Helvetica, Arial" size="2" color="black">As of yesterday all of your dns modifications are being done via a dedicated SSD of its own, which has improved the responsiveness of the site and web interface by increasing the amount of available storage throughput.</font></td></tr><tr><td>&nbsp;</td></tr><tr><td bgcolor=cornflowerblue><font face="verdana, Helvetica, Arial" size="2" color="white"><b>2016-02-17 21:31:33, 10 years  ago</b></font></td></tr><tr><td bgcolor=#eeeeee><font face="verdana, Helvetica, Arial" size="2" color="black">The dynamic dns interface now has native IPv6 support, and shorter update URLs available, check out version 2 in the dynamic dns section.</font></td></tr><tr><td>&nbsp;</td></tr><tr><td bgcolor=cornflowerblue><font face="verdana, Helvetica, Arial" size="2" color="white"><b>2014-11-13 21:14:01, 12 years  ago</b></font></td></tr><tr><td bgcolor=#eeeeee><font face="verdana, Helvetica, Arial" size="2" color="black">Hey guys.. I hope you're having fun with all of your sites/projects!  I have really enjoyed running this project, and chatting with many of you when you've had questions.<br />
+<br />
+Not a lot to report here, just thinking about you all and your cool projects, and the impact you've had on me.<br />
+<br />
+I did recently re-implement the synchronization system (this is the 3rd 'from the ground up' re-design).<br />
+<br />
+The last sync system (sync-v2) worked faithfully for about 7 years - it was a 'chat' system, where all slaves listened on a persistent live socket for something to happen.  This was awesome for years - at the time, it spent a lot of the time waiting for something to happen.  The strength was that it could immediately implement a DNS change the very second it occurred.<br />
+<br />
+Over time (this year), something happened, though (a good problem, really...).  More updates were happening faster then it could keep up with occasionally at brief times.  I started to notice occasional periods where a lot of updates were occurring, and some of the most latency/distant slaves were falling behind.  The killer was the round-trip latency.  This was firing all kinds of alarms and alerts to me.  Rarely did a user notice, but I did, and when I started investigating, thats what I would find.<br />
+<br />
+Stability and synchronization are really important to me, and I felt like the last design was starting to get challenged by a busy pipeline.<br />
+<br />
+Enter the new design (sync-v3)!  Now, rather then a persistent socket / chat system, all changes are bundled together and stored in RAM, and shoved down a socket in one direction as a single bundle/blob each 5 seconds, and replayed on the slaves from a single staged journal.  This is great because its no longer a round trip/chat type of implementation.  Its wrapping up all of the changes into a single burst, and shoving them down the pipe at once.  It took me about 2 weeks to reach the new design, and about 4 days implementing it.  Isn't it funny how more time goes into thinking about things, then actually doing things?  (Anyone else experience this?)  I'm happy to report the transition to the new implementation seems to be working quite well!<br />
+<br />
+I'd like to say thanks for your continued premium support!  Still zero ads here!  Aiming to continue providing a awesome real time utility for you all, inline with my beliefs on what the Internet should be like.</font></td></tr><tr><td>&nbsp;</td></tr><tr><td bgcolor=cornflowerblue><font face="verdana, Helvetica, Arial" size="2" color="white"><b>2014-08-30 11:02:26, 12 years  ago</b></font></td></tr><tr><td bgcolor=#eeeeee><font face="verdana, Helvetica, Arial" size="2" color="black">The web interface was unreachable last night starting around 4AM.  I saw that I was running low on disk space leading up to it - but I thought I had a bit more time before running out, sorry for the inconvenience.  This was corrected first thing this AM, I have freed a whole lot of space since then.  (DNS resolution was not affected).</font></td></tr><tr><td>&nbsp;</td></tr><tr><td bgcolor=cornflowerblue><font face="verdana, Helvetica, Arial" size="2" color="white"><b>2014-06-27 16:43:10, 12 years  ago</b></font></td></tr><tr><td bgcolor=#eeeeee><font face="verdana, Helvetica, Arial" size="2" color="black">NS4 has been placed into maintenance for a hard disk replacement.</font></td></tr><tr><td>&nbsp;</td></tr><tr><td bgcolor=cornflowerblue><font face="verdana, Helvetica, Arial" size="2" color="white"><b>2014-04-19 19:29:28, 12 years  ago</b></font></td></tr><tr><td bgcolor=#eeeeee><font face="verdana, Helvetica, Arial" size="2" color="black">The web forwards that free accounts reside on has been unavailable today.  I became immediately aware of the issue, they are continuing to work to restore service.<br />
+<br />
+The web forwards for premium users that are supporting freedns.afraid.org continue to function via a redundant path.  If you choose to activate a premium account of any size your web forwards will immediately be copied and activated into the redundant system (this has been true for some time).</font></td></tr><tr><td>&nbsp;</td></tr><tr><td bgcolor=cornflowerblue><font face="verdana, Helvetica, Arial" size="2" color="white"><b>2014-04-14 21:45:05, 12 years  ago</b></font></td></tr><tr><td bgcolor=#eeeeee><font face="verdana, Helvetica, Arial" size="2" color="black">I'm glad to report tonights maintenance disruptions were in the name of performance tuning, and it has been fruitful and has reduced server load.<br />
+<br />
+I am no longer seeing those mini-connection pileups at some of those busy moments.</font></td></tr><tr><td>&nbsp;</td></tr><tr><td bgcolor=cornflowerblue><font face="verdana, Helvetica, Arial" size="2" color="white"><b>2014-04-14 21:39:43, 12 years  ago</b></font></td></tr><tr><td bgcolor=#eeeeee><font face="verdana, Helvetica, Arial" size="2" color="black">I've gotten a few questions regarding the heartbleed bug CVE-2014-0160 - freedns.afraid.org was not running any vulnerable versions of OpenSSL, and therefore was not affected, thankfully.  All systems were assessed upon hearing the news.  That was one nasty bug!</font></td></tr><tr><td>&nbsp;</td></tr><tr><td bgcolor=cornflowerblue><font face="verdana, Helvetica, Arial" size="2" color="white"><b>2014-02-22 14:31:05, 12 years  ago</b></font></td></tr><tr><td bgcolor=#eeeeee><font face="verdana, Helvetica, Arial" size="2" color="black">ns2. encountered a failed disk and was offline.  It has been reinstalled and online today with a new disk and put back into service.</font></td></tr><tr><td>&nbsp;</td></tr><tr><td bgcolor=cornflowerblue><font face="verdana, Helvetica, Arial" size="2" color="white"><b>2013-08-18 03:01:09, 13 years  ago</b></font></td></tr><tr><td bgcolor=#eeeeee><font face="verdana, Helvetica, Arial" size="2" color="black">Database rebuild this AM has been completed, which took about 3 hours.  This process freed up a lot of space that was being held by the db engine.  <br />
+<br />
+The primary config was modified so such space is compartmentalized, and easier to incrementally trim in the future.</font></td></tr><tr><td>&nbsp;</td></tr><tr><td bgcolor=cornflowerblue><font face="verdana, Helvetica, Arial" size="2" color="white"><b>2013-07-21 06:01:16, 13 years  ago</b></font></td></tr><tr><td bgcolor=#eeeeee><font face="verdana, Helvetica, Arial" size="2" color="black">ns4 has encountered a failed hard disk a short while ago, and is in the process of being rebuilt.</font></td></tr><tr><td>&nbsp;</td></tr><tr><td bgcolor=cornflowerblue><font face="verdana, Helvetica, Arial" size="2" color="white"><b>2013-06-08 11:04:08, 13 years  ago</b></font></td></tr><tr><td bgcolor=#eeeeee><font face="verdana, Helvetica, Arial" size="2" color="black">The resolvers are receiving heavy amounts of traffic, appears ongoing.  I was online at the time it started, and responded immediately when it started.  I am continuing to monitor it.<br />
+<br />
+UPDATE: Looks like levels have returned to normal.</font></td></tr><tr><td>&nbsp;</td></tr><tr><td bgcolor=cornflowerblue><font face="verdana, Helvetica, Arial" size="2" color="white"><b>2013-04-30 18:54:32, 13 years  ago</b></font></td></tr><tr><td bgcolor=#eeeeee><font face="verdana, Helvetica, Arial" size="2" color="black">Replaced a failed disk in the primary server today.  The user interface had experienced some disruption during this process while data synchronization was performed.<br />
+<br />
+kernel: ad6: FAILURE - READ_DMA48 status=51READY,DSC,ERROR error=40UNCORRECTABLE LBA=2593909119</font></td></tr><tr><td>&nbsp;</td></tr><tr><td bgcolor=cornflowerblue><font face="verdana, Helvetica, Arial" size="2" color="white"><b>2012-07-21 17:18:06, 14 years  ago</b></font></td></tr><tr><td bgcolor=#eeeeee><font face="verdana, Helvetica, Arial" size="2" color="black">Yesterday ns4.afraid.org started experiencing bad sectors on its hard disk, first there was 3, then 5, then 10, then 13 within 12 hours.  Monitoring caught this early before any data errors.  Today there is 54.<br />
+<br />
+I am working on having a replacement disk up and running tonight, it will be unreachable during this time, however DNS will continue to function via the other systems.</font></td></tr><tr><td>&nbsp;</td></tr><tr><td bgcolor=cornflowerblue><font face="verdana, Helvetica, Arial" size="2" color="white"><b>2012-04-23 13:21:52, 14 years  ago</b></font></td></tr><tr><td bgcolor=#eeeeee><font face="verdana, Helvetica, Arial" size="2" color="black">I saw a flood today directed toward all of the DNS servers.  I moved traffic to bring service back up as quickly as I could.<br />
+<br />
+The attack is still ongoing, service has been restored, I am continuing to monitor it.</font></td></tr><tr><td>&nbsp;</td></tr><tr><td bgcolor=cornflowerblue><font face="verdana, Helvetica, Arial" size="2" color="white"><b>2012-04-13 23:35:51, 14 years  ago</b></font></td></tr><tr><td bgcolor=#eeeeee><font face="verdana, Helvetica, Arial" size="2" color="black">Yesterday the frontend webserver and mail server crashed with a disk device failure.  While monitoring for many early indicators, there was no warning with this that I could see.  I was online at the time, and moved web traffic elsewhere within a few minutes, and today I moved mail to a different host all together.<br />
+<br />
+I've been messing with the recovery of it this afternoon/evening, the old drive in the last system appears to be pretty well done.<br />
+<br />
+g_vfs_done():ad10s1a[READ(offset=-1150950322940674048, length=16384)]error = 5<br />
+g_vfs_done():ad10s1a[READ(offset=-1150950322940674048, length=16384)]error = 5<br />
+g_vfs_done():ad10s1a[READ(offset=-1150950322940674048, length=16384)]error = 5<br />
+<br />
+/dev/ad10s1a  929779968 -217577473051816644 217577473907214216 -25435830095%    /mnt/toasted</font></td></tr><tr><td>&nbsp;</td></tr><tr><td bgcolor=cornflowerblue><font face="verdana, Helvetica, Arial" size="2" color="white"><b>2012-03-29 18:20:33, 14 years  ago</b></font></td></tr><tr><td bgcolor=#eeeeee><font face="verdana, Helvetica, Arial" size="2" color="black">Free accounts not accessed at least once every 6 months will be considered dormant and unloaded from memory.<br />
+<br />
+This is meant to keep a handle on some of the long tail account buildup that has accumulated over a period of several years.  I am setting up a system of graceful notifications for this.  This will not apply to premium members supporting the project.</font></td></tr><tr><td>&nbsp;</td></tr><tr><td bgcolor=cornflowerblue><font face="verdana, Helvetica, Arial" size="2" color="white"><b>2012-02-22 19:23:52, 14 years  ago</b></font></td></tr><tr><td bgcolor=#eeeeee><font face="verdana, Helvetica, Arial" size="2" color="black">I am in the process of adding more capacity for the premium users, and making some major changes for increased stability.  This will be available soon, I am excited to roll it out.  Thanks for those who are supporting the project with premium memberships.<br />
+<br />
+ns1 is at a moved address still, its original continues to see heavy amounts of malicious traffic that is being successfully mitigated, once the malicious traffic subsides, it will be moved back.</font></td></tr><tr><td>&nbsp;</td></tr><tr><td bgcolor=cornflowerblue><font face="verdana, Helvetica, Arial" size="2" color="white"><b>2012-02-17 12:19:06, 14 years  ago</b></font></td></tr><tr><td bgcolor=#eeeeee><font face="verdana, Helvetica, Arial" size="2" color="black">Service is restored to ns2 ns3 ns4 filtering was mitigating some of it happening for many hours through the night, now no more malicious queries are happening and levels are back to normal.  I will be moving traffic back to the original IPs in the short term.<br />
+<br />
+ns1 has a hardware issue I am pretty sure, its taking some time to get it narrowed down though.  The datacenter required me to format the entire server for the IRQ storm issue where the IRQ is associated with one of the 2 bonded nic's.  I think its bad nic/port/cable/driver, they would not look any further until I formatted it.  This happened to be at the same time as the other servers all fell under attack targeted toward some user's site - not at all related to the IRQ problem, so I thought they were blaming the attack on the previous IRQ storm issue wrongly, and that caused some confusion in our discussions.<br />
+<br />
+Levels are flowing normal while this rebuild happens on ns1 which was unfortunate timing for it to have a issue of its own.  I could have put that additional capacity to use yesterday/last night.  It is the newest server, and I am certain would have contributed.  Once things settle down here I will work on some longer term changes.</font></td></tr><tr><td>&nbsp;</td></tr><tr><td bgcolor=cornflowerblue><font face="verdana, Helvetica, Arial" size="2" color="white"><b>2012-02-16 18:57:18, 14 years  ago</b></font></td></tr><tr><td bgcolor=#eeeeee><font face="verdana, Helvetica, Arial" size="2" color="black">Service is partially restored, I expect will be fully restored soon. ns3 and ns4 have both been moved, ns1 is currently disconnected due to provider seemingly confusing yesterday's issue with todays, the problem domain has been pulled at the TLD level, complete restoration is still ongoing.</font></td></tr><tr><td>&nbsp;</td></tr><tr><td bgcolor=cornflowerblue><font face="verdana, Helvetica, Arial" size="2" color="white"><b>2012-02-16 15:23:06, 14 years  ago</b></font></td></tr><tr><td bgcolor=#eeeeee><font face="verdana, Helvetica, Arial" size="2" color="black">We are experiencing a flood of queries incoming to someone's domain, ns3. has been moved to a different IP, working to restore service.</font></td></tr><tr><td>&nbsp;</td></tr><tr><td bgcolor=cornflowerblue><font face="verdana, Helvetica, Arial" size="2" color="white"><b>2012-02-15 23:11:00, 14 years  ago</b></font></td></tr><tr><td bgcolor=#eeeeee><font face="verdana, Helvetica, Arial" size="2" color="black">One of ns1.afraid.org's network devices started experiencing a IRQ storm in what looks like a bad network card or possible driver issue.<br />
+<br />
+This curiosity was quickly discovered as it caused network flooding over 1 million packets per second and had to be disconnected from the network as to not disrupt other systems.<br />
+<br />
+DNS continues to function via the other servers while ns1 is under restorative maintenance.</font></td></tr><tr><td>&nbsp;</td></tr><tr><td bgcolor=cornflowerblue><font face="verdana, Helvetica, Arial" size="2" color="white"><b>2011-11-09 20:39:23, 15 years  ago</b></font></td></tr><tr><td bgcolor=#eeeeee><font face="verdana, Helvetica, Arial" size="2" color="black">I have received reports of Google seeing DNS timeouts from users as of Oct 31.  <br />
+<br />
+This has been identified and fixed.  The issue was queries were coming in, but responses were leaving on the wrong network, and packets were likely getting dropped within the ISP's network.  Unfortunately, the monitoring system still saw the DNS traffic activity, and reported All OK.<br />
+<br />
+To keep this from happening again, I have coded in some changes to the monitoring system.  The health check is now sourced from a secondary IP on an external network which is forwarded to the alternate instance (instead of just a local test on each DNS server, as I had been doing prior).  The effect, is to require the responses to traverse the Internet with an answer that exists only exclusively in the alternate instance, before the service can be considered OK.<br />
+<br />
+Thanks for those who have reported the issue.  Such a case will now raise an internal notification.</font></td></tr><tr><td>&nbsp;</td></tr><tr><td bgcolor=cornflowerblue><font face="verdana, Helvetica, Arial" size="2" color="white"><b>2011-11-09 16:49:48, 15 years  ago</b></font></td></tr><tr><td bgcolor=#eeeeee><font face="verdana, Helvetica, Arial" size="2" color="black">ns3.afraid.org is receiving a memory upgrade this evening.  It will return online shortly with twice the memory capacity.</font></td></tr><tr><td>&nbsp;</td></tr><tr><td bgcolor=cornflowerblue><font face="verdana, Helvetica, Arial" size="2" color="white"><b>2011-11-07 19:28:52, 15 years  ago</b></font></td></tr><tr><td bgcolor=#eeeeee><font face="verdana, Helvetica, Arial" size="2" color="black">Premium users have been moved to their own web forwarder today.<br />
+<br />
+I had moved the web forward system to a different provider 2 weeks ago - it seems that this provider has null routed the IP since yesterday, likely due to an attack.<br />
+<br />
+I have been unable to reach them regarding this matter today.  I am making  adjustments to restore service to the free users this evening by rebuilding all the dns zones with some different IPs.</font></td></tr><tr><td>&nbsp;</td></tr><tr><td bgcolor=cornflowerblue><font face="verdana, Helvetica, Arial" size="2" color="white"><b>2011-10-27 14:41:43, 15 years  ago</b></font></td></tr><tr><td bgcolor=#eeeeee><font face="verdana, Helvetica, Arial" size="2" color="black">ns1.afraid.org has moved from 67.19.72.206 to 50.23.197.95</font></td></tr><tr><td>&nbsp;</td></tr><tr><td bgcolor=cornflowerblue><font face="verdana, Helvetica, Arial" size="2" color="white"><b>2011-10-26 21:12:30, 15 years  ago</b></font></td></tr><tr><td bgcolor=#eeeeee><font face="verdana, Helvetica, Arial" size="2" color="black">Some code upgrades have been installed in the sync system today.  The site now uses a log of journaled updates that can be replayed back from any time in history based on time, rather then tracking individual states of zones between servers.<br />
+<br />
+I believe this will improve the reliability of the sync system by allowing a server to be brought back into sync after maintenance, or network troubles more reliably.  The way dns zones are built has also been re-implemented.</font></td></tr><tr><td>&nbsp;</td></tr><tr><td bgcolor=cornflowerblue><font face="verdana, Helvetica, Arial" size="2" color="white"><b>2011-10-18 05:21:33, 15 years  ago</b></font></td></tr><tr><td bgcolor=#eeeeee><font face="verdana, Helvetica, Arial" size="2" color="black">ns2. will be offline while its previous configuration is restored.  This process typically takes 2 to 4 hours.<br />
+<br />
+DNS will continue to function via the other DNS servers.  This will restore 'Backup DNS' functionality.</font></td></tr><tr><td>&nbsp;</td></tr><tr><td bgcolor=cornflowerblue><font face="verdana, Helvetica, Arial" size="2" color="white"><b>2011-10-17 09:45:40, 15 years  ago</b></font></td></tr><tr><td bgcolor=#eeeeee><font face="verdana, Helvetica, Arial" size="2" color="black">There has been some heavy DNS traffic today that has disrupted the flows of the service.<br />
+<br />
+I made some changes moved ns3. to a fresh IP, and initiated conversation with all network providers each server is on to see if they can enable any mitigation for the traffic flood.<br />
+<br />
+NS1 CPU was exhausted - requested upstream filtering, not much luck this time<br />
+NS2 CPU was exhausted - was answering most of queries, though dropping many<br />
+NS3 Network was exhausted - high rate of packet loss at the network level<br />
+NS4 Network was exhausted - offline, null routed by provider<br />
+<br />
+I decided to start building up a DNS instance with a static NSD config as an emergency solution, I had only tested it earlier this year.  It took 40 minutes each time I tried to load the config - if any errors it would have to be started over.  Took a bit of massaging to get it into a loadable state, but now this seems to be carrying things on NS2.  I will continue work on the issue.<br />
+<br />
+Update: NS4 has been restored by provider<br />
+Update: All zones have been rebuilt on the master and installed on NS2 - some zones that are not updated frequently were not installed initially.</font></td></tr><tr><td>&nbsp;</td></tr><tr><td bgcolor=cornflowerblue><font face="verdana, Helvetica, Arial" size="2" color="white"><b>2011-10-17 06:22:28, 15 years  ago</b></font></td></tr><tr><td bgcolor=#eeeeee><font face="verdana, Helvetica, Arial" size="2" color="black">Seeing a lot of heavy traffic this AM.<br />
+<br />
+Moving ns3. to 72.20.15.62</font></td></tr><tr><td>&nbsp;</td></tr><tr><td bgcolor=cornflowerblue><font face="verdana, Helvetica, Arial" size="2" color="white"><b>2011-06-13 15:11:21, 15 years  ago</b></font></td></tr><tr><td bgcolor=#eeeeee><font face="verdana, Helvetica, Arial" size="2" color="black">DNS servers have been receiving heavy amounts of traffic since 10AM PST<br />
+<br />
+ns4. has been moved to 69.42.215.254 to try and restore service - efforts to restore full functionality are still ongoing.</font></td></tr><tr><td>&nbsp;</td></tr><tr><td bgcolor=cornflowerblue><font face="verdana, Helvetica, Arial" size="2" color="white"><b>2011-05-28 03:02:43, 15 years  ago</b></font></td></tr><tr><td bgcolor=#eeeeee><font face="verdana, Helvetica, Arial" size="2" color="black">ns2 has been put back into service with a replaced hard disk</font></td></tr><tr><td>&nbsp;</td></tr><tr><td bgcolor=cornflowerblue><font face="verdana, Helvetica, Arial" size="2" color="white"><b>2011-05-27 01:52:32, 15 years  ago</b></font></td></tr><tr><td bgcolor=#eeeeee><font face="verdana, Helvetica, Arial" size="2" color="black">ns2 just had a hard drive failure moments ago, and is rebooting its self.<br />
+<br />
+g_vfs_done():ad4s1f[READ(offset=147842723840, length=53248)]error = 5<br />
+vnode_pager_getpages: I/O read error<br />
+ad4: TIMEOUT - READ_DMA48 retrying (1 retry left) LBA=561213151<br />
+ad4: TIMEOUT - READ_DMA48 retrying (0 retries left) LBA=561213151<br />
+ad4: FAILURE - READ_DMA48 timed out LBA=561213151<br />
+<br />
+Once a replacement disk is installed it will be returned to service, but will be unavailable meanwhile.</font></td></tr><tr><td>&nbsp;</td></tr><tr><td bgcolor=cornflowerblue><font face="verdana, Helvetica, Arial" size="2" color="white"><b>2011-05-27 01:23:32, 15 years  ago</b></font></td></tr><tr><td bgcolor=#eeeeee><font face="verdana, Helvetica, Arial" size="2" color="black">ns4.afraid.org has been moved from 208.43.71.243 to 174.128.246.102</font></td></tr><tr><td>&nbsp;</td></tr><tr><td bgcolor=cornflowerblue><font face="verdana, Helvetica, Arial" size="2" color="white"><b>2011-05-11 12:50:48, 15 years  ago</b></font></td></tr><tr><td bgcolor=#eeeeee><font face="verdana, Helvetica, Arial" size="2" color="black">It looks like service to mooo.com has just been restored.<br />
+<br />
+As a reminder, it may take as long as 3 days to fully be restored across the entire internet, (172800 glue TTL + 86400 A TTL).</font></td></tr><tr><td>&nbsp;</td></tr><tr><td bgcolor=cornflowerblue><font face="verdana, Helvetica, Arial" size="2" color="white"><b>2011-05-11 12:00:21, 15 years  ago</b></font></td></tr><tr><td bgcolor=#eeeeee><font face="verdana, Helvetica, Arial" size="2" color="black">Yesterday on Tuesday May 10th at around 11:15 AM PST mooo.com (the most popular shared domain at afraid.org) was suspended at the registrar level.<br />
+<br />
+There is no ETA at this time. Due to the way propagation works it will take 3 days for a restoration to take effect.<br />
+<br />
+We are working to get the issue sorted as quickly as possible.</font></td></tr><tr><td>&nbsp;</td></tr><tr><td bgcolor=cornflowerblue><font face="verdana, Helvetica, Arial" size="2" color="white"><b>2011-02-13 19:16:12, 15 years  ago</b></font></td></tr><tr><td bgcolor=#eeeeee><font face="verdana, Helvetica, Arial" size="2" color="black">It looks like service to mooo.com has just been restored.<br />
+<br />
+As a reminder, it may take as long as 3 days to fully be restored across the entire internet, (172800 glue TTL + 86400 A TTL).</font></td></tr><tr><td>&nbsp;</td></tr><tr><td bgcolor=cornflowerblue><font face="verdana, Helvetica, Arial" size="2" color="white"><b>2011-02-12 07:07:07, 15 years  ago</b></font></td></tr><tr><td bgcolor=#eeeeee><font face="verdana, Helvetica, Arial" size="2" color="black">Last night on Friday February 11th at around 9:30 PM PST mooo.com (the most popular shared domain at afraid.org) was suspended at the registrar level.<br />
+<br />
+There is no ETA at this time.  Due to the way propagation works it will take 3 days for a restoration to take effect.<br />
+<br />
+freedns.afraid.org has never allowed this type of abuse of its DNS service.<br />
+<br />
+We are working to get the issue sorted as quickly as possible.</font></td></tr><tr><td>&nbsp;</td></tr><tr><td bgcolor=cornflowerblue><font face="verdana, Helvetica, Arial" size="2" color="white"><b>2010-12-12 01:40:10, 15 years  ago</b></font></td></tr><tr><td bgcolor=#eeeeee><font face="verdana, Helvetica, Arial" size="2" color="black">ns1 has been put back into service.</font></td></tr><tr><td>&nbsp;</td></tr><tr><td bgcolor=cornflowerblue><font face="verdana, Helvetica, Arial" size="2" color="white"><b>2010-12-11 21:05:47, 15 years  ago</b></font></td></tr><tr><td bgcolor=#eeeeee><font face="verdana, Helvetica, Arial" size="2" color="black">ns1.afraid.org has been disabled for maintenance, DNS continues to function via the other servers.  ns1.afraid.org appears to have reached a OS memory limit, and started rejecting some updates to certain zones.<br />
+<br />
+In response to this, and also considering many zones are not valid that users have added, I am reducing the number of zones that must be loaded by disabling zones which have not passed the domain delegation health check a single time in the last 1 year.<br />
+<br />
+This may be further reduced to a period of 90 consecutive days in the future, which is probably more reasonable.</font></td></tr><tr><td>&nbsp;</td></tr><tr><td bgcolor=cornflowerblue><font face="verdana, Helvetica, Arial" size="2" color="white"><b>2010-07-16 15:03:46, 16 years  ago</b></font></td></tr><tr><td bgcolor=#eeeeee><font face="verdana, Helvetica, Arial" size="2" color="black">A user of afraid.org had a domain that around 7:30 AM PST came under attack, with many gigabits of malicious traffic at its peak directed to all afraid.org DNS servers.  The attack is still in progress at the time of this writing, but has been reduced significantly.<br />
+<br />
+While attacks are not that unusual for afraid.org, they are generally not this large as today.<br />
+<br />
+Unfortunately - this exhausted every ounce of resource available for afraid.org, and caused serious disruption for the site afraid.org, and for innocent bystanders sites that are also using afraid.org for their own sites.<br />
+<br />
+So, after today's eventful morning, I will be taking further measures to protect users by increasing the available nameserver pool size from 4, to at minimum 64, and begin allocating configurations to members in a way that minimizes overlapping configurations as much as possible.<br />
+<br />
+Over time I have observed that much of the human based problematic events such as this one comes from (a relatively small set of) unpaid members, it is a sad truth.  I will not stop providing the free portion of the service, but I am strongly leaning toward moving paid members to their own tier of servers.<br />
+<br />
+While afraid.org has not had a problem of this kind in a while, I'm going to reflect on this event and take measures to make the site better because of it.</font></td></tr><tr><td>&nbsp;</td></tr><tr><td bgcolor=cornflowerblue><font face="verdana, Helvetica, Arial" size="2" color="white"><b>2010-07-16 09:11:42, 16 years  ago</b></font></td></tr><tr><td bgcolor=#eeeeee><font face="verdana, Helvetica, Arial" size="2" color="black">freedns.afraid.org is currently experiencing unexpected levels of traffic this AM</font></td></tr><tr><td>&nbsp;</td></tr><tr><td bgcolor=cornflowerblue><font face="verdana, Helvetica, Arial" size="2" color="white"><b>2010-05-12 12:26:32, 16 years  ago</b></font></td></tr><tr><td bgcolor=#eeeeee><font face="verdana, Helvetica, Arial" size="2" color="black">ns2.afraid.org is moving from 66.252.5.14 to 174.37.196.55 today</font></td></tr><tr><td>&nbsp;</td></tr><tr><td bgcolor=cornflowerblue><font face="verdana, Helvetica, Arial" size="2" color="white"><b>2010-03-22 01:00:20, 16 years  ago</b></font></td></tr><tr><td bgcolor=#eeeeee><font face="verdana, Helvetica, Arial" size="2" color="black">Tonight's maintenance has been completed - it was a continuation of events that started 3 weeks ago, had some unexpected bumps, after some flash upgrading, and card swaps this time it was successful.</font></td></tr><tr><td>&nbsp;</td></tr><tr><td bgcolor=cornflowerblue><font face="verdana, Helvetica, Arial" size="2" color="white"><b>2009-12-19 22:14:54, 16 years  ago</b></font></td></tr><tr><td bgcolor=#eeeeee><font face="verdana, Helvetica, Arial" size="2" color="black">The UI server suffered an unexpected interruption today, DNS continued to function via the alternate servers.<br />
+<br />
+I have placed an order for remote console access, so in the future it will be possible to access the server in times of network unavailability.</font></td></tr><tr><td>&nbsp;</td></tr><tr><td bgcolor=cornflowerblue><font face="verdana, Helvetica, Arial" size="2" color="white"><b>2009-11-16 19:21:29, 17 years  ago</b></font></td></tr><tr><td bgcolor=#eeeeee><font face="verdana, Helvetica, Arial" size="2" color="black">ns4.afraid.org has moved from 67.18.179.15 to 208.43.71.243</font></td></tr><tr><td>&nbsp;</td></tr><tr><td bgcolor=cornflowerblue><font face="verdana, Helvetica, Arial" size="2" color="white"><b>2009-11-14 21:23:34, 17 years  ago</b></font></td></tr><tr><td bgcolor=#eeeeee><font face="verdana, Helvetica, Arial" size="2" color="black">A new database server has been added tonight.  This should help reduce loads, and improve performance.<br />
+<br />
+How is it?  Anyone notice?</font></td></tr><tr><td>&nbsp;</td></tr><tr><td bgcolor=cornflowerblue><font face="verdana, Helvetica, Arial" size="2" color="white"><b>2009-10-06 19:43:31, 17 years  ago</b></font></td></tr><tr><td bgcolor=#eeeeee><font face="verdana, Helvetica, Arial" size="2" color="black">I have been thinking lately that a sincere thanks for those who have been supporting the site is in order.  <a href=http://freedns.afraid.org/premium/>Premium memberships</a> are the only thing which make it possible to get the equipment that is necessary to keep this project going, and maintained properly on a daily basis.<br />
+<br />
+If you are able to join as a <a href=http://freedns.afraid.org/premium/>premium member</a>, please do.  I will make the most of your support, and ensure your contributions are put to proper use!  Your feedback is always welcome.</font></td></tr><tr><td>&nbsp;</td></tr><tr><td bgcolor=cornflowerblue><font face="verdana, Helvetica, Arial" size="2" color="white"><b>2009-10-06 12:08:07, 17 years  ago</b></font></td></tr><tr><td bgcolor=#eeeeee><font face="verdana, Helvetica, Arial" size="2" color="black">In an effort to further add stability and diversity, an additional server will be added to the east coast soon.<br />
+<br />
+Servers distributed like so:<br />
+<br />
+Los Angeles / Texas / Illinois / Washington DC<br />
+<br />
+I will post an update when it becomes available.</font></td></tr><tr><td>&nbsp;</td></tr><tr><td bgcolor=cornflowerblue><font face="verdana, Helvetica, Arial" size="2" color="white"><b>2009-09-12 14:17:18, 17 years  ago</b></font></td></tr><tr><td bgcolor=#eeeeee><font face="verdana, Helvetica, Arial" size="2" color="black">There was an interruption in DNS this AM, unexpected traffic levels were the cause.<br />
+<br />
+It appears a member of the site's domain came under heavy attack, and a malicious individual decided to attack the DNS servers, rather then the site its self.<br />
+<br />
+The attack is still ongoing, the effects have been reduced with the help of one of afraid.org's upstream providers.</font></td></tr><tr><td>&nbsp;</td></tr><tr><td bgcolor=cornflowerblue><font face="verdana, Helvetica, Arial" size="2" color="white"><b>2009-08-22 03:54:43, 17 years  ago</b></font></td></tr><tr><td bgcolor=#eeeeee><font face="verdana, Helvetica, Arial" size="2" color="black">I have been tweaking some settings on the server tonight in response to some non-typical traffic patterns.  Still evaluating the changes, but I think things are in reasonably good shape now.</font></td></tr><tr><td>&nbsp;</td></tr><tr><td bgcolor=cornflowerblue><font face="verdana, Helvetica, Arial" size="2" color="white"><b>2009-07-26 20:21:26, 17 years  ago</b></font></td></tr><tr><td bgcolor=#eeeeee><font face="verdana, Helvetica, Arial" size="2" color="black">The stats page, and queries per second counter has been fixed, and retroactively backfilled.<br />
+<br />
+When the new backup servers were added, only a portion of the DNS traffic was being counted until now.</font></td></tr><tr><td>&nbsp;</td></tr><tr><td bgcolor=cornflowerblue><font face="verdana, Helvetica, Arial" size="2" color="white"><b>2009-06-17 01:16:37, 17 years  ago</b></font></td></tr><tr><td bgcolor=#eeeeee><font face="verdana, Helvetica, Arial" size="2" color="black">ns2.afraid.org is online at 66.252.5.14</font></td></tr><tr><td>&nbsp;</td></tr><tr><td bgcolor=cornflowerblue><font face="verdana, Helvetica, Arial" size="2" color="white"><b>2009-06-16 00:42:39, 17 years  ago</b></font></td></tr><tr><td bgcolor=#eeeeee><font face="verdana, Helvetica, Arial" size="2" color="black">ns2.afraid.org is offline for the moment as it reached a software/OS based process size limit.<br />
+<br />
+I am in the process of retiring this machine.  I will be bringing up a new ns2.afraid.org in its place, with a different IP shortly.</font></td></tr><tr><td>&nbsp;</td></tr><tr><td bgcolor=cornflowerblue><font face="verdana, Helvetica, Arial" size="2" color="white"><b>2009-05-23 22:15:02, 17 years  ago</b></font></td></tr><tr><td bgcolor=#eeeeee><font face="verdana, Helvetica, Arial" size="2" color="black">ns3.afraid.org has moved to 72.20.15.62</font></td></tr><tr><td>&nbsp;</td></tr><tr><td bgcolor=cornflowerblue><font face="verdana, Helvetica, Arial" size="2" color="white"><b>2009-05-01 22:59:11, 17 years  ago</b></font></td></tr><tr><td bgcolor=#eeeeee><font face="verdana, Helvetica, Arial" size="2" color="black">A particular customer's domain was under attack tonight, unfortunately it reached the point of disrupting afraid.org's normal traffic.<br />
+<br />
+The customer has removed the domain, however possible filtering solutions for this are being researched.</font></td></tr><tr><td>&nbsp;</td></tr><tr><td bgcolor=cornflowerblue><font face="verdana, Helvetica, Arial" size="2" color="white"><b>2009-03-18 18:49:01, 17 years  ago</b></font></td></tr><tr><td bgcolor=#eeeeee><font face="verdana, Helvetica, Arial" size="2" color="black">Looks like a fsck fixed the disk issue that was occurring, so there was no major problems.</font></td></tr><tr><td>&nbsp;</td></tr><tr><td bgcolor=cornflowerblue><font face="verdana, Helvetica, Arial" size="2" color="white"><b>2009-03-18 01:41:54, 17 years  ago</b></font></td></tr><tr><td bgcolor=#eeeeee><font face="verdana, Helvetica, Arial" size="2" color="black">The disk issue that is happening is that the primary disk is reporting more available space, then what could be possible.<br />
+<br />
+This could be an indicator of possible file system corruption, though there does not seem to be any operational problems aside from an inaccurate reading of available disk space.  There are no SMART errors being reported.<br />
+<br />
+This event was reported nearly immediately via health monitoring checks.<br />
+<br />
+Worst case scenario, is re-installation of the operating system, and possible disk replacement.<br />
+<br />
+Diagnostics are scheduled to be ran on the server.<br />
+<br />
+Should have more news soon.</font></td></tr><tr><td>&nbsp;</td></tr><tr><td bgcolor=cornflowerblue><font face="verdana, Helvetica, Arial" size="2" color="white"><b>2008-11-30 12:26:19, 17 years  ago</b></font></td></tr><tr><td bgcolor=#eeeeee><font face="verdana, Helvetica, Arial" size="2" color="black">ns3 has been upgraded to 2GB of RAM.<br />
+<br />
+This has greatly reduced its unresponsive durations while it reloads its DNS database.</font></td></tr><tr><td>&nbsp;</td></tr><tr><td bgcolor=cornflowerblue><font face="verdana, Helvetica, Arial" size="2" color="white"><b>2008-10-10 22:10:34, 18 years  ago</b></font></td></tr><tr><td bgcolor=#eeeeee><font face="verdana, Helvetica, Arial" size="2" color="black">A new security certificate was added today, signed from a actual trusted certificate authority.<br />
+<br />
+This means no more pop up boxes and security warnings when visiting the site using SSL.<br />
+<br />
+To use the site over SSL, the URL is:<br />
+<br />
+<a href=https://freedns.afraid.org/>https://freedns.afraid.org/</a></font></td></tr><tr><td>&nbsp;</td></tr><tr><td bgcolor=cornflowerblue><font face="verdana, Helvetica, Arial" size="2" color="white"><b>2008-07-16 10:16:53, 18 years  ago</b></font></td></tr><tr><td bgcolor=#eeeeee><font face="verdana, Helvetica, Arial" size="2" color="black">ns2.afraid.org has been upgraded from 1GB to 2GB of RAM.<br />
+<br />
+This has drastically improved its performance.</font></td></tr><tr><td>&nbsp;</td></tr><tr><td bgcolor=cornflowerblue><font face="verdana, Helvetica, Arial" size="2" color="white"><b>2008-05-21 00:14:38, 18 years  ago</b></font></td></tr><tr><td bgcolor=#eeeeee><font face="verdana, Helvetica, Arial" size="2" color="black">The nightly backup system at 1:29AM PST each night for 10 to 20 minutes would cause a severe performance hit to the site, (yet perform a very important task).<br />
+<br />
+This method of backing up the site's database has been abandoned in favor of live offsite database replication.<br />
+<br />
+The site will no longer have this routine interruption, as the slave server will always synced up any given moment to the second.<br />
+<br />
+The international users of this service may especially appreciate this change.  Though backups were performed early in the morning in the US, it is always peak time somewhere.</font></td></tr><tr><td>&nbsp;</td></tr><tr><td bgcolor=cornflowerblue><font face="verdana, Helvetica, Arial" size="2" color="white"><b>2008-04-20 14:43:47, 18 years  ago</b></font></td></tr><tr><td bgcolor=#eeeeee><font face="verdana, Helvetica, Arial" size="2" color="black">A locking issue with the zone syncing system has been fixed.<br />
+<br />
+This issue was responsible for many "reload queue is full" error messages in the event of any one of the slave servers was running slow, or held up during a server reconfig which can take a few minutes.<br />
+<br />
+The queue performance now shouldn't be impacted in any way whatsoever by the state of slave servers, (unlike before).<br />
+<br />
+A future change / note to self might be to offload the queue to something that does not have such limited capacity and use message queues for event notification only.  However right now if the queue is full (indicating > 30 users changes are pending) there is probably something going on that having a bigger queue won't fix given today's change, so we'll see how this does.</font></td></tr><tr><td>&nbsp;</td></tr><tr><td bgcolor=cornflowerblue><font face="verdana, Helvetica, Arial" size="2" color="white"><b>2008-02-15 19:39:02, 18 years  ago</b></font></td></tr><tr><td bgcolor=#eeeeee><font face="verdana, Helvetica, Arial" size="2" color="black">A few hundred accounts got banned this morning unintentionally, they are unbanned now.<br />
+<br />
+My provider had started proxying my HTTP traffic due to an attack, and anyone who had any activity to their account started coming from the same IPs, which was triggering the ban system.  I'll be whitelisting their IP space, as soon as they tell me their range.<br />
+<br />
+I turned off the webserver until I could write a script to repair the database and clean out the ban triggers that had spread like wildfire to limit the damage.<br />
+<br />
+A bit of a freak incident.  There's been a couple this week.</font></td></tr><tr><td>&nbsp;</td></tr><tr><td bgcolor=cornflowerblue><font face="verdana, Helvetica, Arial" size="2" color="white"><b>2008-02-13 10:01:38, 18 years  ago</b></font></td></tr><tr><td bgcolor=#eeeeee><font face="verdana, Helvetica, Arial" size="2" color="black">Yesterday a script with a socket error was writing to a log file very aggressively, this filled up the hard disk very quickly, and caused interruption to the web interface and URL redirection portion of the site.<br />
+<br />
+It was corrected later that evening when I had access to a laptop again.  I apologize to those who were affected.  It took about 2 minutes to fix.</font></td></tr><tr><td>&nbsp;</td></tr><tr><td bgcolor=cornflowerblue><font face="verdana, Helvetica, Arial" size="2" color="white"><b>2008-02-05 19:22:36, 18 years  ago</b></font></td></tr><tr><td bgcolor=#eeeeee><font face="verdana, Helvetica, Arial" size="2" color="black">The domain broken checking should be back to normal.  Some sort of a.root-servers.net anomoly, that only happens when using that particular root server, still not sure why, but the problem I experienced seems to be limited to a.root-servers.net only.</font></td></tr><tr><td>&nbsp;</td></tr><tr><td bgcolor=cornflowerblue><font face="verdana, Helvetica, Arial" size="2" color="white"><b>2008-02-04 10:40:17, 18 years  ago</b></font></td></tr><tr><td bgcolor=#eeeeee><font face="verdana, Helvetica, Arial" size="2" color="black">Most domains have fallen into a broken state for reasons that are not entirely known yet.<br />
+<br />
+The tool used to check domain authority stopped working, and also does not work from different servers, this indicates no one is blocking afraid.org's nightly bulk checks.<br />
+<br />
+I'll see what I can figure out / find out about it.</font></td></tr><tr><td>&nbsp;</td></tr><tr><td bgcolor=cornflowerblue><font face="verdana, Helvetica, Arial" size="2" color="white"><b>2007-12-25 09:10:43, 18 years  ago</b></font></td></tr><tr><td bgcolor=#eeeeee><font face="verdana, Helvetica, Arial" size="2" color="black">The primary server (web interface) had gone unresponsive around 5:30 AM CST from what I could gather through my providers traffic statistics.<br />
+<br />
+I put in a reboot request at 8 AM, once discovered, all daemons were running by 9:30 AM CST or so.  The cause of the problem is yet to be determined.</font></td></tr><tr><td>&nbsp;</td></tr><tr><td bgcolor=cornflowerblue><font face="verdana, Helvetica, Arial" size="2" color="white"><b>2007-11-17 17:11:45, 19 years  ago</b></font></td></tr><tr><td bgcolor=#eeeeee><font face="verdana, Helvetica, Arial" size="2" color="black">For users of the 'web forward' section:<br />
+<br />
+At approx 7AM PST the URL redirection IP was blackholed by my upstream provider, due to a network attack against afraid.org.<br />
+<br />
+10 hours later (5PM PST) it is still blocked after my attempts over the last 2 hours to get it removed.<br />
+<br />
+I'm going to force the URL redirection IP to be changed, this requires all zones to be re-generated, and re-loaded into the DNS software, this can take a bit to do.  They should all be up shortly, one way or another.<br />
+<br />
+Given today's incident and duration, it is clear this is not an adequate structure for the URL redirection.<br />
+<br />
+Changing the IP of every URL redirect system wide on a moment's notice for everyone presents some challenges.  The use of CNAMEs instead of A records as web forward destinations would be ideal.  CNAMEs however, can cause conflicts with other record types in the same glue path (such as NS records) of which A records do not.  I may begin using a combination of both.<br />
+<br />
+I will continue to think on this problem, and see if I can work on a solution that will utilize all DNS servers for web forwarding in addition to just DNS and web interface access.<br />
+<br />
+As with most of the inbound attacks, I generally don't get to know who, what, or why they occur.  It very likely has nothing to do with me.  I can only suspect someone upset someone else, and I got the cross-fire.<br />
+<br />
+I will post a follow-up to this post.  But that's today's news.<br />
+<br />
+Josh</font></td></tr><tr><td>&nbsp;</td></tr><tr><td bgcolor=cornflowerblue><font face="verdana, Helvetica, Arial" size="2" color="white"><b>2007-11-16 17:38:17, 19 years  ago</b></font></td></tr><tr><td bgcolor=#eeeeee><font face="verdana, Helvetica, Arial" size="2" color="black">Users may be able to notice an increased responsiveness to the website, and performance during the last couple of days.<br />
+<br />
+The average CPU load for the primary afraid.org server has been reduced to 30 to 40% of what it was.<br />
+<br />
+Statistical analysis of traffic is being moved to a non-production server all together.<br />
+<br />
+This is after 2 complete rewrites of this portion had been done in the past to accommodate ever increasing traffic.</font></td></tr><tr><td>&nbsp;</td></tr><tr><td bgcolor=cornflowerblue><font face="verdana, Helvetica, Arial" size="2" color="white"><b>2007-10-19 15:45:19, 19 years  ago</b></font></td></tr><tr><td bgcolor=#eeeeee><font face="verdana, Helvetica, Arial" size="2" color="black">Memory upgrade success!<br />
+<br />
+real memory  = 4227727360 (4031 MB)<br />
+avail memory = 4139905024 (3948 MB)</font></td></tr><tr><td>&nbsp;</td></tr><tr><td bgcolor=cornflowerblue><font face="verdana, Helvetica, Arial" size="2" color="white"><b>2007-10-18 17:23:02, 19 years  ago</b></font></td></tr><tr><td bgcolor=#eeeeee><font face="verdana, Helvetica, Arial" size="2" color="black">Every once in a while, dynamic dns updates stop happening to a single zone.<br />
+<br />
+Users sometimes notice this and contact me, letting me know they have been waiting X hours for their IP change to show up.<br />
+<br />
+When I hear about such a thing, I would often go through the logs, and see there are errors which the DNS server software is rejecting.  I would then (by hand) go to the zone and find the line number, then go find the record in the database that causes the conflict, and remove it and force the zone to be re-generated.<br />
+<br />
+Today a new daemon has been built which watches for any such errors automatically, and sends both me and the creator of the mal-formed record an email informing us both that any conflicting record has automatically been removed.<br />
+<br />
+This will not only keep a zone functioning if somehow a malformed record makes it through the web interface, but also send me helpful diagnostic information to build a tighter system of error checking.<br />
+<br />
+This was somewhat of a rare problem, but when it would happen to a zone like mooo.com which over 30,000 subdomains use, it has widespread affect on members who are unable to update their IP.  This should now no longer be possible.<br />
+<br />
+This sort of a setup is also going to be especially useful when allowing support for new record types.</font></td></tr><tr><td>&nbsp;</td></tr><tr><td bgcolor=cornflowerblue><font face="verdana, Helvetica, Arial" size="2" color="white"><b>2007-10-17 17:08:11, 19 years  ago</b></font></td></tr><tr><td bgcolor=#eeeeee><font face="verdana, Helvetica, Arial" size="2" color="black">I'm in discussions with my provider to have the primary server upgraded from 2GB of RAM to 4GB of RAM.  There will be a brief interruption of service to the web interface when this occurs... stay tuned.</font></td></tr><tr><td>&nbsp;</td></tr><tr><td bgcolor=cornflowerblue><font face="verdana, Helvetica, Arial" size="2" color="white"><b>2007-09-20 21:44:39, 19 years  ago</b></font></td></tr><tr><td bgcolor=#eeeeee><font face="verdana, Helvetica, Arial" size="2" color="black">MySQL has been upgraded from 5.0.37 to 5.0.45 tonight in response to some undesired behavior.  Upgrade fixed it.</font></td></tr><tr><td>&nbsp;</td></tr><tr><td bgcolor=cornflowerblue><font face="verdana, Helvetica, Arial" size="2" color="white"><b>2007-04-24 06:34:51, 19 years  ago</b></font></td></tr><tr><td bgcolor=#eeeeee><font face="verdana, Helvetica, Arial" size="2" color="black">All servers were upgraded to the latest stable version of BIND 9.4.0 last week from 9.3.4.<br />
+<br />
+In the process, the query stats output has changed slightly (for the better).  This change has been throwing my numbers (queries per second and DNS stats page) off for the last week, as it was not reading all the counters.<br />
+<br />
+I've updated the stats scripts to accurately read the new values they added, and am re-parsing all of the old stats dumps, to repair the DNS stats section with accurate data for the past week.</font></td></tr><tr><td>&nbsp;</td></tr><tr><td bgcolor=cornflowerblue><font face="verdana, Helvetica, Arial" size="2" color="white"><b>2007-04-22 23:21:27, 19 years  ago</b></font></td></tr><tr><td bgcolor=#eeeeee><font face="verdana, Helvetica, Arial" size="2" color="black">Nameservers now are no longer instantly reconfigured upon domain addition.  This should have a substantial impact on the previous DNS timeout problem that would occur randomly throughout each day.<br />
+<br />
+While I much like the idea of providing instant zone additions, the reachability of the DNS servers is most paramount.<br />
+<br />
+This should not impact IP changes/adds/updates, they will continue to occur in the order in which they are received (real time or near real time).<br />
+<br />
+When a new zone/domain is added, a configuration reconfig must take place on the nameservers before a new zone can be served up.  This process causes a nameserver to become unreachable for a short period of time while it analyzes its configuration for change.<br />
+<br />
+This is still true, I cannot change how the DNS server its self is designed (though I understand much work is going into a threaded model that can answer queries while simultaneously updating its configuration, so I doubt this will be true forever).<br />
+<br />
+As for now, this is a problem that has only increased with the growth of zones hosted.  The problem translated into all sites receiving a DNS timeout when all nameservers do this at the same time.  The problem was somewhat short, and random, but I'm sure several have noticed it, I know I have.<br />
+<br />
+The add/delete a domain pages have been tuned for higher performance in the process of things, and the 'execute queue' button has been removed.<br />
+<br />
+The domain additions/deletions should be fully propagated to all servers within 5 minutes at any given moment.  Each nameserver will reload their configurations on their own staggered 5 minute interval (but never simultaneously, via a shared network lock, thereby preventing a total mini-blackout randomly throughout the day).</font></td></tr><tr><td>&nbsp;</td></tr><tr><td bgcolor=cornflowerblue><font face="verdana, Helvetica, Arial" size="2" color="white"><b>2007-04-17 23:50:24, 19 years  ago</b></font></td></tr><tr><td bgcolor=#eeeeee><font face="verdana, Helvetica, Arial" size="2" color="black">The add a domain page has been tuned a bit.<br />
+<br />
+After some analysis and benchmarking, it was found that the domain namespace collision detection code specifically was the culprit for some unnecessary slowdown.<br />
+<br />
+For example, this is the code that would prevent 'test.mooo.com' from being added as a domain, when mooo.com is already an existing domain, and vice versa.<br />
+<br />
+Incase anyone might be interested, domains are now stored indexed in reverse, and each section of a domain 'com', 'mooo.com', 'test.mooo.com' is searched for as exact match, then searched on with a wildcard character.<br />
+<br />
+Storing and searching for collisions in reverse (Example: 'moc.ooom.tset.*' vs '*.test.mooo.com') allows a great leverage of the database indexing capability, since domains/subdomains depth grows from the front.<br />
+<br />
+Before this change, it was loading the entire list into an array, and performing a regular expression search inside of the application, for each and every time someone added a domain.  There was a point in time where that was not a impactful method.  Today I noticed a 100 MB httpd process and seen it was executing a domain addition, and that led to today's rewrite.<br />
+<br />
+Josh</font></td></tr><tr><td>&nbsp;</td></tr><tr><td bgcolor=cornflowerblue><font face="verdana, Helvetica, Arial" size="2" color="white"><b>2007-04-14 02:00:44, 19 years  ago</b></font></td></tr><tr><td bgcolor=#eeeeee><font face="verdana, Helvetica, Arial" size="2" color="black">The last day or two there has been an issue which surfaced.  The DNS server software has grown in RAM consumption to manage to hit a single process RAM limit in the OS.  The FreeBSD default per-process limit of 512MB has been bumped up to 1GB.<br />
+<br />
+Since raising this value, things seem to be performing better.<br />
+<br />
+Josh</font></td></tr><tr><td>&nbsp;</td></tr><tr><td bgcolor=cornflowerblue><font face="verdana, Helvetica, Arial" size="2" color="white"><b>2007-04-11 19:27:54, 19 years  ago</b></font></td></tr><tr><td bgcolor=#eeeeee><font face="verdana, Helvetica, Arial" size="2" color="black">Database server has been upgraded to the latest stable version.<br />
+<br />
+The site was disabled during the back-up process, prior to installing MySQL 5.0.37 from 4.0.20.<br />
+<br />
+An attempt was made to do an initial sync off the live binary files to minimize downtime, however that seemed to load the server down to the point of being unresponsive anyways, so it made sense to shut down the web and database server all together, which made it go about 10x quicker.<br />
+<br />
+Josh</font></td></tr><tr><td>&nbsp;</td></tr><tr><td bgcolor=cornflowerblue><font face="verdana, Helvetica, Arial" size="2" color="white"><b>2007-02-26 21:43:07, 19 years  ago</b></font></td></tr><tr><td bgcolor=#eeeeee><font face="verdana, Helvetica, Arial" size="2" color="black">Server transfer has been completed.<br />
+<br />
+ns1.afraid.org has moved to -> 67.19.72.206<br />
+Previously: 67.19.238.248<br />
+<br />
+ns4.afraid.org has moved to -> 67.18.179.15<br />
+Previously: 70.87.151.119<br />
+<br />
+Josh</font></td></tr><tr><td>&nbsp;</td></tr><tr><td bgcolor=cornflowerblue><font face="verdana, Helvetica, Arial" size="2" color="white"><b>2007-02-25 22:40:50, 19 years  ago</b></font></td></tr><tr><td bgcolor=#eeeeee><font face="verdana, Helvetica, Arial" size="2" color="black">The site will be transferred to a different server soon.<br />
+<br />
+The initial data syncs/testing phase has now begun.<br />
+<br />
+Hope to cut over to the other new server within the next few days, or less.<br />
+<br />
+Will post an update when completed.<br />
+<br />
+Josh</font></td></tr><tr><td>&nbsp;</td></tr><tr><td bgcolor=cornflowerblue><font face="verdana, Helvetica, Arial" size="2" color="white"><b>2007-02-20 20:29:52, 19 years  ago</b></font></td></tr><tr><td bgcolor=#eeeeee><font face="verdana, Helvetica, Arial" size="2" color="black">Some site stalling / database locking conditions have been alleviated by a rewrite to a set of internal statistical maintenance scripts.<br />
+<br />
+Web interface / update performance should be improved from last week, where some members may have experienced stalling, and timeouts.<br />
+<br />
+Josh</font></td></tr><tr><td>&nbsp;</td></tr><tr><td bgcolor=cornflowerblue><font face="verdana, Helvetica, Arial" size="2" color="white"><b>2007-02-20 15:38:45, 19 years  ago</b></font></td></tr><tr><td bgcolor=#eeeeee><font face="verdana, Helvetica, Arial" size="2" color="black">ns3. is back with a new hard drive and OS.<br />
+<br />
+Josh</font></td></tr><tr><td>&nbsp;</td></tr><tr><td bgcolor=cornflowerblue><font face="verdana, Helvetica, Arial" size="2" color="white"><b>2007-02-19 11:16:44, 19 years  ago</b></font></td></tr><tr><td bgcolor=#eeeeee><font face="verdana, Helvetica, Arial" size="2" color="black">ns3.afraid.org has had a failing hard drive replaced in it.<br />
+<br />
+I'm working on rebuilding it now, it should be back soon.</font></td></tr><tr><td>&nbsp;</td></tr><tr><td bgcolor=cornflowerblue><font face="verdana, Helvetica, Arial" size="2" color="white"><b>2007-01-31 15:45:58, 19 years  ago</b></font></td></tr><tr><td bgcolor=#eeeeee><font face="verdana, Helvetica, Arial" size="2" color="black">Latest OS/kernel snapshot is now running live on the primary server.<br />
+<br />
+Josh</font></td></tr><tr><td>&nbsp;</td></tr><tr><td bgcolor=cornflowerblue><font face="verdana, Helvetica, Arial" size="2" color="white"><b>2007-01-31 10:51:46, 19 years  ago</b></font></td></tr><tr><td bgcolor=#eeeeee><font face="verdana, Helvetica, Arial" size="2" color="black">Hardware or OS?<br />
+<br />
+After the incident this morning (woke up to a load average of 200+), I am having thoughts about the issues with the server not necessarily being hardware related.<br />
+<br />
+During the nightly backup (around 01:30 PST) the server ran out of disk space, however it was not showing it was out, which is *very* unusual, it was as if something in the OS was hanging it up.<br />
+<br />
+The server is going to be brought down again to re-update the OS and kernel on it.  We'll roll with that and see how it does.  Its in the process of compiling the latest snapshot.<br />
+<br />
+There is good news though, the ISP has recently agreed to do a chassis swap on the server just incase it is a actual hardware issue.  I'm going to delay this route for now though, and see if a rebuild of the OS/kernel fixes these issues.<br />
+<br />
+With these changes, this issue should be isolated soon.<br />
+<br />
+Josh</font></td></tr><tr><td>&nbsp;</td></tr><tr><td bgcolor=cornflowerblue><font face="verdana, Helvetica, Arial" size="2" color="white"><b>2007-01-23 03:06:29, 19 years  ago</b></font></td></tr><tr><td bgcolor=#eeeeee><font face="verdana, Helvetica, Arial" size="2" color="black">The diagnostics have been completed, nothing interesting was found.<br />
+<br />
+Still trying to sort the issue.<br />
+<br />
+Josh</font></td></tr><tr><td>&nbsp;</td></tr><tr><td bgcolor=cornflowerblue><font face="verdana, Helvetica, Arial" size="2" color="white"><b>2007-01-20 11:34:58, 19 years  ago</b></font></td></tr><tr><td bgcolor=#eeeeee><font face="verdana, Helvetica, Arial" size="2" color="black">Greetings...:<br />
+<br />
+I have scheduled the diagnostics run, the site/server will be taken down beginning January 23rd 2007, (Tuesday morning) @ 1 AM CST for diagnostics by the server provider to attempt to locate the source of the crashing thats been happening every 2 weeks or so.<br />
+<br />
+The expected downtime is roughly 4 hours.<br />
+<br />
+Josh</font></td></tr><tr><td>&nbsp;</td></tr><tr><td bgcolor=cornflowerblue><font face="verdana, Helvetica, Arial" size="2" color="white"><b>2007-01-01 09:48:12, 19 years  ago</b></font></td></tr><tr><td bgcolor=#eeeeee><font face="verdana, Helvetica, Arial" size="2" color="black">Hey guys.<br />
+<br />
+I've been having some crashing issues with the server.  (about once or twice a month).  Going on for 3 months or so.  Previous server never crashed, and it was much less powerful.  I can't seem to re-create or induce it (but I also don't want to take the site down trying to break it either).<br />
+<br />
+I'm working with the provider to try and get it resolved/diagnosed.<br />
+<br />
+A simple reboot of the server takes about 1 hour to get all daemons and processes operating correctly at minimum.<br />
+<br />
+It was taken down a few moments ago to setup some remote console/DRAC up on it to see if there are any further indications of the cause there.<br />
+<br />
+Sometime in the future it will need to be taken down for some extensive tests, when this happens it will be done during the night time in the US which is the least busy time.<br />
+<br />
+I've been trying to get a loaner server to minimize the outage/problems while this is figured out, but the provider is convinced its not a hardware issue currently, and I can't prove it otherwise, since no interesting log messages are written to the disk.<br />
+<br />
+All the best... happy new year everybody.<br />
+<br />
+Josh</font></td></tr><tr><td>&nbsp;</td></tr><tr><td bgcolor=cornflowerblue><font face="verdana, Helvetica, Arial" size="2" color="white"><b>2006-12-05 00:55:25, 19 years  ago</b></font></td></tr><tr><td bgcolor=#eeeeee><font face="verdana, Helvetica, Arial" size="2" color="black">ns3.afraid.org has moved from 69.39.226.22 to 72.20.25.134<br />
+<br />
+Josh</font></td></tr><tr><td>&nbsp;</td></tr><tr><td bgcolor=cornflowerblue><font face="verdana, Helvetica, Arial" size="2" color="white"><b>2006-10-15 16:35:38, 20 years  ago</b></font></td></tr><tr><td bgcolor=#eeeeee><font face="verdana, Helvetica, Arial" size="2" color="black">ns4.afraid.org has temporarily moved to 70.87.151.119 while some hardware issues are resolved.</font></td></tr><tr><td>&nbsp;</td></tr><tr><td bgcolor=cornflowerblue><font face="verdana, Helvetica, Arial" size="2" color="white"><b>2006-10-05 01:20:51, 20 years  ago</b></font></td></tr><tr><td bgcolor=#eeeeee><font face="verdana, Helvetica, Arial" size="2" color="black">ns2.afraid.org has moved to 66.252.1.255<br />
+<br />
+Please update your configurations accordingly.<br />
+<br />
+Josh</font></td></tr><tr><td>&nbsp;</td></tr><tr><td bgcolor=cornflowerblue><font face="verdana, Helvetica, Arial" size="2" color="white"><b>2006-09-30 03:55:26, 20 years  ago</b></font></td></tr><tr><td bgcolor=#eeeeee><font face="verdana, Helvetica, Arial" size="2" color="black">Databases have been moved to 2nd disk.<br />
+<br />
+Josh</font></td></tr><tr><td>&nbsp;</td></tr><tr><td bgcolor=cornflowerblue><font face="verdana, Helvetica, Arial" size="2" color="white"><b>2006-09-30 02:46:15, 20 years  ago</b></font></td></tr><tr><td bgcolor=#eeeeee><font face="verdana, Helvetica, Arial" size="2" color="black">2 nights in a row the primary server has crashed.<br />
+<br />
+The hard disk is almost full, I'm going to try and free up some space, and move the databases to the 2nd SCSI disk.<br />
+<br />
+It happened both nights at about the same time, during the nightly backup.<br />
+<br />
+Even with a full disk, things shouldn't go down though.<br />
+<br />
+The server is a leased rental, I am working with the provider on the issue.<br />
+<br />
+Josh</font></td></tr><tr><td>&nbsp;</td></tr><tr><td bgcolor=cornflowerblue><font face="verdana, Helvetica, Arial" size="2" color="white"><b>2006-07-05 23:39:14, 20 years  ago</b></font></td></tr><tr><td bgcolor=#eeeeee><font face="verdana, Helvetica, Arial" size="2" color="black">New server now live!<br />
+<br />
+The web interface, and URL redirections were interrupted during this cut-over / database sync transition.<br />
+<br />
+I apologize for any inconvenience caused.<br />
+<br />
+DNS itself suffered no interruption.<br />
+<br />
+Josh</font></td></tr><tr><td>&nbsp;</td></tr><tr><td bgcolor=cornflowerblue><font face="verdana, Helvetica, Arial" size="2" color="white"><b>2006-07-04 00:40:59, 20 years  ago</b></font></td></tr><tr><td bgcolor=#eeeeee><font face="verdana, Helvetica, Arial" size="2" color="black">New server has been ordered!<br />
+<br />
+Should be ready to go within the next week or two.<br />
+<br />
+This will be replacing the current one, and therefore will be issued some new IP space, which should only impact those using DNS branding, whom I will email.<br />
+<br />
+OLD] P4-3.2 GHz HT / 2 GB / 80 GB IDE hard disk<br />
+NEW] Dual Xeon 2.8 GHz / 2 GB / 2-SCSI 10k RPM drives<br />
+<br />
+This should result in a web interface performance boost, now that I'll be able to offload some slow statistical analysis programs onto a 2nd hard disk (and SCSI to boot!).<br />
+<br />
+Though it has a slower clock speed, it is a dual with larger caches, so the processing power will be signifigantly increased.<br />
+<br />
+I'm also in the process of re-designing the nightly backup system which is the cause for about ~1 hour of more-then-necessary sluggish web interface performance that I've been getting a taste of first hand (oddly enough no one else has really mentioned noticing).<br />
+<br />
+Josh</font></td></tr><tr><td>&nbsp;</td></tr><tr><td bgcolor=cornflowerblue><font face="verdana, Helvetica, Arial" size="2" color="white"><b>2006-07-04 00:36:54, 20 years  ago</b></font></td></tr><tr><td bgcolor=#eeeeee><font face="verdana, Helvetica, Arial" size="2" color="black">The <a href=http://freedns.afraid.org/api/>XML Programmer's API</a> has been changed to support <a href=http://en.wikipedia.org/wiki/SHA-1>SHA-1 hashing</a>, so plaintext passwords are no longer sent over HTTP<br />
+<br />
+The old plaintext method will still continue to work, however.<br />
+<br />
+Josh</font></td></tr><tr><td>&nbsp;</td></tr><tr><td bgcolor=cornflowerblue><font face="verdana, Helvetica, Arial" size="2" color="white"><b>2006-04-20 16:13:32, 20 years  ago</b></font></td></tr><tr><td bgcolor=#eeeeee><font face="verdana, Helvetica, Arial" size="2" color="black">There's been a IP change at freedns.afraid.org.<br />
+<br />
+Please update your DNS configurations/ACL's in accordance with<br />
+the following:<br />
+<br />
+ -> ns2.afraid.org is now 69.94.133.163 (AXFR's will come from here)<br />
+ -> ns3.afraid.org is now 69.94.134.20<br />
+<br />
+Josh</font></td></tr><tr><td>&nbsp;</td></tr><tr><td bgcolor=cornflowerblue><font face="verdana, Helvetica, Arial" size="2" color="white"><b>2006-04-12 12:13:41, 20 years  ago</b></font></td></tr><tr><td bgcolor=#eeeeee><font face="verdana, Helvetica, Arial" size="2" color="black">The system no longer bans domains for 30 days upon deleting your own domain.<br />
+<br />
+Should a member re-add their domain to the system, their previous configuration will be restored.<br />
+<br />
+This also makes it easy to move domains and their configurations to other accounts, the configurations will be restored in the new account.<br />
+<br />
+Josh</font></td></tr><tr><td>&nbsp;</td></tr><tr><td bgcolor=cornflowerblue><font face="verdana, Helvetica, Arial" size="2" color="white"><b>2006-03-27 19:09:51, 20 years  ago</b></font></td></tr><tr><td bgcolor=#eeeeee><font face="verdana, Helvetica, Arial" size="2" color="black">There's been an emergency IP change for ns2/ns3.afraid.org<br />
+<br />
+Please update your configurations accordingly.<br />
+<br />
+ns2.afraid.org has address 64.125.152.224<br />
+ns3.afraid.org has address 64.125.156.124<br />
+<br />
+These are temporary IPs while a server is in transit, and will change again in a couple of weeks or so.<br />
+<br />
+Josh</font></td></tr><tr><td>&nbsp;</td></tr><tr><td bgcolor=cornflowerblue><font face="verdana, Helvetica, Arial" size="2" color="white"><b>2006-03-14 14:54:46, 20 years  ago</b></font></td></tr><tr><td bgcolor=#eeeeee><font face="verdana, Helvetica, Arial" size="2" color="black">It is now possible for users to maintain their own blacklist of members to which they do not wish to share their domain with.<br />
+<br />
+This has been linked within the queue section of the site.<br />
+<br />
+Josh</font></td></tr><tr><td>&nbsp;</td></tr><tr><td bgcolor=cornflowerblue><font face="verdana, Helvetica, Arial" size="2" color="white"><b>2005-11-18 15:11:27, 21 years  ago</b></font></td></tr><tr><td bgcolor=#eeeeee><font face="verdana, Helvetica, Arial" size="2" color="black">Dynamic DNS updates will now also update other records pointing to the same IP address, so the use of CNAME records is not required, nor multiple HTTP requests to the web interface.<br />
+<br />
+Josh</font></td></tr><tr><td>&nbsp;</td></tr><tr><td bgcolor=cornflowerblue><font face="verdana, Helvetica, Arial" size="2" color="white"><b>2005-07-16 11:27:25, 21 years  ago</b></font></td></tr><tr><td bgcolor=#eeeeee><font face="verdana, Helvetica, Arial" size="2" color="black">Moved from 69.93.44.248/29 to 70.84.177.192/29 <br />
+<br />
+If you have 69.93.44.248/29 in any of your old configurations, you can update them accordingly.<br />
+<br />
+Josh</font></td></tr><tr><td>&nbsp;</td></tr><tr><td bgcolor=cornflowerblue><font face="verdana, Helvetica, Arial" size="2" color="white"><b>2005-07-05 18:22:35, 21 years  ago</b></font></td></tr><tr><td bgcolor=#eeeeee><font face="verdana, Helvetica, Arial" size="2" color="black">If you lock yourself out via the ACL protection, the email it sends you will now also include a activation URL so that you may allow yourself back into your account, URL will be valid for 2 weeks, or until visited.<br />
+<br />
+This should also strip away any fear of using the ACL tool, since you cannot lock yourself out unless you fail to keep your email address current.<br />
+<br />
+Josh</font></td></tr><tr><td>&nbsp;</td></tr><tr><td bgcolor=cornflowerblue><font face="verdana, Helvetica, Arial" size="2" color="white"><b>2005-06-30 01:19:27, 21 years  ago</b></font></td></tr><tr><td bgcolor=#eeeeee><font face="verdana, Helvetica, Arial" size="2" color="black">New server has now gone live.<br />
+<br />
+The primary server has been upgraded from 2.4 GHz with 1 GB of memory to a 3.2 GHz HT with 2 GB of memory.  Site was down for the move to a new physical server, DNS remained uninterrupted.<br />
+<br />
+I'm currently syncing DNS changes once every 5 minutes to the old server until the IP change fully propigates.<br />
+<br />
+Josh</font></td></tr><tr><td>&nbsp;</td></tr><tr><td bgcolor=cornflowerblue><font face="verdana, Helvetica, Arial" size="2" color="white"><b>2005-03-31 21:43:24, 21 years  ago</b></font></td></tr><tr><td bgcolor=#eeeeee><font face="verdana, Helvetica, Arial" size="2" color="black">Email notifications now sent out when accounts protected with ACL protection have been breeched.<br />
+<br />
+Josh</font></td></tr><tr><td>&nbsp;</td></tr><tr><td bgcolor=cornflowerblue><font face="verdana, Helvetica, Arial" size="2" color="white"><b>2005-03-31 21:17:04, 21 years  ago</b></font></td></tr><tr><td bgcolor=#eeeeee><font face="verdana, Helvetica, Arial" size="2" color="black">Support for SRV records has been added by request<br />
+<br />
+Josh</font></td></tr><tr><td>&nbsp;</td></tr><tr><td bgcolor=cornflowerblue><font face="verdana, Helvetica, Arial" size="2" color="white"><b>2005-03-24 19:06:15, 21 years  ago</b></font></td></tr><tr><td bgcolor=#eeeeee><font face="verdana, Helvetica, Arial" size="2" color="black">ACL protection added<br />
+<br />
+This new feature allows you to specify your IP ranges so that no one but you can access your account in the event someone manages to get your password.<br />
+<br />
+You can edit/maintain your ACL lists in the <a href=/profile/>preferences</a> section.<br />
+<br />
+Josh</font></td></tr><tr><td>&nbsp;</td></tr><tr><td bgcolor=cornflowerblue><font face="verdana, Helvetica, Arial" size="2" color="white"><b>2005-03-22 21:37:47, 21 years  ago</b></font></td></tr><tr><td bgcolor=#eeeeee><font face="verdana, Helvetica, Arial" size="2" color="black"><a href=http://freedns.afraid.org/safety/>http://freedns.afraid.org/safety/</a> is where I send malicious thieving traffic to.  I re-wrote this document, and added some new stuff in an attempt to make it as informative as possible.<br />
+<br />
+It's also an all around good read if you are concerned about identity theft, so thought I would make it publicly accessable to help raise awareness here.<br />
+<br />
+Josh</font></td></tr><tr><td>&nbsp;</td></tr><tr><td bgcolor=cornflowerblue><font face="verdana, Helvetica, Arial" size="2" color="white"><b>2005-03-22 15:00:05, 21 years  ago</b></font></td></tr><tr><td bgcolor=#eeeeee><font face="verdana, Helvetica, Arial" size="2" color="black">New Feature: Support for <a href=/brandable/>Brandable Nameservers</a> has been made public.<br />
+<br />
+Josh</font></td></tr><tr><td>&nbsp;</td></tr><tr><td bgcolor=cornflowerblue><font face="verdana, Helvetica, Arial" size="2" color="white"><b>2005-02-25 19:16:06, 21 years  ago</b></font></td></tr><tr><td bgcolor=#eeeeee><font face="verdana, Helvetica, Arial" size="2" color="black">Account hostname limit behavior has been changed a bit.<br />
+<br />
+Due to abandoning the live NS authority check upon a domain addition, this opened up the ability for people to gain unlimited hostnames in their account by adding non-existent domains into their accounts.<br />
+<br />
+As a result, the system has been changed to still allow 20 hostnames per domain, but the 20 hostnames are restricted to each individual domain.  The 5 'free for all' hostnames can be used on existing domains, OR via the shared system.<br />
+<br />
+More 'free for all' hostnames can be acquired by <a href=/premium/>becoming a premium member</a>, amongst other benefits!<br />
+<br />
+Josh</font></td></tr><tr><td>&nbsp;</td></tr><tr><td bgcolor=cornflowerblue><font face="verdana, Helvetica, Arial" size="2" color="white"><b>2005-02-17 17:36:07, 21 years  ago</b></font></td></tr><tr><td bgcolor=#eeeeee><font face="verdana, Helvetica, Arial" size="2" color="black">DynDNS clients now supported<br />
+<br />
+I've been seeing strange updates in my webserver logs, so I tried to adapt to them as best as I could.<br />
+<br />
+BASIC support for 'dyndns' updates is now added and functional<br />
+<br />
+Feedback welcome</font></td></tr><tr><td>&nbsp;</td></tr><tr><td bgcolor=cornflowerblue><font face="verdana, Helvetica, Arial" size="2" color="white"><b>2005-02-17 12:22:04, 21 years  ago</b></font></td></tr><tr><td bgcolor=#eeeeee><font face="verdana, Helvetica, Arial" size="2" color="black">ISP will be performing maintence where primary server is located.<br />
+<br />
+Should an outage happen during this time, alternate slaves will continue to operate and function should the web interface to afraid.org become unreachable.<br />
+<br />
+- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - <br />
+<br />
+Global Network Maintenance - Monday 2/21/2005 01:00 am CST (UTC -0600)<br />
+<br />
+Planet Engineering will be conducting maintenance on a TippingPoint Intrusion Prevention module beginning at 01:00 am CST (UTC -0600) on Monday, 2/21/2005 and<br />
+lasting until 03:00 am CST (UTC -0600) the same day.<br />
+<br />
+We do not anticipate any extended downtime.  However, because fiber connections are being moved, customers may experience intermittent packet loss or<br />
+increased latency for a brief period of time.  Planet Engineering will do everything possible to prevent a loss of connectivity.<br />
+<br />
+This work is applicable to Planet Bandwidth customers only.  MatriXtreme customers (unmetered Cogent-only network) will NOT be affected by this work.<br />
+<br />
+Thank you,<br />
+<br />
+Planet Engineering and Security Teams<br />
+</font></td></tr><tr><td>&nbsp;</td></tr><tr><td bgcolor=cornflowerblue><font face="verdana, Helvetica, Arial" size="2" color="white"><b>2005-01-11 17:14:00, 21 years  ago</b></font></td></tr><tr><td bgcolor=#eeeeee><font face="verdana, Helvetica, Arial" size="2" color="black">In preperation for the electrical maintence being performed tonight at midnight by my ISP, ns2.afraid.org has been moved to an alternative server so that it won't be impacted.<br />
+<br />
+Josh</font></td></tr><tr><td>&nbsp;</td></tr><tr><td bgcolor=cornflowerblue><font face="verdana, Helvetica, Arial" size="2" color="white"><b>2004-12-31 17:34:24, 21 years  ago</b></font></td></tr><tr><td bgcolor=#eeeeee><font face="verdana, Helvetica, Arial" size="2" color="black">Backend  system has been rewritten.<br />
+<br />
+Configuration changes are handled much more intellgently now, this will reduce load on the server, and increase response time.<br />
+<br />
+This also allows users to mass-add domains without creating undo stress on the server with the new ability to load changes into the nameserver when they're done.<br />
+<br />
+Those who don't use CNAME's and do mass dynamic updates are also reduced/consolidated, the queueing system is shared, so if 2 people add domains at the same time, and 1 executes the queue, the other person when they execute the queue will not do the same redundant task.<br />
+<br />
+Josh</font></td></tr><tr><td>&nbsp;</td></tr><tr><td bgcolor=cornflowerblue><font face="verdana, Helvetica, Arial" size="2" color="white"><b>2004-12-19 16:12:36, 21 years  ago</b></font></td></tr><tr><td bgcolor=#eeeeee><font face="verdana, Helvetica, Arial" size="2" color="black">Moved site back to original server after working it hard, unable to cause it to crash.  Server seems solid.<br />
+<br />
+Found other provider to not be well suited for my needs, I will instead use them for secondary services.<br />
+<br />
+Josh</font></td></tr><tr><td>&nbsp;</td></tr><tr><td bgcolor=cornflowerblue><font face="verdana, Helvetica, Arial" size="2" color="white"><b>2004-12-13 20:31:28, 21 years  ago</b></font></td></tr><tr><td bgcolor=#eeeeee><font face="verdana, Helvetica, Arial" size="2" color="black">Site and content have been moved, due to repeated connectivity/outage problems with last server.<br />
+<br />
+I am uncertain if it's hardware related, or their filtering mechanisms falsely kicking in, so I've decided to make the move, and once all traffic is shifted over, do more extensive testing.<br />
+<br />
+Josh</font></td></tr><tr><td>&nbsp;</td></tr><tr><td bgcolor=cornflowerblue><font face="verdana, Helvetica, Arial" size="2" color="white"><b>2004-07-12 03:40:14, 22 years  ago</b></font></td></tr><tr><td bgcolor=#eeeeee><font face="verdana, Helvetica, Arial" size="2" color="black">Upgraded from BIND8 to BIND9.<br />
+<br />
+2 benefits from this are:<br />
+<br />
+<li> FreeDNS can now support <a target=_new href=http://www.microsoft.com/mscorp/twc/privacy/spam_senderid.mspx>Microsoft Caller ID</a> records, a newly emerging technology of blocking spam.<br />
+<li> FreeDNS can now ignore the TTL cache period when adding domains.  Independent process for handing DNS authority checks.  (Highly requested).<br />
+<br />
+Josh</font></td></tr><tr><td>&nbsp;</td></tr><tr><td bgcolor=cornflowerblue><font face="verdana, Helvetica, Arial" size="2" color="white"><b>2004-05-16 23:58:39, 22 years  ago</b></font></td></tr><tr><td bgcolor=#eeeeee><font face="verdana, Helvetica, Arial" size="2" color="black">For anyone having trouble recently with CNAME's not resolving, this problem has been fixed.<br />
+<br />
+Due to the transition phase of moving to the new ISP, their temporary server ran out of inodes on /, which required me to move all DNS data to another partition on the server with more room.  <br />
+<br />
+In this process, the path pointing to the root hints file was not updated properly, causing glue problems of CNAME to A records.<br />
+<br />
+I apologize for any inconvenience.<br />
+<br />
+Josh</font></td></tr><tr><td>&nbsp;</td></tr><tr><td bgcolor=cornflowerblue><font face="verdana, Helvetica, Arial" size="2" color="white"><b>2004-04-03 02:14:30, 22 years  ago</b></font></td></tr><tr><td bgcolor=#eeeeee><font face="verdana, Helvetica, Arial" size="2" color="black">Made IPv6 Reverse section live.</font></td></tr><tr><td>&nbsp;</td></tr><tr><td bgcolor=cornflowerblue><font face="verdana, Helvetica, Arial" size="2" color="white"><b>2004-03-05 02:27:38, 22 years  ago</b></font></td></tr><tr><td bgcolor=#eeeeee><font face="verdana, Helvetica, Arial" size="2" color="black">New 2.8 GHz server with 1 GB of RAM is now online.<br />
+<br />
+Have sync'd databases over from the temporary loaner server my new ISP, <a href=http://www.national-net.com/>National Net</a>, was generous enough to loan to me to avoid downtime.<br />
+<br />
+Load average is much lower, and server is much more responsive.  DNS queries per second has also increased, normally around 120 has been doing between 300 or 500 since the switch, which... I had not expected.  Inbound throughput is the same, but outbound is quite a bit higher with the increased queries per second, which I can only attribute to the increased CPU power.<br />
+<br />
+<center><img src=/images/ns1.afraid.org_1-day.gif></center><br />
+<br />
+Josh</font></td></tr><tr><td>&nbsp;</td></tr><tr><td bgcolor=cornflowerblue><font face="verdana, Helvetica, Arial" size="2" color="white"><b>2004-01-19 01:40:32, 22 years  ago</b></font></td></tr><tr><td bgcolor=#eeeeee><font face="verdana, Helvetica, Arial" size="2" color="black">Glad to say Afraid.org has been upgraded with fault tolerant mirrored RAID disks.  ns2.afraid.org carried the load of the DNS traffic while the main server was down for upgrades which was about 4 hours.<br />
+<br />
+I've had to re-install the operating system, please let me know if you see any oddness with the site, I think most of the kinks are worked out. :)<br />
+<br />
+BTW it's a 3 hour drive between my house, and the server in Fremont, CA, and I didn't have a good chance to thoroughly check things out until I got home.  I was on the road for 6 hours today.<br />
+<br />
+Josh</font></td></tr><tr><td>&nbsp;</td></tr><tr><td bgcolor=cornflowerblue><font face="verdana, Helvetica, Arial" size="2" color="white"><b>2003-10-04 20:31:24, 23 years  ago</b></font></td></tr><tr><td bgcolor=#eeeeee><font face="verdana, Helvetica, Arial" size="2" color="black">Server was down for a short while today while I installed more RAM into the server.<br />
+<br />
+Josh</font></td></tr><tr><td>&nbsp;</td></tr><tr><td bgcolor=cornflowerblue><font face="verdana, Helvetica, Arial" size="2" color="white"><b>2003-06-03 01:16:09, 23 years  ago</b></font></td></tr><tr><td bgcolor=#eeeeee><font face="verdana, Helvetica, Arial" size="2" color="black">PHP upgraded to 4.3.2<br />
+MySQL upgraded to 4.0.13<br />
+<br />
+No problems encountered</font></td></tr><tr><td>&nbsp;</td></tr><tr><td bgcolor=cornflowerblue><font face="verdana, Helvetica, Arial" size="2" color="white"><b>2003-05-31 01:53:13, 23 years  ago</b></font></td></tr><tr><td bgcolor=#eeeeee><font face="verdana, Helvetica, Arial" size="2" color="black">Speaking of reading the webserver logs... there is a awful lot of dynamic DNS updates being issued to the server, let me just say a couple things.<br />
+<br />
+1) If you have 8 hostnames, you don't have to update 8 hosts.  All you need to do, is update 1 host, and make all the other hosts you want to be updated CNAME records to the hostname you are updateing.  Also keep in mind, you can use CNAME's with any hostname on the Internet, so if you have multiple dynamic dns accounts with other providers, and you are updating your IP there, you don't even have to make updates to freedns, you can make all your hostnames CNAME's to that host.<br />
+<br />
+And...<br />
+<br />
+2) Some people are writing their own update scripts and running them once a minute, not only that but doing it for multiple hosts and updating each host.  If you download and install php from www.php.net as a command line tool (./configure && make && make install), you may find <a href=http://freedns.afraid.org/scripts/lastip.phps>this script</a> useful.  You are free to write your own, but that checks if your IP has changed every 5 seconds, and makes a single update to the server only when the IP changes.<br />
+<br />
+I would appreciate updates not being made once a minute, but instead only making updates when necessary ideally.  It's not really a problem right now, but I don't ever want it to be either :)</font></td></tr><tr><td>&nbsp;</td></tr><tr><td bgcolor=cornflowerblue><font face="verdana, Helvetica, Arial" size="2" color="white"><b>2003-05-31 01:38:42, 23 years  ago</b></font></td></tr><tr><td bgcolor=#eeeeee><font face="verdana, Helvetica, Arial" size="2" color="black">Added mod_gzip to freedns.afraid.org today, so now the 'add/edit a subdomain page' should load faster, I was noticing my logs saying that page was 110k, and it just seemed sluggish overall, and is one of the most regularly accessed pages.<br />
+<br />
+After installing mod_gzip it shows up at about 26k in the logs now, and seems to load faster from here.  ASCII text compresses very well, the domain registry page which was about 1.2 MB in size comes down the wire using about 78 KB of bandwidth, which on my home connection loads signifigantly faster, so instead of having it broken up over multiple pages I have made it 1 large list again, which makes it easy to find a domain by using CTRL+F, instead of searching through the drop down box.</font></td></tr><tr><td>&nbsp;</td></tr><tr><td bgcolor=cornflowerblue><font face="verdana, Helvetica, Arial" size="2" color="white"><b>2003-04-22 19:43:05, 23 years  ago</b></font></td></tr><tr><td bgcolor=#eeeeee><font face="verdana, Helvetica, Arial" size="2" color="black">Good news<br />
+<br />
+My ISP only charged me for bandwidth at cost, which was $470 last month, things could have been much worse.  They gave me a break from what I would have owed according to my contract with them.<br />
+<br />
+Hopefully I will have a more long term anti-ddos setup in place in the near future, when my ISP allows their customers to block their own IPs it should be pretty sweet.</font></td></tr><tr><td>&nbsp;</td></tr><tr><td bgcolor=cornflowerblue><font face="verdana, Helvetica, Arial" size="2" color="white"><b>2003-04-15 11:44:18, 23 years  ago</b></font></td></tr><tr><td bgcolor=#eeeeee><font face="verdana, Helvetica, Arial" size="2" color="black">...<br />
+<br />
+$3200 worth of bandwidth, in a day.<br />
+<br />
+<img src=/images/bw-ban9.gif><br />
+<br />
+I was moving into my new house yesterday, so didn't catch the network usage until today since I don't have Internet at my new house yet.<br />
+<br />
+I'm in the process of trying to get the bandwidth charges dropped...<br />
+<br />
+Josh</font></td></tr><tr><td>&nbsp;</td></tr><tr><td bgcolor=cornflowerblue><font face="verdana, Helvetica, Arial" size="2" color="white"><b>2003-03-12 19:58:11, 23 years  ago</b></font></td></tr><tr><td bgcolor=#eeeeee><font face="verdana, Helvetica, Arial" size="2" color="black">Afraid.org was down due to a power supply failure.  I called my ISP when I noticed the server down, they said there was an error on the screen about a low mbuf setting, and the server wasn't responding to keyboard input, they then rebooted it to see if they could get to a login prompt, and they got the same message, they then booted it into single user mode, and did get it to a prompt, but Afraid.org wouldn't respond to keyboard input they said, they then rebooted it again and it would not power on at all.<br />
+<br />
+I'm 2000 miles away, so I had to hire them to fix it, they were very speedy in getting it back up once they received the signed work order, glad to report things appear to be back and running ok.  Sorry for the outage, but glad it was an easy fix ($125/hr).<br />
+<br />
+Josh</font></td></tr><tr><td>&nbsp;</td></tr><tr><td bgcolor=cornflowerblue><font face="verdana, Helvetica, Arial" size="2" color="white"><b>2003-01-05 15:19:36, 23 years  ago</b></font></td></tr><tr><td bgcolor=#eeeeee><font face="verdana, Helvetica, Arial" size="2" color="black">FreeBSD OS upgraded from 4.2 to the latest 4.7 today.  I was dreading doing this remotely since I do not have remote serial console access to the server should something go wrong, but I wanted to do traffic shaping which required a new kernel.  I am pleased to say the upgrade went extremely smooth with no problems!  :)  My last FreeBSD 4.2 installation was over a year old.<br />
+<br />
+In light of the recent DDoS attacks I wanted the ability to limit how much data could reach actual services, in one of the recent attacks that I did not publish, the load average went through the roof on the server (40+), and lag was so bad that I could not even see what IP was getting attacked, or what "run away" program was bringing the system to a grinding halt.  Now with traffic shaping installed, the kernel will drop excessive traffic and not even try to have any applications process it.<br />
+<br />
+Josh</font></td></tr><tr><td>&nbsp;</td></tr><tr><td bgcolor=cornflowerblue><font face="verdana, Helvetica, Arial" size="2" color="white"><b>2002-12-31 16:52:29, 23 years  ago</b></font></td></tr><tr><td bgcolor=#eeeeee><font face="verdana, Helvetica, Arial" size="2" color="black">Another DDoS happened just now...<br />
+<br />
+<center><br />
+<img src=/images/bw-ban6.gif><br />
+</center><br />
+<br />
+Only 8 hours from the last one.<br />
+<br />
+The night crew at my ISP seems to be faster to respond.  I pay for bandwidth on the 95th percentile, so it would take 36 hours of flooding (combined throughout the month) to effect my bandwidth cost.<br />
+<br />
+Josh</font></td></tr><tr><td>&nbsp;</td></tr><tr><td bgcolor=cornflowerblue><font face="verdana, Helvetica, Arial" size="2" color="white"><b>2002-12-31 08:31:51, 23 years  ago</b></font></td></tr><tr><td bgcolor=#eeeeee><font face="verdana, Helvetica, Arial" size="2" color="black">Another DDoS today...<br />
+<br />
+Seems to be a regular thing now.  Good news is they're getting easier to stop.<br />
+<br />
+<center><br />
+<img src=/images/bw-ban5.gif><br />
+</center><br />
+<br />
+Service should have been mostly uneffected.<br />
+<br />
+Josh</font></td></tr><tr><td>&nbsp;</td></tr><tr><td bgcolor=cornflowerblue><font face="verdana, Helvetica, Arial" size="2" color="white"><b>2002-12-28 21:08:27, 23 years  ago</b></font></td></tr><tr><td bgcolor=#eeeeee><font face="verdana, Helvetica, Arial" size="2" color="black">Yet another DDoS attack, just a few moments ago.  I phoned my ISP and asked them to block the old IP ns1.afraid.org was on, the attack however was also aimed at ns2.afraid.org.<br />
+<br />
+<center><br />
+<img src=/images/bw-ban3.gif><br />
+<img src=/images/bw-ban4.gif><br />
+</center><br />
+<br />
+ns3.afraid.org and ns4.afraid.org aren't being attacked, which makes me think instead of an IRC user, someone is trying to get someone's domain shut down within freedns?  Perhaps someone who hasn't updated their domain with ns3.afraid.org and ns4.afraid.org records has ticked someone off using their domain hosted in freedns.  This time however afraid.org has had no down time.<br />
+<br />
+I'm ready for IPv6 to come out... this is so lame... I wonder if the attacker is reading this... the type of attack is a distributed attack, from maybe hundreds of zombie computers that the attacker has control over.  When the attack bots are instructed to they will flood a network link with garbage traffic.  The problem, is many ISP's on the Internet don't have their routers configured to stop IP spoofing from their networks, on these particular ISP's a user can send traffic out without using a real IP address for the return packet, and their router passes it to the public internet.<br />
+<br />
+If ISP's made sure users couldn't spoof from fake networks these type of attacks would be easy to track down.  IPv6 should fix this by default.  It could be fixed with IPv4 but due to clueless admins being able to attach their networks to the public Internet, not much can be done from my side.  My best defense is moving public dns traffic to another IP address.</font></td></tr><tr><td>&nbsp;</td></tr><tr><td bgcolor=cornflowerblue><font face="verdana, Helvetica, Arial" size="2" color="white"><b>2002-12-27 03:14:31, 23 years  ago</b></font></td></tr><tr><td bgcolor=#eeeeee><font face="verdana, Helvetica, Arial" size="2" color="black">Another DDoS today.  I phoned my ISP and asked them to block ns1.afraid.org from the Internet.  Static FreeDNS IP users should have been uneffected however those with dynamic addresses were unable to make updates for about 6 hours.  The server was blocked within 15 minutes of the attack.  I was told it would automatically be unblocked after a period of time, but it wasn't, I apologize for the lengthy outage, when I phoned in a 2nd time they had me unblocked within 15 minutes.<br />
+<br />
+<center><img src=/images/bw-ban2.gif></center><br />
+<br />
+Also today an ns4.afraid.org has been brought online, thanks to Ben Kerensa for offering to supply the server and bandwidth for this.  I would like to encourage everyone to update their domains to support ns3.afraid.org and ns4.afraid.org which have both recently been brought online.  ns3.afraid.org which has been operational for a few weeks now is generously being hosted by Donald Williams.<br />
+<br />
+Since DDoS attacks seem to not be stopping (and I am assuming the source of this attack isn't even a FreeDNS user but maybe a direct result of someone trying to attack another freedns user and thinking I am an ISP) I am looking for ways to keep the website up through an attack.  I'm going to move public services to another host and see if the attacks follow it.  I'm also considering setting up pass through cache servers to protect the real server, but I have to determine if this attack is aimed directly at me or not, time will tell.</font></td></tr><tr><td>&nbsp;</td></tr><tr><td bgcolor=cornflowerblue><font face="verdana, Helvetica, Arial" size="2" color="white"><b>2002-12-10 17:39:22, 23 years  ago</b></font></td></tr><tr><td bgcolor=#eeeeee><font face="verdana, Helvetica, Arial" size="2" color="black">4 day ns1.afraid.org outage, and 330 day all time high uptime lost...<br />
+<br />
+Well ns1.afraid.org was packeted with 700 megabit of traffic this last weekend, which resulted in my IP and subnet being blocked off in multiple places by my ISP and one of their ISP's, the attack was large enough for them to notice, it basically took 4 days, multiple telephone calls, and multiple emails to un-block ns1.afraid.org from the Internet because no one could login to my server from the console to find out why it still wasn't online even after they thought they un-blocked me in their routers, I guess my keyboard port on ns1.afraid.org no longer works according to the tech, so that made it incresingly difficult to resolve the situation, and ns1.afraid.org almost got de-racked and looked at by a hardware tech.  Fortunately they found the additional null routes in their routers and I can get to my server once again.<br />
+<br />
+This is the first time I have had to rely on ns2.afraid.org to actually carry the load of the DNS traffic, initially ns2.afraid.org was mis-configured, and with Allen's help at spysatcentral.net who is hosting ns2.afraid.org I was able to get it functioning to serve DNS with the last transferred zone files from ns1.afraid.org while ns1.afraid.org was unreachable for the last few days.<br />
+<br />
+What I have really been wondering, is Why on earth would someone packet this server?  Who did I upset?  Due to the way the Internet works (a public network we all share) it is impossible to block these types of attacks when they originate from comprimised machines from all over the Internet.  Fortunately though the worst that packeting can do to a system is make a system unreachable for a period of time, but with the communication issues I had with my ISP, the downtime was a bit longer the I hoped for.  I don't know if the attack was directed at me, or directed at someone who was using an afraid.org hostname.  DNS traffic on afraid.org consumes a (comparitively) very small amount of traffic, and could get by with having the server on a cable modem but it wouldn't be as responsive to dns requests, and subject to outages much more regularly, I chose to put the server in a nice 100 megabit burstable facility instead, for better response times and rock solid power protection.<br />
+<br />
+Well thats all the news I have, sorry for the outage, it was totally out of the blue but I can't stop my ISP from turning me off when my server uses a volume bandwidth they don't expect me to pay for.  At least I didn't get stuck with a huge bandwidth bill like some other ISP's would probably try to do.  The folks at he.net are great.<br />
+<br />
+<center><img src=/images/bw-ban.gif></center><br />
+<br />
+Josh</font></td></tr><tr><td>&nbsp;</td></tr><tr><td bgcolor=cornflowerblue><font face="verdana, Helvetica, Arial" size="2" color="white"><b>2002-11-22 08:29:28, 24 years  ago</b></font></td></tr><tr><td bgcolor=#eeeeee><font face="verdana, Helvetica, Arial" size="2" color="black">Sponsor count is updated immediately now on the site.  I have been incrementing/deincrementing the sponsor count by hand up until now, there have been 82 subscriptions to FreeDNS and 29 cancelations to net 53 current subscribers I had 56 in there so my count had gotten off somehow.<br />
+<br />
+The moment someone makes a subscription the sponsor count should immediately update.  Same goes for if someone cancels the donation subscription.<br />
+<br />
+Thank you subscribers for doing what you can to keep the service alive.  Last month FreeDNS's combined donation income was $146!  I am very pleased to say FreeDNS is getting close to having it's financial goals met.  Great work guys!</font></td></tr><tr><td>&nbsp;</td></tr><tr><td bgcolor=cornflowerblue><font face="verdana, Helvetica, Arial" size="2" color="white"><b>2002-10-26 16:48:04, 24 years  ago</b></font></td></tr><tr><td bgcolor=#eeeeee><font face="verdana, Helvetica, Arial" size="2" color="black">For those of you who don't follow the forums area in FreeDNS there has been a few recent changes to the service<br />
+<br />
+* Multiple MX support - You can now set your MX to something like host1.afraid.org,host2.afraid.org (no spaces) and priority on the MX will be set in the order you enter the hosts, if you don't know what this means it probably doesn't effect you.<br />
+* Shortened TTL - Your ISP's cache should drop any old entries you used to use in FreeDNS within 60 seconds of your address change to a record in FreeDNS.<br />
+* Pending status removed - If you add a domain, it will instantly be accepted into the system and fully functional</font></td></tr><tr><td>&nbsp;</td></tr><tr><td bgcolor=cornflowerblue><font face="verdana, Helvetica, Arial" size="2" color="white"><b>2002-10-15 21:28:49, 24 years  ago</b></font></td></tr><tr><td bgcolor=#eeeeee><font face="verdana, Helvetica, Arial" size="2" color="black">Outage today.<br />
+<br />
+From 12 noon to 9:00 pm PST it looks like afraid.org's was unreachable to the Internet due to my provider being down, things seem to be operating correctly now.</font></td></tr><tr><td>&nbsp;</td></tr><tr><td bgcolor=cornflowerblue><font face="verdana, Helvetica, Arial" size="2" color="white"><b>2002-04-16 01:36:13, 24 years  ago</b></font></td></tr><tr><td bgcolor=#eeeeee><font face="verdana, Helvetica, Arial" size="2" color="black">Fixed a bug that was causing certain domains not to update do to mal-formed mutilated records in the zones breaking all records within a zone.</font></td></tr><tr><td>&nbsp;</td></tr><tr><td bgcolor=cornflowerblue><font face="verdana, Helvetica, Arial" size="2" color="white"><b>2002-03-09 22:56:56, 24 years  ago</b></font></td></tr><tr><td bgcolor=#eeeeee><font face="verdana, Helvetica, Arial" size="2" color="black">Made secondary DNS and dynamic DNS areas live and visible to all.</font></td></tr><tr><td>&nbsp;</td></tr><tr><td bgcolor=cornflowerblue><font face="verdana, Helvetica, Arial" size="2" color="white"><b>2002-03-06 20:04:51, 24 years  ago</b></font></td></tr><tr><td bgcolor=#eeeeee><font face="verdana, Helvetica, Arial" size="2" color="black">Added IPv6 (AAAA) support</font></td></tr><tr><td>&nbsp;</td></tr><tr><td bgcolor=cornflowerblue><font face="verdana, Helvetica, Arial" size="2" color="white"><b>2002-03-01 21:35:20, 24 years  ago</b></font></td></tr><tr><td bgcolor=#eeeeee><font face="verdana, Helvetica, Arial" size="2" color="black">MySQL upgraded to 3.23.49, site was down for about 30 mins for the upgrade.</font></td></tr><tr><td>&nbsp;</td></tr><tr><td bgcolor=cornflowerblue><font face="verdana, Helvetica, Arial" size="2" color="white"><b>2002-02-28 21:42:19, 24 years  ago</b></font></td></tr><tr><td bgcolor=#eeeeee><font face="verdana, Helvetica, Arial" size="2" color="black">PHP upgraded to 4.1.2 on the server as per the advisory at <a href="http://security.e-matters.de/advisories/012002.html">security.e-matters.de</a>.  Upgrade had no problems.</font></td></tr><tr><td>&nbsp;</td></tr><tr><td bgcolor=cornflowerblue><font face="verdana, Helvetica, Arial" size="2" color="white"><b>2002-02-26 17:45:03, 24 years  ago</b></font></td></tr><tr><td bgcolor=#eeeeee><font face="verdana, Helvetica, Arial" size="2" color="black">Many of the accounts in FreeDNS are not regularly logged into.  In the last day, there have only been 32 users who have logged in, and of these 32 users, 2 have made a contribution.  Thanks to these 2 users, 7% of the hosting costs for FreeDNS have already been eliminated, I hope this encourages those who have not donated yet.  If you find this service useful, please make a contribution.  There is great power in numbers that choose to stand together!</font></td></tr><tr><td>&nbsp;</td></tr><tr><td bgcolor=cornflowerblue><font face="verdana, Helvetica, Arial" size="2" color="white"><b>2002-02-26 01:21:57, 24 years  ago</b></font></td></tr><tr><td bgcolor=#eeeeee><font face="verdana, Helvetica, Arial" size="2" color="black">FreeDNS needs your help!  Please check out <a href=/urgent>what's happening with FreeDNS</a>.</font></td></tr><tr><td>&nbsp;</td></tr><tr><td bgcolor=cornflowerblue><font face="verdana, Helvetica, Arial" size="2" color="white"><b>2002-02-24 21:33:04, 24 years  ago</b></font></td></tr><tr><td bgcolor=#eeeeee><font face="verdana, Helvetica, Arial" size="2" color="black">I was doing some reading tonight and found out that for me to become a REGISTRAR to allow domain registrations in FreeDNS it would cost $2,500 USD for the application and $4,000 USD a year, and an additional $500 per TLD per year.  It's too bad that I can't afford to do this because I would really like to.  If they don't slap on an additional fee per domain registration, and I could get the financial backing to do this by anyone, I would be willing to give away free domain names.  If anyone is interested in funding this project, let me know!<br />
+<br />
+-Josh</font></td></tr><tr><td>&nbsp;</td></tr><tr><td bgcolor=cornflowerblue><font face="verdana, Helvetica, Arial" size="2" color="white"><b>2002-02-22 11:31:02, 24 years  ago</b></font></td></tr><tr><td bgcolor=#eeeeee><font face="verdana, Helvetica, Arial" size="2" color="black">I've updated the Sign-Up FAQ (Not linked inside the members area) that some of you may also find useful, it also tells a little bit about Afraid.org and it's background <a href="http://freedns.afraid.org/signup/">Click Here</a></font></td></tr><tr><td>&nbsp;</td></tr><tr><td bgcolor=cornflowerblue><font face="verdana, Helvetica, Arial" size="2" color="white"><b>2002-02-22 03:24:58, 24 years  ago</b></font></td></tr><tr><td bgcolor=#eeeeee><font face="verdana, Helvetica, Arial" size="2" color="black">The problem with subdomains with periods in them not being able to be NS or CNAME or have MX records has been identified and fixed.  NS records take all authority for a subdomain so instead of leaving this feature disabled, a check has been put in place so conflicts no longer happen and service can continue as normal.</font></td></tr><tr><td>&nbsp;</td></tr><tr><td bgcolor=cornflowerblue><font face="verdana, Helvetica, Arial" size="2" color="white"><b>2002-02-22 03:07:52, 24 years  ago</b></font></td></tr><tr><td bgcolor=#eeeeee><font face="verdana, Helvetica, Arial" size="2" color="black">A new feature has been added by request of a user, the feature can be found for domain owners, if you click on Edit SOA you'll notice an AXFR checkbox, if that is checked (off by default) hosts anywhere on the Internet can transfer your entire zone file and all the hosts in it to their systems.</font></td></tr><tr><td>&nbsp;</td></tr><tr><td bgcolor=cornflowerblue><font face="verdana, Helvetica, Arial" size="2" color="white"><b>2002-02-22 02:53:36, 24 years  ago</b></font></td></tr><tr><td bgcolor=#eeeeee><font face="verdana, Helvetica, Arial" size="2" color="black">I'm pleased to say that the load average on afraid.org is at an all time low.  I'm sure many of you have noticed a signifigant speed increase with the new FreeDNS interface.<br />
+If any of you have any ideas for a feature that you would like to see in FreeDNS let me know.</font></td></tr><tr><td>&nbsp;</td></tr><tr><td bgcolor=cornflowerblue><font face="verdana, Helvetica, Arial" size="2" color="white"><b>2002-02-20 17:16:19, 24 years  ago</b></font></td></tr><tr><td bgcolor=#eeeeee><font face="verdana, Helvetica, Arial" size="2" color="black">New version of FreeDNS made live!<br />
+Lots of changes and security fixes, I would like to hear any comments/suggestions about the new layout that you might have, feel free to contact me.</font></td></tr><tr><td>&nbsp;</td></tr><tr><td bgcolor=cornflowerblue><font face="verdana, Helvetica, Arial" size="2" color="white"><b>2002-02-19 20:56:03, 24 years  ago</b></font></td></tr><tr><td bgcolor=#eeeeee><font face="verdana, Helvetica, Arial" size="2" color="black">NS2.AFRAID.ORG is now properly working!<br />
+Somehow the IP address for NS2.AFRAID.ORG got switched at the registrar and when I tried to move it back the secondary nameserver that has been donated to afraid.org had already been setup as a nameserver for another domain so NS2.AFRAID.ORG is now on it's own IP address on that server hosted at a totally seperate place then NS1.AFRAID.ORG (they're 1800 miles apart).</font></td></tr><tr><td>&nbsp;</td></tr><tr><td bgcolor=cornflowerblue><font face="verdana, Helvetica, Arial" size="2" color="white"><b>2002-02-06 11:50:38, 24 years  ago</b></font></td></tr><tr><td bgcolor=#eeeeee><font face="verdana, Helvetica, Arial" size="2" color="black">Added support for Secondary DNS!<br />
+Users may now add their domains into the secondary DNS section for JUST secondary DNS hosting.</font></td></tr><tr><td>&nbsp;</td></tr><tr><td bgcolor=cornflowerblue><font face="verdana, Helvetica, Arial" size="2" color="white"><b>2002-02-04 05:03:45, 24 years  ago</b></font></td></tr><tr><td bgcolor=#eeeeee><font face="verdana, Helvetica, Arial" size="2" color="black">Added Dynamic DNS!<br />
+Users may now update their IP address to their current IP address by fetching a single URL.  Useful to put into a re-connect script.</font></td></tr><tr><td>&nbsp;</td></tr><tr><td bgcolor=cornflowerblue><font face="verdana, Helvetica, Arial" size="2" color="white"><b>2002-02-04 05:02:31, 24 years  ago</b></font></td></tr><tr><td bgcolor=#eeeeee><font face="verdana, Helvetica, Arial" size="2" color="black">Added URL Redirecting!<br />
+Users may now redirect any subdomain.domain.com to any URL of their choice.</font></td></tr><tr><td>&nbsp;</td></tr><tr><td bgcolor=cornflowerblue><font face="verdana, Helvetica, Arial" size="2" color="white"><b>2002-02-04 00:43:35, 24 years  ago</b></font></td></tr><tr><td bgcolor=#eeeeee><font face="verdana, Helvetica, Arial" size="2" color="black">Added support for Round Robin DNS!<br />
+Users may create multiple records with the same hostname to take advantage of this feature.</font></td></tr><tr><td>&nbsp;</td></tr><tr><td bgcolor=cornflowerblue><font face="verdana, Helvetica, Arial" size="2" color="white"><b>2002-01-29 11:52:08, 24 years  ago</b></font></td></tr><tr><td bgcolor=#eeeeee><font face="verdana, Helvetica, Arial" size="2" color="black">Added a NEWS section!</font></td></tr><tr><td>&nbsp;</td></tr></table></center><br><br><br>
+</center>
+</td>
+
+<td valign="top" bgcolor="white" width="15%">
+<br>
+
+<center>
+<form action="/domain/dnstrace.php">
+<table>
+<tr><td bgcolor="cornflowerblue"><font face="verdana, Helvetica, Arial" size="2" color="white">DNS Auth Trace</font></td></tr>
+<tr><td bgcolor="#eeeeee" align="center"><input onFocus="focusNClearInput(this)" style="color:red;" type="text" name="domain" value="your.domain.com"></td></tr>
+<tr><td align="right" bgcolor="cornflowerblue" colspan="2"><input type="submit" name="submit" value="Trace"></td></tr>
+</table>
+</form>
+</center>
+
+<center>
+<table bgcolor="#cccccc">
+<tr><td bgcolor="#eeeeee">Members:</td><td bgcolor="#eeeeee" align="right"><font color="red">7,801,206</font></td></tr>
+<tr><td bgcolor="#eeeeee">Premium:</td><td bgcolor="#eeeeee" align="right"><font color="red">5,614</font></td></tr>
+<tr><td bgcolor="#eeeeee">Records:</td><td bgcolor="#eeeeee" align="right"><font color="red">13,914,155</font></td></tr>
+<tr><td bgcolor="#eeeeee">Zones:</td><td bgcolor="#eeeeee" align="right"><font color="red">1,277,749</font></td></tr>
+</table>
+</center>
+
+<br>
+
+<center>
+<table>
+<tr><td>
+<font face="Verdana, Helvetica, Arial" size=1>
+
++50 subdomains<br>
++3 stealth flags<br>
+<b><font color=red>W</font><font color=orange>i</font><font color=yellow>l</font><font color=green>d</font><font color=blue>c</font><font color=indigo>a</font><font color=violet>r</font><font color=red>d</font></b> DNS<br>
+Just $5 a month!<br>
+<a href=/premium/>Go premium today!</a>
+<br>
+<br>
+
+<center>
+<a href=/premium/bitcoin/><font size=1>Now accepting Bitcoin</font></a><br>
+<a border=0 href=/premium/bitcoin/><img height=20 width=20 src=/images/bitcoin-logo.jpg></a><br>
+<br>
+</center><!--
+<br>
+<center>
+<a href=/hurricane-harvey/>Join FreeDNS and Support<br>Hurricane Harvey Relief</a><br>
+Raised: $713.52</b>
+</center>
+-->
+</font>
+</td></tr>
+</table>
+</center>
+
+
+</td>
+
+
+</tr>
+<tr><td colspan="3" align="center" bgcolor="white">
+
+<table width="100%" height="100%" border="0" bgcolor="#eeeeee" cellspacing="5">
+	<tr>
+		<td width="50%" align="center" bgcolor="white">
+
+		<table width="80%" border="0">
+		<tr><td width="32"><img alt="exclamation" src="/images/exclaim.gif"></td><td><b>Tip #1</b><br>Keep your email address current in the preferences area.  If you forget your password, the only way you will be able to recover your account, is via the supplied email address.</td></tr>
+		</table>
+
+		</td>
+
+		<td width="50%" align="center" bgcolor="white">
+			<a href="http://www.freebsd.org/"><img border="0" alt="Powered By FreeBSD" src="/images/powerani.gif"></a>
+		</td>
+	</tr>
+</table>
+
+
+
+
+</td></tr>
+<tr><td colspan="3" bgcolor="white">
+<center>
+&copy; 2001-2026 Joshua Anderson, <a href="http://freedns.afraid.org/">Free DNS</a> is currently processing 7,404 DNS queries per second.  (5 min average).<br>
+</center>
+</td></tr>
+<tr><td align="center" colspan="3" bgcolor="white">Rendered in 0.001 seconds</td></tr></table>
+
+
+</body>
+</html>

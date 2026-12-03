@@ -1,0 +1,372 @@
+<HTML LANG="EN">
+<HEAD>
+<TITLE>Domain Registry : Page 1 of 208</TITLE>
+<style type="text/css">
+.storeuserData {behavior:url(#default#userData);}
+
+body, td, p { font-family: Verdana, Helvetica, Arial; font-size: 13px; color: #000000; }
+
+body { background: cornflowerblue; }
+
+a:link, a:active { color: #000000; }
+a:visited { color: #808080; }
+
+h1 { text-decoration: none;  font-size: 16px;  font-family: Verdana,Helvetica,Arial; font-style: normal; font-weight: bold; }
+
+.error_dialog {
+	text-align: center;
+	margin-top: 0px; 
+}
+.error_exclamation_text {
+  background-image:url('http://freedns.afraid.org/images/exclamation_yellow_tri_mini.gif');
+  background-repeat:no-repeat;
+  padding-left: 25px;
+}
+
+.trd td { background: #CCCCCC; }
+.trl td { background: #EEEEEE; }
+.trd span, .trl span { font-size: smaller; }
+.trd a:link, .trd a:visited, .trl a:link, .trl a:visited { color: #000000; text-decoration: underline; }
+
+
+
+.btn-group .button {
+  background-color: #ffffff;
+  color: black;
+  border: 2px solid #000000;
+  padding: 11px 28px;
+  text-align: center;
+  text-decoration: none;
+  display: inline-block;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  margin: 0px 0px;
+}
+
+.btn-group .button:hover {
+  background-color: #000000;
+  color: white;
+  border: none;
+  padding: 13px 30px;
+}
+
+.button {border-radius: 4px;}
+</style><meta http-equiv="content-type" content="text/html; charset=iso-8859-1">
+<META NAME="Keywords" CONTENT="freedns, free dns, dns, dns hosting, domain hosting, free domain hosting, live dns hosting, fast dns hosting, dynamic dns">
+<META NAME="Description" CONTENT="Free DNS hosting, lets you fully manage your own domain.  Dynamic DNS and Static DNS services available.  You may also create hosts off other domains that we host upon the domain owners consent, we have several domains to choose from!">
+<META NAME="Author" CONTENT="dnsadmin@afraid.org">
+<script type="text/javascript">
+<!--
+function windowOpener() {
+	window.open("/faq/type.php","shockscreen","width=500,height=320,resizable=no,status=no,scrollbars=1");
+}
+
+function windowOpener2() {
+	window.open("/faq/subclone.php","shockscreen","width=500,height=320,resizable=no,status=no,scrollbars=1");
+}
+function focusNClearInput(inputObject) {
+
+    var hasBeenFocused = inputObject.getAttribute("hasBeenFocused") != null;
+
+    if (!hasBeenFocused) {
+        inputObject.setAttribute("hasBeenFocused", "true");
+        inputObject.style.color = "#000000";
+        inputObject.value = "";
+        var thisForm = inputObject.form;
+        for (ii = 0;  ii < thisForm.elements.length; ii++) {
+            if (thisForm.elements[ii].type == "submit"){
+                thisForm.elements[ii].disabled = false;
+            }
+        }
+
+    }
+}
+-->
+</script>
+
+</HEAD>
+<body text="#000000" bgcolor="cornflowerblue" link="#000000" vlink="#808080" alink="#000000">
+
+
+<table border="0" width="100%" cellspacing="5" height="100%">
+
+<tr><td align="right" colspan="3" bgcolor=white><font size="5"><b>Domain Registry : Page 1 of 208</b></font></td></tr>
+<tr><td bgcolor="white" valign="top" align="center" width="15%">
+<b>For Members:</b>
+<hr>
+<table width="80%">
+<tr><td>[</td><td align=center><a href="/menu/">Main Menu</a></td><td>]</td></tr>
+<tr><td>[</td><td align=center><a href="/domain/">Domains</a></td><td>]</td></tr>
+<tr><td>[</td><td align=center><a href="/subdomain/">Subdomains</a></td><td>]</td></tr>
+<tr><td>[</td><td align=center><a href="/redirect/">Web Forward</a></td><td>]</td></tr>
+<tr><td>[</td><td align=center><a href="/dynamic/">Dynamic DNS</a></td><td>]</td></tr>
+<tr><td>[</td><td align=center><a href="/reverse/">IPv6 Reverse</a></td><td>]</td></tr>
+<tr><td>[</td><td align=center><a href="/secondary/">Backup DNS</a></td><td>]</td></tr>
+<tr><td>[</td><td align=center><a href="/profile/">Preferences</a></td><td>]</td></tr>
+<tr><td>[</td><td align=center><a href="/domain/registry/">Registry</a></td><td>]</td></tr>
+<tr><td>[</td><td align=center><a href="/logout/">Logout</a></td><td>]</td></tr>
+</table>
+<br><br>
+
+<b>For Everybody:</b>
+<hr>
+<table width="80%">
+<tr><td>[</td><td align=center><a href="/">Home</a></td><td>]</td></tr>
+<tr><td>[</td><td align=center><a href="/resources/">Resources</a></td><td>]</td></tr>
+<tr><td>[</td><td align=center><a href="/about-us/">About Us</a></td><td>]</td></tr>
+<tr><td>[</td><td align=center><a href="/faq/">FAQ</a></td><td>]</td></tr>
+<tr><td>[</td><td align=center><a href="/news/">News</a></td><td>]</td></tr>
+<!-- <tr><td>[</td><td align=center><a href="/forums/">Forums</a></td><td>]</td></tr> -->
+<tr><td>[</td><td align=center><a href="/stats/">DNS Stats</a></td><td>]</td></tr>
+<tr><td>[</td><td align=center><a href="/signup/aup/">AUP/TOS</a></td><td>]</td></tr>
+<tr><td>[</td><td align=center><a href="/contact/">Contact</a></td><td>]</td></tr>
+<tr><td colspan=2>&nbsp;</td></tr>
+<tr><td>[</td><td align=center><a href="/guide/dd-wrt/">Router Setup Guide</a></td><td>]</td></tr>
+
+</table>
+
+<br>
+
+
+
+
+<br>
+
+
+
+
+</td><td bgcolor="white">
+<br>
+<center>
+
+<!--
+<table border=0><tr><td>
+<font color=blue face=verdana size=2>
+
+Thanks for everyone who has signed up as a <a href=/premium/>Premium Member</a> for server re-infastructuring.<br>
+Enough has been raised for 1 1/2 servers in 1 short week.  The new server will <br>
+be up soon.  Additional premium memberships will still go to the 2nd additional server.<br>
+
+Thank you all, <b>seriously</b>. This is going to add further stability, and be a joy to work<br>
+ with an improved infastructure.<br><br>
+<font color=green>8/26/06 - The new server is now alive!  ns3.afraid.org.</font>
+
+</font>
+</td></tr></table>
+<br>
+-->
+
+
+<!--
+<font color=blue face=verdana size=2>
+
+Raising funds for
+server re-infastructuring.<br>
+
+All premium
+membership benefits are doubled!<br>
+
+Ends Aug 25 at 12AM
+
+<a href=/premium/>Sign Up Here!</a><br><br>
+<font color=orange>8/23/06 - 1 server has been paid for 1 year. <font color=green>(STATUS: Ordered)</font></font> - Thank you all<br>
+Server #2 <font color=orange>is now <font color=red><b>46%</b></font> paid for</font>.  <a href=/premium/>Go Premium</a>
+</font>
+<br>
+<br>
+-->
+<center><table border=0 width=90%><form action=/domain/registry/><input type=hidden name=sort value=5><tr><td bgcolor=cornflowerblue align=right colspan=4><table width=100% cellpadding=0 cellspacing=0><tr><td align=center><font face="verdana, Helvetica, Arial" size="2" color="white">Showing <b>1</b>-<b>100</b> of <b>20,741</b> total</font></td><td align=right><input type=text name=q value=""><input style="background:orange;color:white;" type=submit name=submit value=SEARCH></td></tr></table></td></tr></form><tr><td bgcolor=cornflowerblue><a href="?sort=1&q="><font face="verdana, Helvetica, Arial" size="2" color="white">Domain</font></a></td><td bgcolor=cornflowerblue><a href="?sort=2&q="><font face="verdana, Helvetica, Arial" size="2" color="white">Status</font></a></td><td bgcolor=cornflowerblue><a href="?sort=3&q="><font face="verdana, Helvetica, Arial" size="2" color="white">Owner</font></a></td><td bgcolor=cornflowerblue><a href="?sort=4&q="><font face="verdana, Helvetica, Arial" size="2" color="white">Age</font></a></td></tr><tr><td colspan=4 bgcolor=#cccccc><font face="verdana, Helvetica, Arial" size="2" color="black">Sorted by: <b><u>Popularity</u></b></font></td></tr><tr class="trl"><td><a href=/subdomain/edit.php?edit_domain_id=29>mooo.com</a><br><span> (880436 hosts in use) <a target=_blank rel="nofollow" href=http://www.mooo.com/>website</a></span></td><td>public</td><td><a href=/tools/contact.php?user_id=1&subject=mooo.com>josh</a></td><td>9394 days ago (03/15/2001)</td></tr>
+<tr class="trd"><td><a href=/subdomain/edit.php?edit_domain_id=14>chickenkiller.com</a><br><span> (451128 hosts in use) <a target=_blank rel="nofollow" href=http://www.chickenkiller.com/>website</a></span></td><td>public</td><td><a href=/tools/contact.php?user_id=1&subject=chickenkiller.com>josh</a></td><td>9466 days ago (01/02/2001)</td></tr>
+<tr class="trl"><td><a href=/subdomain/edit.php?edit_domain_id=2>strangled.net</a><br><span> (119501 hosts in use) <a target=_blank rel="nofollow" href=http://www.strangled.net/>website</a></span></td><td>public</td><td><a href=/tools/contact.php?user_id=1&subject=strangled.net>josh</a></td><td>9465 days ago (01/03/2001)</td></tr>
+<tr class="trd"><td><a href=/subdomain/edit.php?edit_domain_id=428>ignorelist.com</a><br><span> (112861 hosts in use) <a target=_blank rel="nofollow" href=http://www.ignorelist.com/>website</a></span></td><td>public</td><td><a href=/tools/contact.php?user_id=1&subject=ignorelist.com>josh</a></td><td>9052 days ago (02/20/2002)</td></tr>
+<tr class="trl"><td><a href=/subdomain/edit.php?edit_domain_id=88098>crabdance.com</a><br><span> (106082 hosts in use) <a target=_blank rel="nofollow" href=http://www.crabdance.com/>website</a></span></td><td>public</td><td><a href=/tools/contact.php?user_id=1&subject=crabdance.com>josh</a></td><td>7681 days ago (11/22/2005)</td></tr>
+<tr class="trd"><td><a href=/subdomain/edit.php?edit_domain_id=8681>twilightparadox.com</a><br><span> (55436 hosts in use) <a target=_blank rel="nofollow" href=http://www.twilightparadox.com/>website</a></span></td><td>public</td><td><a href=/tools/contact.php?user_id=1&subject=twilightparadox.com>josh</a></td><td>8527 days ago (07/30/2003)</td></tr>
+<tr class="trl"><td><a href=/subdomain/edit.php?edit_domain_id=87966>jumpingcrab.com</a><br><span> (51043 hosts in use) <a target=_blank rel="nofollow" href=http://www.jumpingcrab.com/>website</a></span></td><td>public</td><td><a href=/tools/contact.php?user_id=1&subject=jumpingcrab.com>josh</a></td><td>7682 days ago (11/21/2005)</td></tr>
+<tr class="trd"><td><a href=/subdomain/edit.php?edit_domain_id=992713>my.to</a><br><span> (32790 hosts in use) <a target=_blank rel="nofollow" href=http://www.my.to/>website</a></span></td><td>private</td><td><a href=/tools/contact.php?user_id=1720647&subject=my.to>an0nym</a></td><td>4575 days ago (05/25/2014)</td></tr>
+<tr class="trl"><td><a href=/subdomain/edit.php?edit_domain_id=1239264>record-point.com.au</a><br><span> (32486 hosts in use) <a target=_blank rel="nofollow" href=http://www.record-point.com.au/>website</a></span></td><td>private</td><td><a href=/tools/contact.php?user_id=1898638&subject=record-point.com.au>comlinkit</a></td><td>3217 days ago (02/08/2018)</td></tr>
+<tr class="trd"><td><a href=/subdomain/edit.php?edit_domain_id=228682>axsetubal.pt</a><br><span> (24464 hosts in use) <a target=_blank rel="nofollow" href=http://www.axsetubal.pt/>website</a></span></td><td>private</td><td><a href=/tools/contact.php?user_id=312024&subject=axsetubal.pt>kosmys</a></td><td>6853 days ago (02/27/2008)</td></tr>
+<tr class="trl"><td><a href=/subdomain/edit.php?edit_domain_id=1453564>barabesta.is</a><br><span> (22115 hosts in use) <a target=_blank rel="nofollow" href=http://www.barabesta.is/>website</a></span></td><td>public</td><td><a href=/tools/contact.php?user_id=4361091&subject=barabesta.is>oseice</a></td><td>583 days ago (04/29/2025)</td></tr>
+<tr class="trd"><td><a href=/subdomain/edit.php?edit_domain_id=668105>destroyerkisscover.com.br</a><br><span> (20626 hosts in use) <a target=_blank rel="nofollow" href=http://www.destroyerkisscover.com.br/>website</a></span></td><td>public</td><td><a href=/tools/contact.php?user_id=728213&subject=destroyerkisscover.com.br>dacsolution</a></td><td>5701 days ago (04/25/2011)</td></tr>
+<tr class="trl"><td><a href=/subdomain/edit.php?edit_domain_id=142480>privatedns.org</a><br><span> (20385 hosts in use) <a target=_blank rel="nofollow" href=http://www.privatedns.org/>website</a></span></td><td>public</td><td><a href=/tools/contact.php?user_id=248679&subject=privatedns.org>four2theizz0</a></td><td>7361 days ago (10/08/2006)</td></tr>
+<tr class="trd"><td><a href=/subdomain/edit.php?edit_domain_id=101145>ftp.sh</a><br><span> (19373 hosts in use) <a target=_blank rel="nofollow" href=http://www.ftp.sh/>website</a></span></td><td>public</td><td><a href=/tools/contact.php?user_id=95551&subject=ftp.sh>n8walker</a></td><td>7616 days ago (01/26/2006)</td></tr>
+<tr class="trl"><td><a href=/subdomain/edit.php?edit_domain_id=195786>mine.bz</a><br><span> (16825 hosts in use) <a target=_blank rel="nofollow" href=http://www.mine.bz/>website</a></span></td><td>public</td><td><a href=/tools/contact.php?user_id=323919&subject=mine.bz>carlb613</a></td><td>7036 days ago (08/29/2007)</td></tr>
+<tr class="trd"><td><a href=/subdomain/edit.php?edit_domain_id=110893>southern.com.my</a><br><span> (13838 hosts in use) <a target=_blank rel="nofollow" href=http://www.southern.com.my/>website</a></span></td><td>private</td><td><a href=/tools/contact.php?user_id=159230&subject=southern.com.my>contrasts</a></td><td>7565 days ago (03/17/2006)</td></tr>
+<tr class="trl"><td><a href=/subdomain/edit.php?edit_domain_id=26403>undo.it</a><br><span> (13442 hosts in use) <a target=_blank rel="nofollow" href=http://www.undo.it/>website</a></span></td><td>public</td><td><a href=/tools/contact.php?user_id=23700&subject=undo.it>lyranet</a></td><td>8136 days ago (08/24/2004)</td></tr>
+<tr class="trd"><td><a href=/subdomain/edit.php?edit_domain_id=25318>bot.nu</a><br><span> (12945 hosts in use) <a target=_blank rel="nofollow" href=http://www.bot.nu/>website</a></span></td><td>public</td><td><a href=/tools/contact.php?user_id=79746&subject=bot.nu>icekung</a></td><td>8155 days ago (08/05/2004)</td></tr>
+<tr class="trl"><td><a href=/subdomain/edit.php?edit_domain_id=342460>info.gf</a><br><span> (12172 hosts in use) <a target=_blank rel="nofollow" href=http://www.info.gf/>website</a></span></td><td>public</td><td><a href=/tools/contact.php?user_id=323919&subject=info.gf>carlb613</a></td><td>6303 days ago (08/31/2009)</td></tr>
+<tr class="trd"><td><a href=/subdomain/edit.php?edit_domain_id=769571>yao.cl</a><br><span> (11808 hosts in use) <a target=_blank rel="nofollow" href=http://www.yao.cl/>website</a></span></td><td>private</td><td><a href=/tools/contact.php?user_id=376979&subject=yao.cl>joneryao</a></td><td>5392 days ago (02/28/2012)</td></tr>
+<tr class="trl"><td><a href=/subdomain/edit.php?edit_domain_id=19005>home.kg</a><br><span> (11193 hosts in use) <a target=_blank rel="nofollow" href=http://www.home.kg/>website</a></span></td><td>public</td><td><a href=/tools/contact.php?user_id=66322&subject=home.kg>kuli</a></td><td>8261 days ago (04/21/2004)</td></tr>
+<tr class="trd"><td><a href=/subdomain/edit.php?edit_domain_id=1192870>ortodont-katalinic.com</a><br><span> (9218 hosts in use) <a target=_blank rel="nofollow" href=http://www.ortodont-katalinic.com/>website</a></span></td><td>private</td><td><a href=/tools/contact.php?user_id=269926&subject=ortodont-katalinic.com>mkauzlar</a></td><td>3613 days ago (01/11/2017)</td></tr>
+<tr class="trl"><td><a href=/subdomain/edit.php?edit_domain_id=988780>panel-laboralcj.gob.mx</a><br><span> (9001 hosts in use) <a target=_blank rel="nofollow" href=http://www.panel-laboralcj.gob.mx/>website</a></span></td><td>public</td><td><a href=/tools/contact.php?user_id=443761&subject=panel-laboralcj.gob.mx>jobet</a></td><td>4588 days ago (05/12/2014)</td></tr>
+<tr class="trd"><td><a href=/subdomain/edit.php?edit_domain_id=844435>root.sx</a><br><span> (8946 hosts in use) <a target=_blank rel="nofollow" href=http://www.root.sx/>website</a></span></td><td>public</td><td><a href=/tools/contact.php?user_id=573392&subject=root.sx>geoffrey</a></td><td>5132 days ago (11/14/2012)</td></tr>
+<tr class="trl"><td><a href=/subdomain/edit.php?edit_domain_id=1090490>pagostepeapulco.gob.mx</a><br><span> (7513 hosts in use) <a target=_blank rel="nofollow" href=http://www.pagostepeapulco.gob.mx/>website</a></span></td><td>public</td><td><a href=/tools/contact.php?user_id=525898&subject=pagostepeapulco.gob.mx>aazcue</a></td><td>4202 days ago (06/02/2015)</td></tr>
+<tr class="trd"><td><a href=/subdomain/edit.php?edit_domain_id=827429>minecraftr.us</a><br><span> (7181 hosts in use) <a target=_blank rel="nofollow" href=http://www.minecraftr.us/>website</a></span></td><td>public</td><td><a href=/tools/contact.php?user_id=741969&subject=minecraftr.us>hockeymikey</a></td><td>5192 days ago (09/15/2012)</td></tr>
+<tr class="trl"><td><a href=/subdomain/edit.php?edit_domain_id=319785>soon.it</a><br><span> (6970 hosts in use) <a target=_blank rel="nofollow" href=http://www.soon.it/>website</a></span></td><td>public</td><td><a href=/tools/contact.php?user_id=23700&subject=soon.it>lyranet</a></td><td>6417 days ago (05/09/2009)</td></tr>
+<tr class="trd"><td><a href=/subdomain/edit.php?edit_domain_id=109750>farted.net</a><br><span> (6904 hosts in use) <a target=_blank rel="nofollow" href=http://www.farted.net/>website</a></span></td><td>public</td><td><a href=/tools/contact.php?user_id=95551&subject=farted.net>n8walker</a></td><td>7572 days ago (03/11/2006)</td></tr>
+<tr class="trl"><td><a href=/subdomain/edit.php?edit_domain_id=341098>dynet.com</a><br><span> (6766 hosts in use) <a target=_blank rel="nofollow" href=http://www.dynet.com/>website</a></span></td><td>private</td><td><a href=/tools/contact.php?user_id=190715&subject=dynet.com>charlton</a></td><td>6309 days ago (08/25/2009)</td></tr>
+<tr class="trd"><td><a href=/subdomain/edit.php?edit_domain_id=22504>mooo.info</a><br><span> (6340 hosts in use) <a target=_blank rel="nofollow" href=http://www.mooo.info/>website</a></span></td><td>public</td><td><a href=/tools/contact.php?user_id=77509&subject=mooo.info>dons</a></td><td>8198 days ago (06/23/2004)</td></tr>
+<tr class="trl"><td><a href=/subdomain/edit.php?edit_domain_id=214993>port0.org</a><br><span> (6089 hosts in use) <a target=_blank rel="nofollow" href=http://www.port0.org/>website</a></span></td><td>public</td><td><a href=/tools/contact.php?user_id=296384&subject=port0.org>tobywhite7</a></td><td>6926 days ago (12/17/2007)</td></tr>
+<tr class="trd"><td><a href=/subdomain/edit.php?edit_domain_id=907236>pakasak.com</a><br><span> (5755 hosts in use) <a target=_blank rel="nofollow" href=http://www.pakasak.com/>website</a></span></td><td>public</td><td><a href=/tools/contact.php?user_id=1349000&subject=pakasak.com>pakasak</a></td><td>4905 days ago (06/28/2013)</td></tr>
+<tr class="trl"><td><a href=/subdomain/edit.php?edit_domain_id=732726>kalbas.com.vn</a><br><span> (5719 hosts in use) <a target=_blank rel="nofollow" href=http://www.kalbas.com.vn/>website</a></span></td><td>public</td><td><a href=/tools/contact.php?user_id=53163&subject=kalbas.com.vn>mwong</a></td><td>5515 days ago (10/27/2011)</td></tr>
+<tr class="trd"><td><a href=/subdomain/edit.php?edit_domain_id=206365>serverpit.com</a><br><span> (5582 hosts in use) <a target=_blank rel="nofollow" href=http://www.serverpit.com/>website</a></span></td><td>public</td><td><a href=/tools/contact.php?user_id=125935&subject=serverpit.com>grog</a></td><td>6971 days ago (11/02/2007)</td></tr>
+<tr class="trl"><td><a href=/subdomain/edit.php?edit_domain_id=284535>parisweb.it</a><br><span> (5310 hosts in use) <a target=_blank rel="nofollow" href=http://www.parisweb.it/>website</a></span></td><td>private</td><td><a href=/tools/contact.php?user_id=441088&subject=parisweb.it>mau76</a></td><td>6579 days ago (11/27/2008)</td></tr>
+<tr class="trd"><td><a href=/subdomain/edit.php?edit_domain_id=58114>1337.cx</a><br><span> (5280 hosts in use) <a target=_blank rel="nofollow" href=http://www.1337.cx/>website</a></span></td><td>public</td><td><a href=/tools/contact.php?user_id=118473&subject=1337.cx>darthflo</a></td><td>7874 days ago (05/12/2005)</td></tr>
+<tr class="trl"><td><a href=/subdomain/edit.php?edit_domain_id=19386>verymad.net</a><br><span> (5203 hosts in use) <a target=_blank rel="nofollow" href=http://www.verymad.net/>website</a></span></td><td>public</td><td><a href=/tools/contact.php?user_id=31914&subject=verymad.net>limit</a></td><td>8253 days ago (04/29/2004)</td></tr>
+<tr class="trd"><td><a href=/subdomain/edit.php?edit_domain_id=1089733>nya.pub</a><br><span> (5162 hosts in use) <a target=_blank rel="nofollow" href=http://www.nya.pub/>website</a></span></td><td>public</td><td><a href=/tools/contact.php?user_id=2300080&subject=nya.pub>trdaisuke</a></td><td>4206 days ago (05/29/2015)</td></tr>
+<tr class="trl"><td><a href=/subdomain/edit.php?edit_domain_id=26372>k.vu</a><br><span> (5145 hosts in use) <a target=_blank rel="nofollow" href=http://www.k.vu/>website</a></span></td><td>private</td><td><a href=/tools/contact.php?user_id=87748&subject=k.vu>kukuman</a></td><td>8137 days ago (08/23/2004)</td></tr>
+<tr class="trd"><td><a href=/subdomain/edit.php?edit_domain_id=238770>hs.vc</a><br><span> (5090 hosts in use) <a target=_blank rel="nofollow" href=http://www.hs.vc/>website</a></span></td><td>public</td><td><a href=/tools/contact.php?user_id=382500&subject=hs.vc>xpuctoc</a></td><td>6809 days ago (04/12/2008)</td></tr>
+<tr class="trl"><td><a href=/subdomain/edit.php?edit_domain_id=12489>spacetechnology.net</a><br><span> (5049 hosts in use) <a target=_blank rel="nofollow" href=http://www.spacetechnology.net/>website</a></span></td><td>public</td><td><a href=/tools/contact.php?user_id=46151&subject=spacetechnology.net>jiso</a></td><td>8403 days ago (11/30/2003)</td></tr>
+<tr class="trd"><td><a href=/subdomain/edit.php?edit_domain_id=196546>evils.in</a><br><span> (4648 hosts in use) <a target=_blank rel="nofollow" href=http://www.evils.in/>website</a></span></td><td>public</td><td><a href=/tools/contact.php?user_id=323919&subject=evils.in>carlb613</a></td><td>7031 days ago (09/03/2007)</td></tr>
+<tr class="trl"><td><a href=/subdomain/edit.php?edit_domain_id=1352229>minecraft.pe</a><br><span> (4387 hosts in use) <a target=_blank rel="nofollow" href=http://www.minecraft.pe/>website</a></span></td><td>public</td><td><a href=/tools/contact.php?user_id=2960268&subject=minecraft.pe>avaixus</a></td><td>1981 days ago (07/01/2021)</td></tr>
+<tr class="trd"><td><a href=/subdomain/edit.php?edit_domain_id=168268>heroinewarrior.com</a><br><span> (4307 hosts in use) <a target=_blank rel="nofollow" href=http://www.heroinewarrior.com/>website</a></span></td><td>private</td><td><a href=/tools/contact.php?user_id=286448&subject=heroinewarrior.com>heroineworshippe</a></td><td>7202 days ago (03/16/2007)</td></tr>
+<tr class="trl"><td><a href=/subdomain/edit.php?edit_domain_id=9099>zanity.net</a><br><span> (4187 hosts in use) <a target=_blank rel="nofollow" href=http://www.zanity.net/>website</a></span></td><td>public</td><td><a href=/tools/contact.php?user_id=25167&subject=zanity.net>zanity</a></td><td>8509 days ago (08/16/2003)</td></tr>
+<tr class="trd"><td><a href=/subdomain/edit.php?edit_domain_id=200132>404.mn</a><br><span> (3828 hosts in use) <a target=_blank rel="nofollow" href=http://www.404.mn/>website</a></span></td><td>public</td><td><a href=/tools/contact.php?user_id=323919&subject=404.mn>carlb613</a></td><td>7009 days ago (09/25/2007)</td></tr>
+<tr class="trl"><td><a href=/subdomain/edit.php?edit_domain_id=100386>csproject.org</a><br><span> (3600 hosts in use) <a target=_blank rel="nofollow" href=http://www.csproject.org/>website</a></span></td><td>public</td><td><a href=/tools/contact.php?user_id=115801&subject=csproject.org>yngling</a></td><td>7619 days ago (01/23/2006)</td></tr>
+<tr class="trd"><td><a href=/subdomain/edit.php?edit_domain_id=9807>ohbah.com</a><br><span> (3585 hosts in use) <a target=_blank rel="nofollow" href=http://www.ohbah.com/>website</a></span></td><td>public</td><td><a href=/tools/contact.php?user_id=38481&subject=ohbah.com>pattait</a></td><td>8488 days ago (09/07/2003)</td></tr>
+<tr class="trl"><td><a href=/subdomain/edit.php?edit_domain_id=208438>surfnet.ca</a><br><span> (3334 hosts in use) <a target=_blank rel="nofollow" href=http://www.surfnet.ca/>website</a></span></td><td>public</td><td><a href=/tools/contact.php?user_id=323919&subject=surfnet.ca>carlb613</a></td><td>6958 days ago (11/14/2007)</td></tr>
+<tr class="trd"><td><a href=/subdomain/edit.php?edit_domain_id=209422>hbmc.net</a><br><span> (3152 hosts in use) <a target=_blank rel="nofollow" href=http://www.hbmc.net/>website</a></span></td><td>public</td><td><a href=/tools/contact.php?user_id=344620&subject=hbmc.net>randyf</a></td><td>6953 days ago (11/19/2007)</td></tr>
+<tr class="trl"><td><a href=/subdomain/edit.php?edit_domain_id=1029446>iceage.com.my</a><br><span> (2792 hosts in use) <a target=_blank rel="nofollow" href=http://www.iceage.com.my/>website</a></span></td><td>private</td><td><a href=/tools/contact.php?user_id=1969287&subject=iceage.com.my>iceagecommy</a></td><td>4429 days ago (10/16/2014)</td></tr>
+<tr class="trd"><td><a href=/subdomain/edit.php?edit_domain_id=1214353>oops.wtf</a><br><span> (2721 hosts in use) <a target=_blank rel="nofollow" href=http://www.oops.wtf/>website</a></span></td><td>public</td><td><a href=/tools/contact.php?user_id=1738431&subject=oops.wtf>xarph</a></td><td>3450 days ago (06/23/2017)</td></tr>
+<tr class="trl"><td><a href=/subdomain/edit.php?edit_domain_id=917205>homelinuxserver.org</a><br><span> (2710 hosts in use) <a target=_blank rel="nofollow" href=http://www.homelinuxserver.org/>website</a></span></td><td>public</td><td><a href=/tools/contact.php?user_id=1258304&subject=homelinuxserver.org>snrunnels</a></td><td>4865 days ago (08/07/2013)</td></tr>
+<tr class="trd"><td><a href=/subdomain/edit.php?edit_domain_id=718837>pii.at</a><br><span> (2692 hosts in use) <a target=_blank rel="nofollow" href=http://www.pii.at/>website</a></span></td><td>private</td><td><a href=/tools/contact.php?user_id=807236&subject=pii.at>zmurk</a></td><td>5562 days ago (09/11/2011)</td></tr>
+<tr class="trl"><td><a href=/subdomain/edit.php?edit_domain_id=196782>wiki.gd</a><br><span> (2598 hosts in use) <a target=_blank rel="nofollow" href=http://www.wiki.gd/>website</a></span></td><td>public</td><td><a href=/tools/contact.php?user_id=323919&subject=wiki.gd>carlb613</a></td><td>7030 days ago (09/04/2007)</td></tr>
+<tr class="trd"><td><a href=/subdomain/edit.php?edit_domain_id=815678>raspberryip.com</a><br><span> (2595 hosts in use) <a target=_blank rel="nofollow" href=http://www.raspberryip.com/>website</a></span></td><td>public</td><td><a href=/tools/contact.php?user_id=543947&subject=raspberryip.com>ferrigno</a></td><td>5236 days ago (08/02/2012)</td></tr>
+<tr class="trl"><td><a href=/subdomain/edit.php?edit_domain_id=23399>photo-frame.com</a><br><span> (2458 hosts in use) <a target=_blank rel="nofollow" href=http://www.photo-frame.com/>website</a></span></td><td>public</td><td><a href=/tools/contact.php?user_id=53163&subject=photo-frame.com>mwong</a></td><td>8185 days ago (07/06/2004)</td></tr>
+<tr class="trd"><td><a href=/subdomain/edit.php?edit_domain_id=196691>bad.mn</a><br><span> (2440 hosts in use) <a target=_blank rel="nofollow" href=http://www.bad.mn/>website</a></span></td><td>public</td><td><a href=/tools/contact.php?user_id=323919&subject=bad.mn>carlb613</a></td><td>7029 days ago (09/04/2007)</td></tr>
+<tr class="trl"><td><a href=/subdomain/edit.php?edit_domain_id=265270>host2go.net</a><br><span> (2387 hosts in use) <a target=_blank rel="nofollow" href=http://www.host2go.net/>website</a></span></td><td>public</td><td><a href=/tools/contact.php?user_id=323919&subject=host2go.net>carlb613</a></td><td>6675 days ago (08/24/2008)</td></tr>
+<tr class="trd"><td><a href=/subdomain/edit.php?edit_domain_id=237096>24-7.ro</a><br><span> (2331 hosts in use) <a target=_blank rel="nofollow" href=http://www.24-7.ro/>website</a></span></td><td>public</td><td><a href=/tools/contact.php?user_id=368996&subject=24-7.ro>mhi</a></td><td>6817 days ago (04/04/2008)</td></tr>
+<tr class="trl"><td><a href=/subdomain/edit.php?edit_domain_id=22514>iiiii.info</a><br><span> (2321 hosts in use) <a target=_blank rel="nofollow" href=http://www.iiiii.info/>website</a></span></td><td>public</td><td><a href=/tools/contact.php?user_id=77509&subject=iiiii.info>dons</a></td><td>8197 days ago (06/23/2004)</td></tr>
+<tr class="trd"><td><a href=/subdomain/edit.php?edit_domain_id=195045>awiki.org</a><br><span> (2224 hosts in use) <a target=_blank rel="nofollow" href=http://www.awiki.org/>website</a></span></td><td>public</td><td><a href=/tools/contact.php?user_id=323919&subject=awiki.org>carlb613</a></td><td>7039 days ago (08/26/2007)</td></tr>
+<tr class="trl"><td><a href=/subdomain/edit.php?edit_domain_id=195718>120v.ac</a><br><span> (2143 hosts in use) <a target=_blank rel="nofollow" href=http://www.120v.ac/>website</a></span></td><td>public</td><td><a href=/tools/contact.php?user_id=323919&subject=120v.ac>carlb613</a></td><td>7036 days ago (08/29/2007)</td></tr>
+<tr class="trd"><td><a href=/subdomain/edit.php?edit_domain_id=28302>r-o-o-t.net</a><br><span> (2120 hosts in use) <a target=_blank rel="nofollow" href=http://www.r-o-o-t.net/>website</a></span></td><td>public</td><td><a href=/tools/contact.php?user_id=31914&subject=r-o-o-t.net>limit</a></td><td>8118 days ago (09/10/2004)</td></tr>
+<tr class="trl"><td><a href=/subdomain/edit.php?edit_domain_id=25851>hackquest.com</a><br><span> (2030 hosts in use) <a target=_blank rel="nofollow" href=http://www.hackquest.com/>website</a></span></td><td>public</td><td><a href=/tools/contact.php?user_id=71881&subject=hackquest.com>skyflash</a></td><td>8146 days ago (08/14/2004)</td></tr>
+<tr class="trd"><td><a href=/subdomain/edit.php?edit_domain_id=27298>d-n-s.name</a><br><span> (2018 hosts in use) <a target=_blank rel="nofollow" href=http://www.d-n-s.name/>website</a></span></td><td>public</td><td><a href=/tools/contact.php?user_id=31914&subject=d-n-s.name>limit</a></td><td>8124 days ago (09/04/2004)</td></tr>
+<tr class="trl"><td><a href=/subdomain/edit.php?edit_domain_id=72755>fin-tech.com</a><br><span> (1996 hosts in use) <a target=_blank rel="nofollow" href=http://www.fin-tech.com/>website</a></span></td><td>public</td><td><a href=/tools/contact.php?user_id=126213&subject=fin-tech.com>lucafer</a></td><td>7743 days ago (09/21/2005)</td></tr>
+<tr class="trd"><td><a href=/subdomain/edit.php?edit_domain_id=366380>k22.su</a><br><span> (1993 hosts in use) <a target=_blank rel="nofollow" href=http://www.k22.su/>website</a></span></td><td>private</td><td><a href=/tools/contact.php?user_id=542812&subject=k22.su>msalikow</a></td><td>6193 days ago (12/19/2009)</td></tr>
+<tr class="trl"><td><a href=/subdomain/edit.php?edit_domain_id=7870>madhacker.biz</a><br><span> (1955 hosts in use) <a target=_blank rel="nofollow" href=http://www.madhacker.biz/>website</a></span></td><td>public</td><td><a href=/tools/contact.php?user_id=31914&subject=madhacker.biz>limit</a></td><td>8569 days ago (06/18/2003)</td></tr>
+<tr class="trd"><td><a href=/subdomain/edit.php?edit_domain_id=197117>webs.vc</a><br><span> (1910 hosts in use) <a target=_blank rel="nofollow" href=http://www.webs.vc/>website</a></span></td><td>public</td><td><a href=/tools/contact.php?user_id=323919&subject=webs.vc>carlb613</a></td><td>7028 days ago (09/06/2007)</td></tr>
+<tr class="trl"><td><a href=/subdomain/edit.php?edit_domain_id=167848>vr.lt</a><br><span> (1866 hosts in use) <a target=_blank rel="nofollow" href=http://www.vr.lt/>website</a></span></td><td>private</td><td><a href=/tools/contact.php?user_id=236032&subject=vr.lt>wdm</a></td><td>7204 days ago (03/14/2007)</td></tr>
+<tr class="trd"><td><a href=/subdomain/edit.php?edit_domain_id=76591>baselinux.net</a><br><span> (1863 hosts in use) <a target=_blank rel="nofollow" href=http://www.baselinux.net/>website</a></span></td><td>public</td><td><a href=/tools/contact.php?user_id=156707&subject=baselinux.net>franmiro</a></td><td>7728 days ago (10/05/2005)</td></tr>
+<tr class="trl"><td><a href=/subdomain/edit.php?edit_domain_id=703915>servernux.com</a><br><span> (1767 hosts in use) <a target=_blank rel="nofollow" href=http://www.servernux.com/>website</a></span></td><td>public</td><td><a href=/tools/contact.php?user_id=448255&subject=servernux.com>servernux</a></td><td>5593 days ago (08/10/2011)</td></tr>
+<tr class="trd"><td><a href=/subdomain/edit.php?edit_domain_id=182840>0x.no</a><br><span> (1736 hosts in use) <a target=_blank rel="nofollow" href=http://www.0x.no/>website</a></span></td><td>private</td><td><a href=/tools/contact.php?user_id=307500&subject=0x.no>royso</a></td><td>7114 days ago (06/12/2007)</td></tr>
+<tr class="trl"><td><a href=/subdomain/edit.php?edit_domain_id=123689>joe.dj</a><br><span> (1722 hosts in use) <a target=_blank rel="nofollow" href=http://www.joe.dj/>website</a></span></td><td>public</td><td><a href=/tools/contact.php?user_id=216168&subject=joe.dj>kingstonez</a></td><td>7488 days ago (06/03/2006)</td></tr>
+<tr class="trd"><td><a href=/subdomain/edit.php?edit_domain_id=28300>h-o-s-t.name</a><br><span> (1693 hosts in use) <a target=_blank rel="nofollow" href=http://www.h-o-s-t.name/>website</a></span></td><td>public</td><td><a href=/tools/contact.php?user_id=31914&subject=h-o-s-t.name>limit</a></td><td>8119 days ago (09/10/2004)</td></tr>
+<tr class="trl"><td><a href=/subdomain/edit.php?edit_domain_id=1034946>thehomeserver.net</a><br><span> (1652 hosts in use) <a target=_blank rel="nofollow" href=http://www.thehomeserver.net/>website</a></span></td><td>public</td><td><a href=/tools/contact.php?user_id=813744&subject=thehomeserver.net>mansoorseikh</a></td><td>4405 days ago (11/07/2014)</td></tr>
+<tr class="trd"><td><a href=/subdomain/edit.php?edit_domain_id=901945>boxathome.net</a><br><span> (1617 hosts in use) <a target=_blank rel="nofollow" href=http://www.boxathome.net/>website</a></span></td><td>public</td><td><a href=/tools/contact.php?user_id=1388141&subject=boxathome.net>malamothe</a></td><td>4925 days ago (06/09/2013)</td></tr>
+<tr class="trl"><td><a href=/subdomain/edit.php?edit_domain_id=33595>byte4byte.com</a><br><span> (1558 hosts in use) <a target=_blank rel="nofollow" href=http://www.byte4byte.com/>website</a></span></td><td>private</td><td><a href=/tools/contact.php?user_id=98453&subject=byte4byte.com>pherlihy</a></td><td>8072 days ago (10/27/2004)</td></tr>
+<tr class="trd"><td><a href=/subdomain/edit.php?edit_domain_id=1212702>groups.id</a><br><span> (1544 hosts in use) <a target=_blank rel="nofollow" href=http://www.groups.id/>website</a></span></td><td>public</td><td><a href=/tools/contact.php?user_id=1839437&subject=groups.id>dukungan</a></td><td>3462 days ago (06/10/2017)</td></tr>
+<tr class="trl"><td><a href=/subdomain/edit.php?edit_domain_id=352093>ldtp.com</a><br><span> (1510 hosts in use) <a target=_blank rel="nofollow" href=http://www.ldtp.com/>website</a></span></td><td>public</td><td><a href=/tools/contact.php?user_id=526354&subject=ldtp.com>piacas</a></td><td>6258 days ago (10/15/2009)</td></tr>
+<tr class="trd"><td><a href=/subdomain/edit.php?edit_domain_id=864627>govt.hu</a><br><span> (1490 hosts in use) <a target=_blank rel="nofollow" href=http://www.govt.hu/>website</a></span></td><td>public</td><td><a href=/tools/contact.php?user_id=283469&subject=govt.hu>ende</a></td><td>5055 days ago (01/30/2013)</td></tr>
+<tr class="trl"><td><a href=/subdomain/edit.php?edit_domain_id=1459291>finxstudio.fi</a><br><span> (1486 hosts in use) <a target=_blank rel="nofollow" href=http://www.finxstudio.fi/>website</a></span></td><td>private</td><td><a href=/tools/contact.php?user_id=4390718&subject=finxstudio.fi>finantyx</a></td><td>490 days ago (07/30/2025)</td></tr>
+<tr class="trd"><td><a href=/subdomain/edit.php?edit_domain_id=1135633>img.com.ar</a><br><span> (1418 hosts in use) <a target=_blank rel="nofollow" href=http://www.img.com.ar/>website</a></span></td><td>private</td><td><a href=/tools/contact.php?user_id=2545255&subject=img.com.ar>claudioper</a></td><td>3965 days ago (01/25/2016)</td></tr>
+<tr class="trl"><td><a href=/subdomain/edit.php?edit_domain_id=366138>kir22.ru</a><br><span> (1409 hosts in use) <a target=_blank rel="nofollow" href=http://www.kir22.ru/>website</a></span></td><td>private</td><td><a href=/tools/contact.php?user_id=542812&subject=kir22.ru>msalikow</a></td><td>6194 days ago (12/18/2009)</td></tr>
+<tr class="trd"><td><a href=/subdomain/edit.php?edit_domain_id=1450588>hornburst.com</a><br><span> (1389 hosts in use) <a target=_blank rel="nofollow" href=http://www.hornburst.com/>website</a></span></td><td>private</td><td><a href=/tools/contact.php?user_id=1871464&subject=hornburst.com>lmat</a></td><td>622 days ago (03/21/2025)</td></tr>
+<tr class="trl"><td><a href=/subdomain/edit.php?edit_domain_id=1139883>centrodiagnosticogenetico.com</a><br><span> (1378 hosts in use) <a target=_blank rel="nofollow" href=http://www.centrodiagnosticogenetico.com/>website</a></span></td><td>public</td><td><a href=/tools/contact.php?user_id=1120696&subject=centrodiagnosticogenetico.com>crnieto</a></td><td>3950 days ago (02/09/2016)</td></tr>
+<tr class="trd"><td><a href=/subdomain/edit.php?edit_domain_id=746097>mikata.ru</a><br><span> (1345 hosts in use) <a target=_blank rel="nofollow" href=http://www.mikata.ru/>website</a></span></td><td>public</td><td><a href=/tools/contact.php?user_id=873989&subject=mikata.ru>techmag</a></td><td>5473 days ago (12/09/2011)</td></tr>
+<tr class="trl"><td><a href=/subdomain/edit.php?edit_domain_id=155354>smelly.cc</a><br><span> (1334 hosts in use) <a target=_blank rel="nofollow" href=http://www.smelly.cc/>website</a></span></td><td>public</td><td><a href=/tools/contact.php?user_id=1825053&subject=smelly.cc>chri1z</a></td><td>7284 days ago (12/24/2006)</td></tr>
+<tr class="trd"><td><a href=/subdomain/edit.php?edit_domain_id=258918>malam.or.id</a><br><span> (1332 hosts in use) <a target=_blank rel="nofollow" href=http://www.malam.or.id/>website</a></span></td><td>public</td><td><a href=/tools/contact.php?user_id=408671&subject=malam.or.id>ariews</a></td><td>6707 days ago (07/23/2008)</td></tr>
+<tr class="trl"><td><a href=/subdomain/edit.php?edit_domain_id=234243>iz.rs</a><br><span> (1327 hosts in use) <a target=_blank rel="nofollow" href=http://www.iz.rs/>website</a></span></td><td>private</td><td><a href=/tools/contact.php?user_id=376006&subject=iz.rs>izrs</a></td><td>6827 days ago (03/21/2008)</td></tr>
+<tr class="trd"><td><a href=/subdomain/edit.php?edit_domain_id=134611>qvd.com.br</a><br><span> (1267 hosts in use) <a target=_blank rel="nofollow" href=http://www.qvd.com.br/>website</a></span></td><td>private</td><td><a href=/tools/contact.php?user_id=185170&subject=qvd.com.br>dignet</a></td><td>7412 days ago (08/18/2006)</td></tr>
+<tr class="trl"><td><a href=/subdomain/edit.php?edit_domain_id=1244966>8bit.ca</a><br><span> (1227 hosts in use) <a target=_blank rel="nofollow" href=http://www.8bit.ca/>website</a></span></td><td>public</td><td><a href=/tools/contact.php?user_id=2852719&subject=8bit.ca>nezgar</a></td><td>3167 days ago (04/02/2018)</td></tr>
+<tr class="trd"><td><a href=/subdomain/edit.php?edit_domain_id=209455>silksky.com</a><br><span> (1221 hosts in use) <a target=_blank rel="nofollow" href=http://www.silksky.com/>website</a></span></td><td>private</td><td><a href=/tools/contact.php?user_id=572848&subject=silksky.com>xieliwei</a></td><td>6954 days ago (11/19/2007)</td></tr>
+<tr class="trl"><td><a href=/subdomain/edit.php?edit_domain_id=389051>okzk.com</a><br><span> (1198 hosts in use) <a target=_blank rel="nofollow" href=http://www.okzk.com/>website</a></span></td><td>public</td><td><a href=/tools/contact.php?user_id=569499&subject=okzk.com>okazaki</a></td><td>6101 days ago (03/21/2010)</td></tr>
+<tr class="trd"><td><a href=/subdomain/edit.php?edit_domain_id=15107>computersforpeace.net</a><br><span> (1186 hosts in use) <a target=_blank rel="nofollow" href=http://www.computersforpeace.net/>website</a></span></td><td>public</td><td><a href=/tools/contact.php?user_id=55102&subject=computersforpeace.net>ebernet</a></td><td>8339 days ago (02/03/2004)</td></tr>
+<tr class="trl"><td><a href=/subdomain/edit.php?edit_domain_id=818480>ext.io</a><br><span> (1186 hosts in use) <a target=_blank rel="nofollow" href=http://www.ext.io/>website</a></span></td><td>private</td><td><a href=/tools/contact.php?user_id=825730&subject=ext.io>gordonheaton</a></td><td>5224 days ago (08/14/2012)</td></tr>
+<tr class="trd"><td><a href=/subdomain/edit.php?edit_domain_id=1184493>aber.ir</a><br><span> (1160 hosts in use) <a target=_blank rel="nofollow" href=http://www.aber.ir/>website</a></span></td><td>public</td><td><a href=/tools/contact.php?user_id=1269877&subject=aber.ir>persianswitch</a></td><td>3668 days ago (11/17/2016)</td></tr>
+<tr class="trl"><td><a href=/subdomain/edit.php?edit_domain_id=189998>allisons.org</a><br><span> (1159 hosts in use) <a target=_blank rel="nofollow" href=http://www.allisons.org/>website</a></span></td><td>public</td><td><a href=/tools/contact.php?user_id=317209&subject=allisons.org>lloydallison</a></td><td>7071 days ago (07/25/2007)</td></tr>
+<tr class="trd"><td><a href=/subdomain/edit.php?edit_domain_id=1033737>naughtybaptistbrewery.com</a><br><span> (1068 hosts in use) <a target=_blank rel="nofollow" href=http://www.naughtybaptistbrewery.com/>website</a></span></td><td>public</td><td><a href=/tools/contact.php?user_id=803809&subject=naughtybaptistbrewery.com>bfordham</a></td><td>4414 days ago (11/02/2014)</td></tr>
+<tr><td align=right colspan=4 bgcolor=cornflowerblue><table border=0 width=100% cellpadding=0 cellspacing=0><tr><td width=33%>&nbsp;</td><form action=/domain/registry/><td align=center width=33%><font face="verdana, Helvetica, Arial" size="2" color="white">Page <input style="background:orange;color:white;font-family:courier new;text-align:left;" maxlength=4 size=4 type=text name=page value=1> of 208</font></td><input type=hidden name=sort value=5><input type=hidden name=q value=""></form><td align=right width=33%><a href=page-2.html><font face="verdana, Helvetica, Arial" size="2" color="white">Next page (2 of 208)</font></a></td></tr></table></td></tr></table></center><br>
+</center>
+</td>
+
+<td valign="top" bgcolor="white" width="15%">
+<br>
+
+<center>
+<form action="/domain/dnstrace.php">
+<table>
+<tr><td bgcolor="cornflowerblue"><font face="verdana, Helvetica, Arial" size="2" color="white">DNS Auth Trace</font></td></tr>
+<tr><td bgcolor="#eeeeee" align="center"><input onFocus="focusNClearInput(this)" style="color:red;" type="text" name="domain" value="your.domain.com"></td></tr>
+<tr><td align="right" bgcolor="cornflowerblue" colspan="2"><input type="submit" name="submit" value="Trace"></td></tr>
+</table>
+</form>
+</center>
+
+<center>
+<table bgcolor="#cccccc">
+<tr><td bgcolor="#eeeeee">Members:</td><td bgcolor="#eeeeee" align="right"><font color="red">7,801,206</font></td></tr>
+<tr><td bgcolor="#eeeeee">Premium:</td><td bgcolor="#eeeeee" align="right"><font color="red">5,614</font></td></tr>
+<tr><td bgcolor="#eeeeee">Records:</td><td bgcolor="#eeeeee" align="right"><font color="red">13,914,155</font></td></tr>
+<tr><td bgcolor="#eeeeee">Zones:</td><td bgcolor="#eeeeee" align="right"><font color="red">1,277,749</font></td></tr>
+</table>
+</center>
+
+<br>
+
+<center>
+<table>
+<tr><td>
+<font face="Verdana, Helvetica, Arial" size=1>
+
++50 subdomains<br>
++3 stealth flags<br>
+<b><font color=red>W</font><font color=orange>i</font><font color=yellow>l</font><font color=green>d</font><font color=blue>c</font><font color=indigo>a</font><font color=violet>r</font><font color=red>d</font></b> DNS<br>
+Just $5 a month!<br>
+<a href=/premium/>Go premium today!</a>
+<br>
+<br>
+
+<center>
+<a href=/premium/bitcoin/><font size=1>Now accepting Bitcoin</font></a><br>
+<a border=0 href=/premium/bitcoin/><img height=20 width=20 src=/images/bitcoin-logo.jpg></a><br>
+<br>
+</center><!--
+<br>
+<center>
+<a href=/hurricane-harvey/>Join FreeDNS and Support<br>Hurricane Harvey Relief</a><br>
+Raised: $713.52</b>
+</center>
+-->
+</font>
+</td></tr>
+</table>
+</center>
+
+
+</td>
+
+
+</tr>
+<tr><td colspan="3" align="center" bgcolor="white">
+
+<table width="100%" height="100%" border="0" bgcolor="#eeeeee" cellspacing="5">
+	<tr>
+		<td width="50%" align="center" bgcolor="white">
+
+		<table width="80%" border="0">
+		<tr><td width="32"><img alt="exclamation" src="/images/exclaim.gif"></td><td><b>Tip #1</b><br>Keep your email address current in the preferences area.  If you forget your password, the only way you will be able to recover your account, is via the supplied email address.</td></tr>
+		</table>
+
+		</td>
+
+		<td width="50%" align="center" bgcolor="white">
+			<a href="http://www.freebsd.org/"><img border="0" alt="Powered By FreeBSD" src="/images/powerani.gif"></a>
+		</td>
+	</tr>
+</table>
+
+
+
+
+</td></tr>
+<tr><td colspan="3" bgcolor="white">
+<center>
+&copy; 2001-2026 Joshua Anderson, <a href="http://freedns.afraid.org/">Free DNS</a> is currently processing 7,404 DNS queries per second.  (5 min average).<br>
+</center>
+</td></tr>
+<tr><td align="center" colspan="3" bgcolor="white">Rendered in 0.001 seconds</td></tr></table>
+
+
+</body>
+</html>
