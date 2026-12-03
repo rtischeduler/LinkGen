@@ -89,8 +89,8 @@ th.num { text-align: right; }
       <label class="search">Search<input id="search" type="search" placeholder="Filter domains"></label>
       <label>Sort
         <select id="sort">
-          <option value="long-least">Longest, then least used</option>
           <option value="least-long">Least used, then longest</option>
+          <option value="long-least">Longest, then least used</option>
           <option value="short-most">Shortest, then most used</option>
           <option value="most">Most used</option>
           <option value="newest">Newest</option>
@@ -179,7 +179,7 @@ function view() {
   const q = $("search").value.trim().toLowerCase();
   const max = $("maxHosts").value.trim() === "" ? Infinity : Number($("maxHosts").value);
   return all
-    .filter((r) => r.status === "public" && clean(r.domain) && (!q || r.domain.includes(q)) && (!(max >= 0) || r.hosts <= max))
+    .filter((r) => r.status === "public" && r.hosts > 0 && clean(r.domain) && (!q || r.domain.includes(q)) && (!(max >= 0) || r.hosts <= max))
     .sort(sorters[$("sort").value]);
 }
 
