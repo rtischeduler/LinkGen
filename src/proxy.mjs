@@ -27,12 +27,25 @@ const withTimeout = (p, ms, label) => new Promise((resolve, reject) => {
   p.then((v) => { clearTimeout(t); resolve(v); }, (e) => { clearTimeout(t); reject(e); });
 });
 
-export async function loadSandstone(log = () => {}) {
-  try { return await Promise.any(BASES.map((b) => withTimeout(import(b + DIST), 12000, "proxy script"))); }
-  catch { log("[proxy] CDN import failed, trying GitHub raw"); }
-  const r = await withTimeout(fetch("https://raw.githubusercontent.com/lotsacookie/Singuloxy/main/" + DIST), 12000, "GitHub raw");
-  const code = await r.text();
-  return import(URL.createObjectURL(new Blob([code], { type: "text/javascript" })));
+let sandstoneLoading = null;
+
+// Sandstone starts loading libcurl (wasm) as soon as it is imported, so it must be
+// imported exactly once. Racing several CDNs with Promise.any left the losers running:
+// a second libcurl loaded and never got set_websocket, hence "libcurl not set".
+export function loadSandstone(log = () => {}, importer = (u) => import(u), bases = BASES) {
+  if (!sandstoneLoading) {
+    sandstoneLoading = (async () => {
+      for (const b of bases) {
+        try { return await withTimeout(importer(b + DIST), 12000, "proxy script"); }
+        catch (e) { log("[proxy] CDN import failed:", b, (e && e.message) || e); }
+      }
+      log("[proxy] trying GitHub raw");
+      const r = await withTimeout(fetch("https://raw.githubusercontent.com/lotsacookie/Singuloxy/main/" + DIST), 12000, "GitHub raw");
+      const code = await r.text();
+      return importer(URL.createObjectURL(new Blob([code], { type: "text/javascript" })));
+    })().catch((e) => { sandstoneLoading = null; throw e; });
+  }
+  return sandstoneLoading;
 }
 
 export const isNetError = (e) => NET_ERR.test(String((e && e.message) || e));
