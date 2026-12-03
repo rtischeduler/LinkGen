@@ -165,11 +165,21 @@ const sorters = {
   "az": (a, b) => a.domain.localeCompare(b.domain),
 };
 
+const BLOCK_ANYWHERE = ["fuck", "fuk", "fck", "shit", "bitch", "cunt", "nigger", "nigga", "faggot", "whore", "slut", "pussy", "bastard", "asshole", "dildo", "wanker", "twat", "bollock", "jackass", "dumbass", "badass", "drugs"];
+const BLOCK_WORDS = ["ass", "arse", "damn", "hell", "dick", "dicks", "cock", "cocks", "cum", "piss", "crap", "tits", "fag", "fags", "prick", "douche", "wank"];
+
+function clean(domain) {
+  const d = domain.toLowerCase();
+  if (BLOCK_ANYWHERE.some((w) => d.includes(w))) return false;
+  const parts = d.split(/[.\-_0-9]+/);
+  return !parts.some((p) => BLOCK_WORDS.includes(p));
+}
+
 function view() {
   const q = $("search").value.trim().toLowerCase();
   const max = $("maxHosts").value.trim() === "" ? Infinity : Number($("maxHosts").value);
   return all
-    .filter((r) => r.status === "public" && (!q || r.domain.includes(q)) && (!(max >= 0) || r.hosts <= max))
+    .filter((r) => r.status === "public" && clean(r.domain) && (!q || r.domain.includes(q)) && (!(max >= 0) || r.hosts <= max))
     .sort(sorters[$("sort").value]);
 }
 
