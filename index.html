@@ -125,14 +125,14 @@ th.num { text-align: right; }
 
 <script type="module">
 import { createProxy } from "./src/proxy.mjs";
-import { pickWisp, markWispBad } from "./src/wisps.mjs";
 import { createFreeDNS } from "./src/freedns.mjs";
 
 const $ = (id) => document.getElementById(id);
 const say = (text) => { $("status").textContent = text; };
 const CACHE_KEY = "LG_REGISTRY";
 const CACHE_TTL = 6 * 3600000;
-const CONCURRENCY = 4;
+const CONCURRENCY = 2;
+const PAGE_GAP_MS = 250;
 
 let proxy = null;
 let dns = null;
@@ -146,13 +146,14 @@ const nf = new Intl.NumberFormat();
 function readCache() {
   try {
     const v = JSON.parse(localStorage.getItem(CACHE_KEY));
-    if (v && Array.isArray(v.rows) && Date.now() - v.ts < CACHE_TTL && v.complete) return v.rows;
+    if (v && Array.isArray(v.rows) && Array.isArray(v.done) && Date.now() - v.ts < CACHE_TTL) return v;
   } catch {}
   return null;
 }
 
-function writeCache(rows, complete) {
-  try { localStorage.setItem(CACHE_KEY, JSON.stringify({ ts: Date.now(), complete, rows })); } catch {}
+function writeCache(state) {
+  const rows = all.filter((r) => r.status === "public").map((r) => ({ domain: r.domain, hosts: r.hosts, status: r.status, owner: r.owner, ageDays: r.ageDays, ageText: r.ageText, href: r.href }));
+  try { localStorage.setItem(CACHE_KEY, JSON.stringify({ ts: state.ts, pages: state.pages, total: state.total, template: state.template, done: [...state.done], rows })); } catch {}
 }
 
 const sorters = {
@@ -264,19 +265,6 @@ function render() {
   pager.append(pageButton(Math.min(pages, page + 1), "›", false, page === pages), pageButton(pages, "»", false, page === pages));
 }
 
-async function withRetry(fn, tries = 3) {
-  let last;
-  for (let i = 0; i < tries; i++) {
-    try { return await fn(); }
-    catch (e) {
-      last = e;
-      if (e && e.status === 401) throw e;
-      await new Promise((r) => setTimeout(r, 800 * (i + 1)));
-    }
-  }
-  throw last;
-}
-
 function merge(rows) {
   const seen = new Map(all.map((r) => [r.domain, r]));
   for (const r of rows) seen.set(r.domain, r);
@@ -285,63 +273,83 @@ function merge(rows) {
 
 async function loadRegistry(force = false) {
   const token = ++loadToken;
-  if (!force) {
-    const cached = readCache();
-    if (cached) {
-      all = cached;
-      $("bar").style.width = "100%";
-      $("loaded").textContent = "Cached list · Reload for fresh data";
-      say("Signed in");
-      render();
-      return;
-    }
-  }
-  loading = true;
+  const cached = force ? null : readCache();
+  const state = { ts: Date.now(), pages: 0, total: 0, template: "", done: new Set() };
   all = [];
   page = 1;
-  $("bar").style.width = "0";
-  render();
-  say("Loading registry page 1…");
-  let first;
-  try { first = await withRetry(() => dns.registryPage(1)); }
-  catch (e) { return handleError(e); }
-  if (token !== loadToken) return;
-  merge(first.rows);
-  const pages = first.pages || 1;
-  let done = 1;
+  if (cached) {
+    all = cached.rows;
+    state.ts = cached.ts;
+    state.pages = cached.pages;
+    state.total = cached.total;
+    state.template = cached.template;
+    state.done = new Set(cached.done);
+  }
   const update = () => {
-    $("bar").style.width = `${Math.round((done / pages) * 100)}%`;
-    $("loaded").textContent = `Registry pages ${done}/${pages}` + (first.total ? ` · ${nf.format(first.total)} domains total` : "");
+    const pages = state.pages || 1;
+    $("bar").style.width = `${Math.round((state.done.size / pages) * 100)}%`;
+    $("loaded").textContent = `Registry pages ${state.done.size}/${pages}` + (state.total ? ` · ${nf.format(state.total)} domains total` : "");
   };
+  if (cached && cached.pages && state.done.size >= cached.pages) {
+    update();
+    say("Signed in");
+    $("loaded").textContent += " · cached, Reload for fresh data";
+    render();
+    return;
+  }
+  loading = true;
   update();
   render();
-  let next = 2;
+  if (!state.done.has(1)) {
+    say("Loading registry page 1…");
+    let first;
+    try { first = await dns.registryPage(1); }
+    catch (e) { return handleError(e); }
+    if (token !== loadToken) return;
+    merge(first.rows);
+    state.pages = first.pages || 1;
+    state.total = first.total;
+    state.template = first.pageTemplate;
+    state.done.add(1);
+    writeCache(state);
+    update();
+    render();
+  }
+  const todo = [];
+  for (let n = 2; n <= state.pages; n++) if (!state.done.has(n)) todo.push(n);
   let failed = 0;
   let lastRender = 0;
+  let fatal = null;
   const worker = async () => {
-    while (next <= pages && token === loadToken) {
-      const n = next++;
+    while (todo.length && token === loadToken && !fatal) {
+      const n = todo.shift();
       try {
-        const res = await withRetry(() => dns.registryPage(n, first.pageTemplate));
+        const res = await dns.registryPage(n, state.template);
         if (token !== loadToken) return;
         merge(res.rows);
+        state.done.add(n);
+        writeCache(state);
       } catch (e) {
-        if (e && e.status === 401) throw e;
+        if (e && e.status === 401) { fatal = e; return; }
+        console.warn("[registry] page", n, e);
         failed++;
       }
-      done++;
       update();
-      say(`Loading registry ${done}/${pages}…`);
+      say(`Loading registry ${state.done.size}/${state.pages}…`);
       if (Date.now() - lastRender > 700) { lastRender = Date.now(); render(); }
+      await new Promise((r) => setTimeout(r, PAGE_GAP_MS));
     }
   };
-  try { await Promise.all(Array.from({ length: CONCURRENCY }, worker)); }
-  catch (e) { return handleError(e); }
+  await Promise.all(Array.from({ length: CONCURRENCY }, worker));
+  if (fatal) return handleError(fatal);
   if (token !== loadToken) return;
   loading = false;
-  writeCache(all, failed === 0);
-  say(failed ? `Loaded with ${failed} page${failed > 1 ? "s" : ""} missing` : "Signed in");
-  $("loaded").textContent = `Registry pages ${pages}/${pages}` + (failed ? ` · ${failed} failed` : "") + (first.total ? ` · ${nf.format(first.total)} domains total` : "");
+  update();
+  if (failed) {
+    say(`${failed} page${failed > 1 ? "s" : ""} failed`);
+    $("loaded").textContent += ` · ${failed} failed, Reload list resumes`;
+    $("switchProxy").hidden = false;
+  } else say("Signed in");
   render();
 }
 
@@ -404,15 +412,19 @@ $("logoutBtn").onclick = async () => {
   showLogin();
 };
 
-$("reload").onclick = () => loadRegistry(true);
+$("reload").onclick = () => {
+  const c = readCache();
+  loadRegistry(!(c && c.pages && c.done.length < c.pages));
+};
 $("switchProxy").onclick = async () => {
+  if (!proxy) return;
   $("switchProxy").disabled = true;
   try {
-    if (proxy.wisp) markWispBad(proxy.wisp);
-    const url = await pickWisp(proxy.sandstone.network, say, { exclude: [proxy.wisp] });
-    proxy.wisp = String(url);
+    await proxy.rotate();
     say("Proxy switched");
     $("switchProxy").hidden = true;
+    if (!$("app").style.display || $("app").style.display === "none") return;
+    loadRegistry();
   } catch (e) { say("Switch failed: " + (e && e.message || e)); }
   finally { $("switchProxy").disabled = false; }
 };
@@ -431,7 +443,13 @@ for (const id of ["sort", "perPage"]) $(id).addEventListener("change", () => { p
   }
   say("Checking session…");
   let ok = false;
-  try { ok = await dns.signedIn(); } catch (e) { console.warn(e); }
+  try { ok = await dns.signedIn(); }
+  catch (e) {
+    console.warn(e);
+    showLogin("Could not reach FreeDNS: " + (e && e.message || e));
+    $("switchProxy").hidden = false;
+    return;
+  }
   if (ok) showApp();
   else showLogin();
 })();
