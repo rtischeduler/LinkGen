@@ -88,9 +88,14 @@ export function parseRegistry(html) {
   const pages = Number((text.match(/of\s+([\d,]+)\s*\)/i) || text.match(/Page\s*\/?\s*of\s+([\d,]+)/i) || [])[1]?.replace(/,/g, "") || 0);
   let pageTemplate = "";
   for (const a of doc.querySelectorAll("a[href]")) {
-    const href = a.getAttribute("href");
-    if (/[?&]page=\d+/.test(href) && /registry/i.test(new URL(href, REGISTRY).pathname)) {
-      pageTemplate = new URL(href, REGISTRY).href.replace(/([?&]page=)\d+/, "$1{page}");
+    const abs = new URL(a.getAttribute("href"), REGISTRY).href;
+    if (!/\/domain\/registry\//i.test(abs)) continue;
+    if (/page-\d+\.html/i.test(abs)) {
+      pageTemplate = abs.replace(/page-\d+\.html/i, "page-{page}.html");
+      break;
+    }
+    if (/[?&]page=\d+/.test(abs)) {
+      pageTemplate = abs.replace(/([?&]page=)\d+/, "$1{page}");
       break;
     }
   }
@@ -176,7 +181,7 @@ export function createFreeDNS({ fetch: send, log = () => {}, cookies = createCoo
   }
 
   async function registryPage(page = 1, template = "") {
-    const url = page === 1 && !template ? REGISTRY : (template || REGISTRY + "?page={page}").replace("{page}", String(page));
+    const url = page === 1 ? REGISTRY : (template || REGISTRY + "page-{page}.html").replace("{page}", String(page));
     const result = await request(url);
     if (result.status !== 200) throw new FreeDNSError("Registry page " + page + " returned " + result.status, result.status);
     if (isLoginPage(result.html)) throw new FreeDNSError("Session expired", 401);
