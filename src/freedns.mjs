@@ -68,10 +68,10 @@ export function parseRegistry(html) {
     const domain = clean(link ? link.textContent : first.replace(hostsMatch[0], "")).toLowerCase();
     if (!/^[a-z0-9.-]+\.[a-z0-9-]+$/i.test(domain)) continue;
     const texts = cells.slice(1).map((c) => clean(c.textContent));
-    const status = (texts.find((t) => /^(public|private)$/i.test(t)) || "").toLowerCase();
+    const statusIndex = texts.findIndex((t) => /^(public|private)$/i.test(t));
+    const status = statusIndex >= 0 ? texts[statusIndex].toLowerCase() : "";
     const ageText = texts.find((t) => /days? ago/i.test(t)) || "";
     const ageDays = Number((ageText.match(/([\d,]+)\s+days?/i) || [])[1]?.replace(/,/g, "") || 0);
-    const statusIndex = texts.findIndex((t) => /^(public|private)$/i.test(t));
     const owner = statusIndex >= 0 && texts[statusIndex + 1] && !/days? ago/i.test(texts[statusIndex + 1]) ? texts[statusIndex + 1] : "";
     rows.push({
       domain,
@@ -85,21 +85,8 @@ export function parseRegistry(html) {
   }
   const text = clean(doc.body ? doc.body.textContent : "");
   const total = Number((text.match(/of\s+([\d,]+)\s+total/i) || [])[1]?.replace(/,/g, "") || 0);
-  const pages = Number((text.match(/of\s+([\d,]+)\s*\)/i) || text.match(/Page\s*\/?\s*of\s+([\d,]+)/i) || [])[1]?.replace(/,/g, "") || 0);
-  let pageTemplate = "";
-  for (const a of doc.querySelectorAll("a[href]")) {
-    const abs = new URL(a.getAttribute("href"), REGISTRY).href;
-    if (!/\/domain\/registry\//i.test(abs)) continue;
-    if (/page-\d+\.html/i.test(abs)) {
-      pageTemplate = abs.replace(/page-\d+\.html/i, "page-{page}.html");
-      break;
-    }
-    if (/[?&]page=\d+/.test(abs)) {
-      pageTemplate = abs.replace(/([?&]page=)\d+/, "$1{page}");
-      break;
-    }
-  }
-  return { rows, total, pages, pageTemplate };
+  const pages = Number((text.match(/Page\s*of\s+([\d,]+)/i) || text.match(/\(\s*\d+\s+of\s+([\d,]+)\s*\)/i) || [])[1]?.replace(/,/g, "") || 0);
+  return { rows, total, pages };
 }
 
 export function createFreeDNS({ fetch: send, log = () => {}, cookies = createCookieJar() } = {}) {
@@ -130,12 +117,6 @@ export function createFreeDNS({ fetch: send, log = () => {}, cookies = createCoo
       return { status: response.status, url: current, html };
     }
     throw new FreeDNSError("Too many redirects");
-  }
-
-  async function signedIn() {
-    if (!cookies.size()) return false;
-    const page = await request(SITE + "/menu/");
-    return page.status === 200 && !isLoginPage(page.html) && /logout/i.test(page.html);
   }
 
   async function login(username, password) {
@@ -170,7 +151,7 @@ export function createFreeDNS({ fetch: send, log = () => {}, cookies = createCoo
     if (isLoginPage(result.html) || !/logout/i.test(result.html)) {
       const reason = clean(parse(result.html).body?.textContent || "").match(/(invalid[^.]{0,80}|incorrect[^.]{0,80}|captcha[^.]{0,80}|not activated[^.]{0,80})/i);
       cookies.clear();
-      throw new FreeDNSError(reason ? reason[1] : "Login failed", result.status);
+      throw new FreeDNSError(reason ? reason[1] : "Login failed", result.status === 200 ? 403 : result.status);
     }
     return true;
   }
@@ -180,13 +161,13 @@ export function createFreeDNS({ fetch: send, log = () => {}, cookies = createCoo
     cookies.clear();
   }
 
-  async function registryPage(page = 1, template = "") {
-    const url = page === 1 ? REGISTRY : (template || REGISTRY + "page-{page}.html").replace("{page}", String(page));
+  async function registryPage(page = 1) {
+    const url = page === 1 ? REGISTRY : `${REGISTRY}page-${page}.html`;
     const result = await request(url);
     if (result.status !== 200) throw new FreeDNSError("Registry page " + page + " returned " + result.status, result.status);
     if (isLoginPage(result.html)) throw new FreeDNSError("Session expired", 401);
     return parseRegistry(result.html);
   }
 
-  return { cookies, request, signedIn, login, logout, registryPage };
+  return { cookies, request, login, logout, registryPage };
 }

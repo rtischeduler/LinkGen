@@ -38,6 +38,7 @@ export async function loadSandstone(log = () => {}) {
 export const isNetError = (e) => NET_ERR.test(String((e && e.message) || e));
 
 export async function createProxy({ log = () => {}, say = () => {}, checkUrl = CHECK_URL, region = REGION } = {}) {
+  try { localStorage.removeItem("DA_LAST"); } catch {}
   say("Loading proxy…");
   const sandstone = await loadSandstone(log);
   const network = sandstone.network;
@@ -71,25 +72,25 @@ export async function createProxy({ log = () => {}, say = () => {}, checkUrl = C
       return true;
     } catch (e) {
       log("[proxy] failed check", label, url, (e && e.message) || e);
-      markWispBad(url);
       state.tried.push(url);
       return false;
     }
   };
 
-  const relayCandidates = async () => {
+  const relayOrder = async () => {
     const regions = [region, ...Object.keys(RELAYS).filter((r) => r !== region)];
     const urls = regions.map(relayUrl).filter((u, i, a) => a.indexOf(u) === i && !state.tried.includes(u));
     if (!urls.length) return [];
     say(`Testing ${RELAY_HOST} relays…`);
-    const pings = await Promise.all(urls.map((u) => probeWisp(u, 4000)));
-    const alive = urls.map((u, i) => ({ u, ping: pings[i], pref: i })).filter((x) => x.ping !== null);
-    alive.sort((a, b) => (a.pref === 0 ? -1 : b.pref === 0 ? 1 : a.ping - b.ping));
-    return alive.map((x) => x.u);
+    const pings = await Promise.all(urls.map((u) => probeWisp(u, 3000)));
+    const rank = urls.map((u, i) => ({ u, ping: pings[i], i }));
+    const alive = rank.filter((x) => x.ping !== null).sort((a, b) => (a.i === 0 ? -1 : b.i === 0 ? 1 : a.ping - b.ping));
+    const silent = rank.filter((x) => x.ping === null);
+    return [...alive, ...silent].map((x) => x.u);
   };
 
   const connect = async () => {
-    for (const url of await relayCandidates()) {
+    for (const url of await relayOrder()) {
       const name = Object.keys(RELAYS).find((k) => relayUrl(k) === url) || "relay";
       if (await accept(url, `${RELAY_HOST} ${name}`)) return state.wisp;
     }
@@ -97,8 +98,9 @@ export async function createProxy({ log = () => {}, say = () => {}, checkUrl = C
     for (let i = 0; i < 6; i++) {
       const wisp = String(await pickWisp(network, say, { exclude: state.tried, budgetMs: 12000 }));
       if (await accept(wisp, "fallback wisp")) return state.wisp;
+      markWispBad(wisp);
     }
-    state.tried = state.tried.filter((u) => !u.includes(RELAY_HOST));
+    state.tried = [];
     throw new Error("No working proxy found. Reload to try again.");
   };
 
@@ -107,7 +109,7 @@ export async function createProxy({ log = () => {}, say = () => {}, checkUrl = C
     rotating = (async () => {
       log("[proxy] switching from", state.wisp);
       if (state.wisp) {
-        markWispBad(state.wisp);
+        if (!state.wisp.includes(RELAY_HOST)) markWispBad(state.wisp);
         state.tried.push(state.wisp);
       }
       if (state.tried.length > 16) state.tried.splice(0, state.tried.length - 16);

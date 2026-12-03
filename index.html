@@ -3,6 +3,9 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
+<meta http-equiv="Pragma" content="no-cache">
+<meta http-equiv="Expires" content="0">
 <title>LinkGen</title>
 <style>
 :root {
@@ -12,7 +15,6 @@
   --text: #e3e8ef;
   --muted: #8b96a5;
   --accent: #5eb1ff;
-  --good: #4fd18b;
   --bad: #ff6b6b;
   --chip: #1d2430;
 }
@@ -29,6 +31,7 @@ main { max-width: 1100px; margin: 0 auto; padding: 20px 16px 60px; }
 #login h2 { margin: 0 0 4px; font-size: 18px; }
 #login p { margin: 0; color: var(--muted); font-size: 13px; }
 label { display: grid; gap: 5px; font-size: 13px; color: var(--muted); }
+label.check { display: flex; align-items: center; gap: 8px; color: var(--text); }
 input[type=text], input[type=password], input[type=search], select { background: var(--bg); border: 1px solid var(--line); border-radius: 7px; padding: 9px 11px; outline: none; }
 input:focus, select:focus { border-color: var(--accent); }
 button { background: var(--chip); border: 1px solid var(--line); border-radius: 7px; padding: 8px 14px; cursor: pointer; }
@@ -38,7 +41,6 @@ button.primary { background: var(--accent); border-color: var(--accent); color: 
 #loginError { color: var(--bad); font-size: 13px; min-height: 1em; }
 #app { display: none; }
 .toolbar { display: flex; flex-wrap: wrap; gap: 10px; align-items: end; margin-bottom: 14px; }
-.toolbar label { flex: 0 0 auto; }
 .toolbar .search { flex: 1 1 220px; }
 .progress { height: 4px; background: var(--line); border-radius: 4px; overflow: hidden; margin-bottom: 14px; }
 .progress div { height: 100%; width: 0; background: var(--accent); transition: width .2s; }
@@ -51,13 +53,13 @@ tr:last-child td { border-bottom: 0; }
 td.domain { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
 td.domain a { color: var(--text); text-decoration: none; }
 td.domain a:hover { color: var(--accent); }
-td.num { text-align: right; font-variant-numeric: tabular-nums; }
-th.num { text-align: right; }
+td.num, th.num { text-align: right; font-variant-numeric: tabular-nums; }
 .copy { padding: 3px 9px; font-size: 12px; }
 .pager { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; justify-content: center; margin-top: 16px; }
 .pager button { min-width: 38px; padding: 6px 10px; }
 .pager button.on { background: var(--accent); border-color: var(--accent); color: #04121f; font-weight: 600; }
 .pager .gap { color: var(--muted); padding: 0 4px; }
+.pager .jump { width: 80px; padding: 6px 9px; }
 .empty { padding: 30px; text-align: center; color: var(--muted); }
 @media (max-width: 600px) {
   header { padding: 12px 16px; }
@@ -80,41 +82,30 @@ th.num { text-align: right; }
     <p>freedns.afraid.org account, sent through the proxy.</p>
     <label>Username<input id="user" type="text" autocomplete="username" required></label>
     <label>Password<input id="pass" type="password" autocomplete="current-password" required></label>
+    <label class="check"><input id="keep" type="checkbox" checked>Keep me signed in</label>
     <button class="primary" id="loginBtn" type="submit" disabled>Sign in</button>
     <div id="loginError"></div>
   </form>
 
   <section id="app">
     <div class="toolbar">
-      <label class="search">Search<input id="search" type="search" placeholder="Filter domains"></label>
-      <label>Sort
-        <select id="sort">
-          <option value="least-long">Least used, then longest</option>
-          <option value="long-least">Longest, then least used</option>
-          <option value="short-most">Shortest, then most used</option>
-          <option value="most">Most used</option>
-          <option value="newest">Newest</option>
-          <option value="oldest">Oldest</option>
-          <option value="az">A to Z</option>
-        </select>
-      </label>
-      <label>Per page
-        <select id="perPage">
-          <option>25</option>
-          <option selected>50</option>
-          <option>100</option>
-          <option>250</option>
+      <label class="search">Filter this page<input id="search" type="search" placeholder="Domain contains…"></label>
+      <label>Order
+        <select id="order">
+          <option value="least">Least used first</option>
+          <option value="most">Most used first</option>
         </select>
       </label>
       <label>Max hosts<input id="maxHosts" type="search" inputmode="numeric" placeholder="Any" style="width:90px"></label>
-      <button id="reload">Reload list</button>
+      <button id="reload">Reload page</button>
+      <button id="refreshAll">Refresh all</button>
     </div>
     <div class="progress"><div id="bar"></div></div>
     <div class="meta"><span id="count"></span><span id="loaded"></span></div>
     <div class="tablewrap">
       <table>
         <thead>
-          <tr><th>#</th><th>Domain</th><th class="num">Length</th><th class="num">Hosts in use</th><th>Owner</th><th>Age</th><th></th></tr>
+          <tr><th class="num">#</th><th>Domain</th><th class="num">Length</th><th class="num">Hosts in use</th><th>Owner</th><th>Age</th><th></th></tr>
         </thead>
         <tbody id="rows"></tbody>
       </table>
@@ -124,335 +115,33 @@ th.num { text-align: right; }
 </main>
 
 <script type="module">
-import { createProxy } from "./src/proxy.mjs";
-import { createFreeDNS } from "./src/freedns.mjs";
+const V = Date.now().toString(36);
+const urls = new Map();
+const IMPORT_RE = /((?:import|export)\s[^"'`;]*?from\s*|import\s*\(?\s*)(["'])(\.{1,2}\/[^"']+)\2/g;
 
-const $ = (id) => document.getElementById(id);
-const say = (text) => { $("status").textContent = text; };
-const CACHE_KEY = "LG_REGISTRY";
-const CACHE_TTL = 6 * 3600000;
-const CONCURRENCY = 2;
-const PAGE_GAP_MS = 250;
-
-let proxy = null;
-let dns = null;
-let all = [];
-let page = 1;
-let loading = false;
-let loadToken = 0;
-
-const nf = new Intl.NumberFormat();
-
-function readCache() {
-  try {
-    const v = JSON.parse(localStorage.getItem(CACHE_KEY));
-    if (v && Array.isArray(v.rows) && Array.isArray(v.done) && Date.now() - v.ts < CACHE_TTL) return v;
-  } catch {}
-  return null;
-}
-
-function writeCache(state) {
-  const rows = all.filter((r) => r.status === "public").map((r) => ({ domain: r.domain, hosts: r.hosts, status: r.status, owner: r.owner, ageDays: r.ageDays, ageText: r.ageText, href: r.href }));
-  try { localStorage.setItem(CACHE_KEY, JSON.stringify({ ts: state.ts, pages: state.pages, total: state.total, template: state.template, done: [...state.done], rows })); } catch {}
-}
-
-const sorters = {
-  "long-least": (a, b) => b.domain.length - a.domain.length || a.hosts - b.hosts || a.domain.localeCompare(b.domain),
-  "least-long": (a, b) => a.hosts - b.hosts || b.domain.length - a.domain.length || a.domain.localeCompare(b.domain),
-  "short-most": (a, b) => a.domain.length - b.domain.length || b.hosts - a.hosts || a.domain.localeCompare(b.domain),
-  "most": (a, b) => b.hosts - a.hosts || a.domain.localeCompare(b.domain),
-  "newest": (a, b) => a.ageDays - b.ageDays || a.domain.localeCompare(b.domain),
-  "oldest": (a, b) => b.ageDays - a.ageDays || a.domain.localeCompare(b.domain),
-  "az": (a, b) => a.domain.localeCompare(b.domain),
-};
-
-const BLOCK_ANYWHERE = ["fuck", "fuk", "fck", "shit", "bitch", "cunt", "nigger", "nigga", "faggot", "whore", "slut", "pussy", "bastard", "asshole", "dildo", "wanker", "twat", "bollock", "jackass", "dumbass", "badass", "drug"];
-const BLOCK_WORDS = ["ass", "arse", "damn", "hell", "dick", "dicks", "cock", "cocks", "cum", "piss", "crap", "tits", "fag", "fags", "prick", "douche", "wank"];
-
-function clean(domain) {
-  const d = domain.toLowerCase();
-  if (BLOCK_ANYWHERE.some((w) => d.includes(w))) return false;
-  const parts = d.split(/[.\-_0-9]+/);
-  return !parts.some((p) => BLOCK_WORDS.includes(p));
-}
-
-function view() {
-  const q = $("search").value.trim().toLowerCase();
-  const max = $("maxHosts").value.trim() === "" ? Infinity : Number($("maxHosts").value);
-  return all
-    .filter((r) => r.status === "public" && r.hosts > 0 && clean(r.domain) && (!q || r.domain.includes(q)) && (!(max >= 0) || r.hosts <= max))
-    .sort(sorters[$("sort").value]);
-}
-
-function pageButton(n, label = String(n), on = false, disabled = false) {
-  const b = document.createElement("button");
-  b.textContent = label;
-  if (on) b.className = "on";
-  b.disabled = disabled;
-  b.onclick = () => { page = n; render(); scrollTo({ top: 0 }); };
-  return b;
-}
-
-function render() {
-  const list = view();
-  const per = Number($("perPage").value);
-  const pages = Math.max(1, Math.ceil(list.length / per));
-  if (page > pages) page = pages;
-  const start = (page - 1) * per;
-  const slice = list.slice(start, start + per);
-  const body = $("rows");
-  body.textContent = "";
-  if (!slice.length) {
-    const tr = document.createElement("tr");
-    tr.innerHTML = `<td colspan="7" class="empty">${loading ? "Loading public subdomains…" : "No public subdomains match."}</td>`;
-    body.append(tr);
-  }
-  const frag = document.createDocumentFragment();
-  slice.forEach((r, i) => {
-    const tr = document.createElement("tr");
-    const cells = [
-      ["num", String(start + i + 1)],
-      ["domain", null],
-      ["num", String(r.domain.length)],
-      ["num", nf.format(r.hosts)],
-      ["", r.owner],
-      ["", r.ageText.replace(/\s*\(.*\)/, "")],
-      ["", null],
-    ];
-    cells.forEach(([cls, text], j) => {
-      const td = document.createElement("td");
-      if (cls) td.className = cls;
-      if (j === 1) {
-        const a = document.createElement("a");
-        a.textContent = r.domain;
-        a.href = r.href || "https://freedns.afraid.org/domain/registry/";
-        a.target = "_blank";
-        a.rel = "noopener";
-        td.append(a);
-      } else if (j === 6) {
-        const b = document.createElement("button");
-        b.className = "copy";
-        b.textContent = "Copy";
-        b.onclick = async () => {
-          try { await navigator.clipboard.writeText(r.domain); b.textContent = "Copied"; } catch { b.textContent = "Failed"; }
-          setTimeout(() => { b.textContent = "Copy"; }, 1200);
-        };
-        td.append(b);
-      } else td.textContent = text;
-      tr.append(td);
+function load(url) {
+  if (urls.has(url)) return urls.get(url);
+  const job = (async () => {
+    const res = await fetch(url + (url.includes("?") ? "&" : "?") + "v=" + V, { cache: "no-store" });
+    if (!res.ok) throw new Error(url + " returned " + res.status);
+    let code = await res.text();
+    const deps = [...new Set([...code.matchAll(IMPORT_RE)].map((m) => m[3]))];
+    const blobs = await Promise.all(deps.map((d) => load(new URL(d, url).href)));
+    deps.forEach((d, i) => {
+      code = code.split(`"${d}"`).join(JSON.stringify(blobs[i])).split(`'${d}'`).join(JSON.stringify(blobs[i]));
     });
-    frag.append(tr);
-  });
-  body.append(frag);
-  $("count").textContent = `${nf.format(list.length)} public subdomains` + (list.length ? ` · showing ${nf.format(start + 1)}–${nf.format(start + slice.length)}` : "");
-
-  const pager = $("pager");
-  pager.textContent = "";
-  if (pages <= 1) return;
-  pager.append(pageButton(1, "«", false, page === 1), pageButton(Math.max(1, page - 1), "‹", false, page === 1));
-  const shown = new Set([1, pages, page - 2, page - 1, page, page + 1, page + 2].filter((n) => n >= 1 && n <= pages));
-  let prev = 0;
-  for (const n of [...shown].sort((a, b) => a - b)) {
-    if (n - prev > 1) {
-      const s = document.createElement("span");
-      s.className = "gap";
-      s.textContent = "…";
-      pager.append(s);
-    }
-    pager.append(pageButton(n, String(n), n === page));
-    prev = n;
-  }
-  pager.append(pageButton(Math.min(pages, page + 1), "›", false, page === pages), pageButton(pages, "»", false, page === pages));
+    return URL.createObjectURL(new Blob([code], { type: "text/javascript" }));
+  })();
+  urls.set(url, job);
+  return job;
 }
 
-function merge(rows) {
-  const seen = new Map(all.map((r) => [r.domain, r]));
-  for (const r of rows) seen.set(r.domain, r);
-  all = [...seen.values()];
-}
-
-async function loadRegistry(force = false) {
-  const token = ++loadToken;
-  const cached = force ? null : readCache();
-  const state = { ts: Date.now(), pages: 0, total: 0, template: "", done: new Set() };
-  all = [];
-  page = 1;
-  if (cached) {
-    all = cached.rows;
-    state.ts = cached.ts;
-    state.pages = cached.pages;
-    state.total = cached.total;
-    state.template = cached.template;
-    state.done = new Set(cached.done);
-  }
-  const update = () => {
-    const pages = state.pages || 1;
-    $("bar").style.width = `${Math.round((state.done.size / pages) * 100)}%`;
-    $("loaded").textContent = `Registry pages ${state.done.size}/${pages}` + (state.total ? ` · ${nf.format(state.total)} domains total` : "");
-  };
-  if (cached && cached.pages && state.done.size >= cached.pages) {
-    update();
-    say("Signed in");
-    $("loaded").textContent += " · cached, Reload for fresh data";
-    render();
-    return;
-  }
-  loading = true;
-  update();
-  render();
-  if (!state.done.has(1)) {
-    say("Loading registry page 1…");
-    let first;
-    try { first = await dns.registryPage(1); }
-    catch (e) { return handleError(e); }
-    if (token !== loadToken) return;
-    merge(first.rows);
-    state.pages = first.pages || 1;
-    state.total = first.total;
-    state.template = first.pageTemplate;
-    state.done.add(1);
-    writeCache(state);
-    update();
-    render();
-  }
-  const todo = [];
-  for (let n = 2; n <= state.pages; n++) if (!state.done.has(n)) todo.push(n);
-  let failed = 0;
-  let lastRender = 0;
-  let fatal = null;
-  const worker = async () => {
-    while (todo.length && token === loadToken && !fatal) {
-      const n = todo.shift();
-      try {
-        const res = await dns.registryPage(n, state.template);
-        if (token !== loadToken) return;
-        merge(res.rows);
-        state.done.add(n);
-        writeCache(state);
-      } catch (e) {
-        if (e && e.status === 401) { fatal = e; return; }
-        console.warn("[registry] page", n, e);
-        failed++;
-      }
-      update();
-      say(`Loading registry ${state.done.size}/${state.pages}…`);
-      if (Date.now() - lastRender > 700) { lastRender = Date.now(); render(); }
-      await new Promise((r) => setTimeout(r, PAGE_GAP_MS));
-    }
-  };
-  await Promise.all(Array.from({ length: CONCURRENCY }, worker));
-  if (fatal) return handleError(fatal);
-  if (token !== loadToken) return;
-  loading = false;
-  update();
-  if (failed) {
-    say(`${failed} page${failed > 1 ? "s" : ""} failed`);
-    $("loaded").textContent += ` · ${failed} failed, Reload list resumes`;
-    $("switchProxy").hidden = false;
-  } else say("Signed in");
-  render();
-}
-
-function handleError(e) {
-  loading = false;
+try {
+  await import(await load(new URL("src/app.mjs", location.href).href));
+} catch (e) {
   console.error(e);
-  if (e && e.status === 401) {
-    dns.cookies.clear();
-    showLogin("Session expired, sign in again.");
-    return;
-  }
-  say("Error: " + (e && e.message || e));
-  $("switchProxy").hidden = false;
-  render();
+  document.getElementById("status").textContent = "Failed to load app: " + ((e && e.message) || e);
 }
-
-function showLogin(message = "") {
-  $("app").style.display = "none";
-  $("login").hidden = false;
-  $("logoutBtn").hidden = true;
-  $("loginError").textContent = message;
-  $("loginBtn").disabled = !dns;
-  if (dns) say("Not signed in");
-}
-
-function showApp() {
-  $("login").hidden = true;
-  $("app").style.display = "block";
-  $("logoutBtn").hidden = false;
-  loadRegistry();
-}
-
-$("login").addEventListener("submit", async (e) => {
-  e.preventDefault();
-  if (!dns) return;
-  $("loginBtn").disabled = true;
-  $("loginError").textContent = "";
-  say("Signing in…");
-  try {
-    await dns.login($("user").value.trim(), $("pass").value);
-    $("pass").value = "";
-    showApp();
-  } catch (err) {
-    console.error(err);
-    $("loginError").textContent = err && err.message || String(err);
-    say("Not signed in");
-    $("switchProxy").hidden = false;
-  } finally {
-    $("loginBtn").disabled = false;
-  }
-});
-
-$("logoutBtn").onclick = async () => {
-  loadToken++;
-  loading = false;
-  say("Signing out…");
-  await dns.logout();
-  try { localStorage.removeItem(CACHE_KEY); } catch {}
-  all = [];
-  showLogin();
-};
-
-$("reload").onclick = () => {
-  const c = readCache();
-  loadRegistry(!(c && c.pages && c.done.length < c.pages));
-};
-$("switchProxy").onclick = async () => {
-  if (!proxy) return;
-  $("switchProxy").disabled = true;
-  try {
-    await proxy.rotate();
-    say("Proxy switched");
-    $("switchProxy").hidden = true;
-    if (!$("app").style.display || $("app").style.display === "none") return;
-    loadRegistry();
-  } catch (e) { say("Switch failed: " + (e && e.message || e)); }
-  finally { $("switchProxy").disabled = false; }
-};
-for (const id of ["search", "maxHosts"]) $(id).addEventListener("input", () => { page = 1; render(); });
-for (const id of ["sort", "perPage"]) $(id).addEventListener("change", () => { page = 1; render(); });
-
-(async () => {
-  showLogin();
-  say("Loading proxy…");
-  try {
-    proxy = await createProxy({ say, log: console.log });
-    dns = createFreeDNS({ fetch: proxy.fetch, log: console.log });
-  } catch (e) {
-    say("Proxy failed: " + (e && e.message || e));
-    return;
-  }
-  say("Checking session…");
-  let ok = false;
-  try { ok = await dns.signedIn(); }
-  catch (e) {
-    console.warn(e);
-    showLogin("Could not reach FreeDNS: " + (e && e.message || e));
-    $("switchProxy").hidden = false;
-    return;
-  }
-  if (ok) showApp();
-  else showLogin();
-})();
 </script>
 </body>
 </html>

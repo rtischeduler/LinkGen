@@ -4,23 +4,19 @@ FreeDNS (https://freedns.afraid.org) client and crawler, built on the proxy from
 
 ## index.html
 
-- Loads Singuloxy (libcurl + wisp) through `src/proxy.mjs` and picks a working wisp server, same as DeepAI.
-- Sign in with a FreeDNS account (login only, no sign up). The login form is read from `zc.php?step=2` and posted through the proxy; session cookies are kept in `localStorage`, so a reload stays signed in.
-- Once signed in, every page of the domain registry (`/domain/registry/`) is pulled through the proxy and only **public** domains are listed.
-- Default order is longest domain first, then fewest hosts in use, so lengthy and less used domains are at the top. Other orders: least used first, shortest, most used, newest, oldest, A to Z.
-- Search, max hosts filter, per-page size and pagination. The full list is cached for 6 hours; "Reload list" pulls it again.
-- "Switch proxy" appears if a request fails.
+- Cache-busting loader: every module in `src/` is fetched with `cache: "no-store"` and a fresh `?v=` stamp, its relative imports are rewritten to blob URLs, then `src/app.mjs` is started. Pushed changes show up on the next reload.
+- Proxy: frogiesarcade.win relays first (default `/tvv4up/`, then nyc, sv, stockholm, tokyo, montreal, singapore, telaviv by ping), the old wisp list only as fallback. Each relay is checked against FreeDNS before use, and connect/SSL errors switch relays and retry.
+- Sign in (no sign up). "Keep me signed in" stores the login in `localStorage` and signs back in automatically when the FreeDNS session expires.
+- Public subdomains only, at least one host in use, cuss words and "drug" filtered out. Least used first by default.
+- Pagination loads one FreeDNS registry page only when you open that page (100 domains each). Pages are cached for 6 hours. "Reload page" refetches the current page, "Refresh all" clears the cache.
 
 ## Modules
 
-- `src/proxy.mjs`, `src/wisps.mjs`, `src/health.mjs`: proxy layer copied from rtischeduler/DeepAI.
-- `src/freedns.mjs`: cookie jar, login, session check, registry page parser.
+- `src/app.mjs`: page logic.
+- `src/proxy.mjs`: Singuloxy loader, frogiesarcade.win relays, fallback, rotation and retry.
+- `src/wisps.mjs`, `src/health.mjs`: fallback wisp list and probing, from rtischeduler/DeepAI.
+- `src/freedns.mjs`: cookie jar, login, registry page parser.
 
 ## Pulling the site
 
-Run the **pull-freedns** workflow from the Actions tab. It crawls from `start_url` (default `https://freedns.afraid.org/`), stays on `freedns.afraid.org` plus any `extra_hosts`, and commits the results to `out_dir` (default `FreeDNS`):
-
-- `files/`: saved text responses (html, js, css, json), by host and path
-- `index.tsv`: every URL visited with status, type and where it was found
-- `urls.txt`: every URL discovered
-- `endpoints.tsv`: API-like path strings found in pages and scripts
+Run the **pull-freedns** workflow from the Actions tab. It crawls from `start_url` (default `https://freedns.afraid.org/`), stays on `freedns.afraid.org` plus any `extra_hosts`, and commits the results to `out_dir` (default `FreeDNS`).
