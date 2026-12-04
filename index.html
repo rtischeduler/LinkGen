@@ -67,6 +67,11 @@ td.num, th.num { text-align: right; font-variant-numeric: tabular-nums; }
 .result .big { font: 600 22px/1.3 ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; word-break: break-all; }
 .result .sub { color: var(--muted); font-size: 13px; }
 .result .actions { display: flex; flex-wrap: wrap; gap: 8px; }
+.captchaRow { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
+#regCaptcha { background: #fff; border-radius: 6px; padding: 4px; max-width: 100%; }
+#regPanel { display: grid; gap: 10px; border-top: 1px solid var(--line); padding-top: 14px; }
+#regMsg.ok { color: #6bdc8b; }
+#regMsg.err { color: var(--bad); }
 .empty { padding: 30px; text-align: center; color: var(--muted); }
 @media (max-width: 600px) {
   header { padding: 12px 16px; }
@@ -119,7 +124,19 @@ td.num, th.num { text-align: right; font-variant-numeric: tabular-nums; }
           <button id="rName" type="button">New name</button>
           <button id="rAnother" type="button">Another domain</button>
           <button id="rOpen" type="button">Open on FreeDNS</button>
+          <button id="rRegister" type="button">Register domain</button>
         </div>
+        <form id="regPanel" hidden>
+          <label>Subdomain<input id="regName" type="text" autocomplete="off" spellcheck="false"></label>
+          <div class="sub">A record points to:</div>
+          <label class="check"><input type="radio" name="regIp" value="76.76.21.21" checked>Vercel &mdash; 76.76.21.21</label>
+          <label class="check"><input type="radio" name="regIp" value="216.24.57.1">Render &mdash; 216.24.57.1</label>
+          <div class="sub">FreeDNS captcha</div>
+          <div class="captchaRow"><img id="regCaptcha" alt="FreeDNS captcha" hidden><button id="regNewCaptcha" type="button">New captcha</button></div>
+          <label>Type the code<input id="regCode" type="text" autocomplete="off" spellcheck="false"></label>
+          <div class="actions"><button id="regSubmit" class="primary" type="submit">Register</button></div>
+          <div id="regMsg" class="sub"></div>
+        </form>
       </div>
     </div>
   </section>

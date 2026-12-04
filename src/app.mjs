@@ -1,6 +1,6 @@
 import { createProxy } from "./proxy.mjs";
-import { createFreeDNS, pageStats } from "./freedns.mjs";
-import { genSubdomain, pickDomain } from "./random.mjs";
+import { createFreeDNS, pageStats, SERVICES } from "./freedns.mjs";
+import { genSubdomain, pickDomain, isValidLabel } from "./random.mjs";
 
 const $ = (id) => document.getElementById(id);
 const say = (text) => { $("status").textContent = text; };
@@ -252,6 +252,7 @@ async function pickRandom() {
       return;
     }
     picked = { row, sub: newName() };
+    resetRegister();
     showPicked();
   } catch (e) {
     handleError(e);
@@ -261,13 +262,89 @@ async function pickRandom() {
 $("rPick").onclick = pickRandom;
 $("rAnother").onclick = pickRandom;
 $("rScan").onclick = async () => { pool = null; $("rScan").disabled = true; try { await scanAll(); } catch (e) { handleError(e); } finally { $("rScan").disabled = false; } };
-$("rName").onclick = () => { if (picked) { picked.sub = newName(); showPicked(); } };
+$("rName").onclick = () => { if (picked) { picked.sub = newName(); showPicked(); if (!$("regPanel").hidden) $("regName").value = picked.sub; } };
 $("rCopy").onclick = async () => {
   if (!picked) return;
   try { await navigator.clipboard.writeText($("rHost").textContent); $("rCopy").textContent = "Copied"; } catch { $("rCopy").textContent = "Failed"; }
   setTimeout(() => { $("rCopy").textContent = "Copy"; }, 1200);
 };
 $("rOpen").onclick = () => { if (picked) open(picked.row.href || "https://freedns.afraid.org/domain/registry/", "_blank", "noopener"); };
+
+let regForm = null;
+let captchaUrl = "";
+const regMsg = (text, kind = "") => { $("regMsg").textContent = text; $("regMsg").className = "sub " + kind; };
+
+function resetRegister() {
+  regForm = null;
+  $("regPanel").hidden = true;
+  regMsg("");
+  $("regCode").value = "";
+}
+
+async function loadRegisterForm() {
+  $("regNewCaptcha").disabled = true;
+  $("regSubmit").disabled = true;
+  regMsg("Loading FreeDNS form…");
+  try {
+    regForm = await withAuth(() => dns.subdomainForm(picked.row.href));
+    const img = $("regCaptcha");
+    if (captchaUrl) URL.revokeObjectURL(captchaUrl);
+    captchaUrl = "";
+    if (regForm.captcha) {
+      captchaUrl = URL.createObjectURL(new Blob([regForm.captcha.bytes], { type: regForm.captcha.type }));
+      img.src = captchaUrl;
+      img.hidden = false;
+      regMsg("Solve the captcha and press Register.");
+    } else {
+      img.hidden = true;
+      regMsg("FreeDNS showed no captcha for this form.");
+    }
+    $("regCode").value = "";
+    $("regSubmit").disabled = false;
+  } catch (e) {
+    console.error(e);
+    regForm = null;
+    regMsg((e && e.message) || String(e), "err");
+    $("switchProxy").hidden = false;
+  } finally { $("regNewCaptcha").disabled = false; }
+}
+
+$("rRegister").onclick = () => {
+  if (!picked) return;
+  $("regPanel").hidden = false;
+  $("regName").value = picked.sub;
+  loadRegisterForm();
+};
+$("regNewCaptcha").onclick = () => { if (picked) loadRegisterForm(); };
+$("regPanel").addEventListener("submit", async (e) => {
+  e.preventDefault();
+  if (!picked || !regForm) return;
+  const sub = $("regName").value.trim().toLowerCase();
+  const address = document.querySelector('input[name="regIp"]:checked').value;
+  const service = (SERVICES.find((x) => x.ip === address) || {}).name || address;
+  if (!isValidLabel(sub) || !allowed(sub)) return regMsg("Subdomain can only use a-z, 0-9 and -, and must not start or end with -.", "err");
+  const code = $("regCode").value.trim();
+  if (!code && regForm.captcha) return regMsg("Type the captcha code first.", "err");
+  $("regSubmit").disabled = true;
+  regMsg("Registering…");
+  try {
+    const res = await withAuth(() => dns.saveSubdomain(regForm, { type: "A", subdomain: sub, address, domain: picked.row.domain, captcha: code }));
+    if (res.ok) {
+      regMsg(`Registered ${sub}.${picked.row.domain} → ${address} (${service})`, "ok");
+      regForm = null;
+      $("regCode").value = "";
+      pool = null; // host counts changed
+    } else {
+      regMsg(res.message, "err");
+      await loadRegisterForm();
+      regMsg(res.message + " A new captcha was loaded.", "err");
+    }
+  } catch (err) {
+    console.error(err);
+    regMsg((err && err.message) || String(err), "err");
+    $("regSubmit").disabled = !regForm;
+  }
+});
 
 (async () => {
   showLogin();

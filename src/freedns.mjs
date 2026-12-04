@@ -113,10 +113,85 @@ export function parseRegistry(html) {
   return { rows, total, pages, seen, sample };
 }
 
+
+export const SERVICES = [
+  { id: "vercel", name: "Vercel", ip: "76.76.21.21" },
+  { id: "render", name: "Render", ip: "216.24.57.1" },
+];
+
+export function domainIdFromHref(href) {
+  const m = String(href || "").match(/(?:edit_domain_id|domain_id|domain|id)=(\d+)/i) || String(href || "").match(/\/(\d+)\/?(?:[?#].*)?$/);
+  return m ? m[1] : "";
+}
+
+// Plain description of the add-subdomain <form> (DOM part, no logic).
+export function describeSubdomainForm(html, base) {
+  const doc = parse(html);
+  const forms = [...doc.querySelectorAll("form")];
+  const form = forms.find((f) => f.querySelector("[name=subdomain]")) || forms.find((f) => f.querySelector("select[name=type]"));
+  if (!form) return null;
+  const fields = [];
+  for (const el of form.querySelectorAll("input[name], select[name], textarea[name]")) {
+    const tag = el.tagName.toLowerCase();
+    const f = { name: el.getAttribute("name"), kind: tag, type: (el.getAttribute("type") || "text").toLowerCase(), value: el.getAttribute("value") ?? "", checked: el.hasAttribute("checked") };
+    if (tag === "select") f.options = [...el.querySelectorAll("option")].map((o) => ({ value: o.getAttribute("value") ?? clean(o.textContent), text: clean(o.textContent), selected: o.hasAttribute("selected") }));
+    if (tag === "textarea") f.value = el.textContent;
+    fields.push(f);
+  }
+  const img = form.querySelector('img[src*="securimage" i], img[src*="captcha" i]') || form.querySelector("img");
+  let action = base;
+  try { action = new URL(form.getAttribute("action") || base, base).href; } catch {}
+  let captchaSrc = "";
+  try { captchaSrc = img ? new URL(img.getAttribute("src"), base).href : ""; } catch {}
+  return { action, method: (form.getAttribute("method") || "post").toLowerCase(), fields, captchaSrc };
+}
+
+// Pure: fill the described form. values = { type, subdomain, address, domain, captcha }.
+export function fillSubdomainForm(desc, values) {
+  const body = new URLSearchParams();
+  const found = { subdomain: false, address: false, captcha: false };
+  let submitDone = false;
+  for (const f of desc.fields) {
+    const n = f.name;
+    if (f.kind === "select") {
+      let opt;
+      if (/^type$/i.test(n)) opt = f.options.find((o) => o.value.toUpperCase() === (values.type || "A")) || f.options.find((o) => o.text.toUpperCase().startsWith(values.type || "A"));
+      else if (/domain/i.test(n)) opt = f.options.find((o) => o.text.toLowerCase().replace(/\s.*$/, "") === String(values.domain).toLowerCase());
+      opt = opt || f.options.find((o) => o.selected) || f.options[0];
+      if (opt) body.set(n, opt.value);
+    } else if (f.type === "checkbox" || f.type === "radio") {
+      if (f.checked) body.set(n, f.value || "on");
+    } else if (f.type === "submit") {
+      if (!submitDone) { body.set(n, f.value || "Save!"); submitDone = true; }
+    } else if (f.type === "hidden") {
+      body.set(n, f.value);
+    } else if (/subdomain/i.test(n)) { body.set(n, values.subdomain); found.subdomain = true; }
+    else if (/captcha|security|^code$/i.test(n)) { body.set(n, values.captcha); found.captcha = true; }
+    else if (/^(address|destination|ip|data|value)$/i.test(n)) { body.set(n, values.address); found.address = true; }
+    else body.set(n, f.value);
+  }
+  const missing = Object.entries(found).filter(([, ok]) => !ok).map(([k]) => k);
+  return { body: body.toString(), missing };
+}
+
+// Pure: decide whether a save response worked.
+export function interpretSave(html) {
+  const text = clean(String(html).replace(/<script[\s\S]*?<\/script>|<style[\s\S]*?<\/style>|<[^>]+>/g, " ").replace(/&nbsp;/g, " "));
+  const stillForm = /<input[^>]+name=["']?(captcha_code|subdomain)["' >]/i.test(html);
+  if (/(security|captcha|verification)[^.]{0,60}(incorrect|wrong|invalid|did not match|failed)|(incorrect|wrong|invalid) (security |captcha |verification )?code/i.test(text)) {
+    return { ok: false, retry: true, message: "Wrong captcha, try the new one." };
+  }
+  const bad = text.match(/[^.!]{0,70}(already (?:exists|taken|in use|registered)|is taken|not available|not allowed|invalid|cannot|must be|too (?:short|long)|error)[^.!]{0,70}/i);
+  if (bad) return { ok: false, retry: false, message: clean(bad[0]) };
+  if (stillForm) return { ok: false, retry: true, message: "FreeDNS did not accept the form." };
+  return { ok: true, retry: false, message: "Registered." };
+}
+
 export function createFreeDNS({ fetch: send, log = () => {}, cookies = createCookieJar() } = {}) {
   async function request(url, init = {}, hops = 6) {
+    const { binary = false, ...first } = init;
     let current = url;
-    let options = init;
+    let options = first;
     for (let i = 0; i <= hops; i++) {
       const headers = {
         "User-Agent": UA,
@@ -136,6 +211,10 @@ export function createFreeDNS({ fetch: send, log = () => {}, cookies = createCoo
         current = new URL(location, current).href;
         options = { method: "GET" };
         continue;
+      }
+      if (binary) {
+        const bytes = new Uint8Array(await response.arrayBuffer());
+        return { status: response.status, url: current, bytes, type: response.headers.get("content-type") || "image/png" };
       }
       const html = await response.text();
       return { status: response.status, url: current, html };
@@ -198,5 +277,35 @@ export function createFreeDNS({ fetch: send, log = () => {}, cookies = createCoo
     return parsed;
   }
 
-  return { cookies, request, login, logout, registryPage };
+  async function subdomainForm(href) {
+    const id = domainIdFromHref(href);
+    const urls = [href, id && `${SITE}/subdomain/edit.php?edit_domain_id=${id}`].filter(Boolean);
+    for (const url of urls) {
+      const page = await request(url);
+      if (isLoginPage(page.html)) throw new FreeDNSError("Session expired", 401);
+      const desc = describeSubdomainForm(page.html, page.url);
+      if (!desc) { log("[freedns] no add form at", url); continue; }
+      let captcha = null;
+      if (desc.captchaSrc) {
+        const img = await request(desc.captchaSrc, { headers: { Referer: page.url, Accept: "image/*,*/*;q=0.8" }, binary: true });
+        if (img.status === 200 && img.bytes.length) captcha = { bytes: img.bytes, type: img.type };
+      }
+      return { url: page.url, desc, captcha };
+    }
+    throw new FreeDNSError("Could not find FreeDNS's add subdomain form for this domain");
+  }
+
+  async function saveSubdomain(form, values) {
+    const { body, missing } = fillSubdomainForm(form.desc, values);
+    if (missing.length) throw new FreeDNSError("FreeDNS form has no field for: " + missing.join(", "));
+    const result = await request(form.desc.action, {
+      method: "POST",
+      headers: { "Content-Type": "application/x-www-form-urlencoded", "Origin": SITE, "Referer": form.url },
+      body,
+    });
+    if (isLoginPage(result.html)) throw new FreeDNSError("Session expired", 401);
+    return interpretSave(result.html);
+  }
+
+  return { cookies, request, login, logout, registryPage, subdomainForm, saveSubdomain };
 }
