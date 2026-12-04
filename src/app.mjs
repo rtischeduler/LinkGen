@@ -16,9 +16,6 @@ const BLOCK_WORDS = ["ass", "arse", "damn", "hell", "dick", "dicks", "cock", "co
 let proxy = null;
 let dns = null;
 let meta = null;
-let current = 1;
-let rows = [];
-let viewToken = 0;
 let relogin = null;
 
 try {
@@ -113,139 +110,6 @@ async function ensureMeta() {
   return meta;
 }
 
-const registryFor = (k) => ($("order").value === "least" ? meta.start - k + 1 : k);
-
-function visible() {
-  const q = $("search").value.trim().toLowerCase();
-  const maxText = $("maxHosts").value.trim();
-  const max = maxText === "" ? Infinity : Number(maxText);
-  const least = $("order").value === "least";
-  return rows
-    .filter((r) => r.status !== "private" && r.hosts > 0 && allowed(r.domain) && (!q || r.domain.includes(q)) && (!(max >= 0) || r.hosts <= max))
-    .sort((a, b) => (least ? a.hosts - b.hosts : b.hosts - a.hosts) || b.domain.length - a.domain.length || a.domain.localeCompare(b.domain));
-}
-
-function renderRows(message = "") {
-  const list = message ? [] : visible();
-  const body = $("rows");
-  body.textContent = "";
-  if (!list.length) {
-    const tr = document.createElement("tr");
-    const td = document.createElement("td");
-    td.colSpan = 7;
-    td.className = "empty";
-    td.textContent = message || "No public subdomains on this page match.";
-    tr.append(td);
-    body.append(tr);
-  }
-  const frag = document.createDocumentFragment();
-  list.forEach((r, i) => {
-    const tr = document.createElement("tr");
-    const add = (text, cls = "") => {
-      const td = document.createElement("td");
-      if (cls) td.className = cls;
-      if (text instanceof Node) td.append(text);
-      else td.textContent = text;
-      tr.append(td);
-    };
-    add(String(i + 1), "num");
-    const a = document.createElement("a");
-    a.textContent = r.domain;
-    a.href = r.href || "https://freedns.afraid.org/domain/registry/";
-    a.target = "_blank";
-    a.rel = "noopener";
-    add(a, "domain");
-    add(String(r.domain.length), "num");
-    add(nf.format(r.hosts), "num");
-    add(r.owner);
-    add(r.ageText.replace(/\s*\(.*\)/, ""));
-    const b = document.createElement("button");
-    b.className = "copy";
-    b.textContent = "Copy";
-    b.onclick = async () => {
-      try { await navigator.clipboard.writeText(r.domain); b.textContent = "Copied"; } catch { b.textContent = "Failed"; }
-      setTimeout(() => { b.textContent = "Copy"; }, 1200);
-    };
-    add(b);
-    frag.append(tr);
-  });
-  body.append(frag);
-  if (meta && !message) {
-    $("count").textContent = `${nf.format(list.length)} public subdomains on page ${current} of ${meta.start}`;
-    $("loaded").textContent = `Registry page ${registryFor(current)} of ${meta.pages}` + (meta.total ? ` · ${nf.format(meta.total)} domains total` : "");
-  }
-}
-
-function pageButton(n, label, on = false, disabled = false) {
-  const b = document.createElement("button");
-  b.textContent = label;
-  if (on) b.className = "on";
-  b.disabled = disabled;
-  b.onclick = () => { scrollTo({ top: 0 }); showPage(n); };
-  return b;
-}
-
-function renderPager() {
-  const pager = $("pager");
-  pager.textContent = "";
-  if (!meta || meta.start <= 1) return;
-  const pages = meta.start;
-  const p = current;
-  pager.append(pageButton(1, "«", false, p === 1), pageButton(Math.max(1, p - 1), "‹", false, p === 1));
-  const shown = [...new Set([1, pages, p - 2, p - 1, p, p + 1, p + 2].filter((n) => n >= 1 && n <= pages))].sort((a, b) => a - b);
-  let prev = 0;
-  for (const n of shown) {
-    if (n - prev > 1) {
-      const s = document.createElement("span");
-      s.className = "gap";
-      s.textContent = "…";
-      pager.append(s);
-    }
-    pager.append(pageButton(n, String(n), n === p));
-    prev = n;
-  }
-  pager.append(pageButton(Math.min(pages, p + 1), "›", false, p === pages), pageButton(pages, "»", false, p === pages));
-  const jump = document.createElement("input");
-  jump.type = "search";
-  jump.inputMode = "numeric";
-  jump.placeholder = "Go to";
-  jump.className = "jump";
-  jump.onkeydown = (e) => {
-    if (e.key !== "Enter") return;
-    const n = Math.round(Number(jump.value));
-    if (n >= 1 && n <= pages) showPage(n);
-  };
-  pager.append(jump);
-}
-
-async function showPage(k) {
-  const token = ++viewToken;
-  $("bar").style.width = "30%";
-  try {
-    await ensureMeta();
-    if (token !== viewToken) return;
-    current = Math.min(Math.max(1, k), meta.start);
-    renderPager();
-    renderRows("Loading page…");
-    say(`Loading page ${current}…`);
-    const page = await getPage(registryFor(current));
-    if (token !== viewToken) return;
-    rows = page.rows;
-    const empty = !visible().length;
-    const st = page.stats || {};
-    renderRows(empty && !$("search").value.trim() ? `Registry page ${registryFor(current)}: ${st.all || 0} domains read, ${st.priv || 0} private, ${st.zero || 0} with 0 hosts in use, ${rows.length} public kept. Nothing usable here; try Most used first or another page.` : "");
-    if (empty) console.warn("[linkgen] empty page", registryFor(current), st);
-    renderPager();
-    $("bar").style.width = "100%";
-    say("Signed in");
-    store.set("LG_LAST_PAGE", { k: current, order: $("order").value });
-  } catch (e) {
-    if (token !== viewToken) return;
-    $("bar").style.width = "0";
-    handleError(e);
-  }
-}
-
 function handleError(e) {
   console.error(e);
   if (e && (e.status === 401 || e.status === 403)) {
@@ -254,7 +118,7 @@ function handleError(e) {
     return;
   }
   say("Error: " + ((e && e.message) || e));
-  renderRows("Could not load this page. Try Reload page or Switch proxy.");
+  $("rInfo").textContent = "Could not load the registry. Try Switch proxy, then Random domain again.";
   $("switchProxy").hidden = false;
 }
 
@@ -273,9 +137,7 @@ function showApp() {
   $("login").hidden = true;
   $("app").style.display = "block";
   $("logoutBtn").hidden = false;
-  const last = store.get("LG_LAST_PAGE");
-  if (last && last.order) $("order").value = last.order;
-  showPage(last && last.k ? last.k : 1);
+  say("Signed in");
 }
 
 $("login").addEventListener("submit", async (e) => {
@@ -303,7 +165,6 @@ $("login").addEventListener("submit", async (e) => {
 });
 
 $("logoutBtn").onclick = async () => {
-  viewToken++;
   say("Signing out…");
   store.del(CRED_KEY);
   store.del("LG_LAST_PAGE");
@@ -311,18 +172,7 @@ $("logoutBtn").onclick = async () => {
   clearPages();
   pool = null;
   $("rResult").hidden = true;
-  rows = [];
   showLogin();
-};
-
-$("reload").onclick = () => {
-  store.del(PAGE_PREFIX + registryFor(current));
-  showPage(current);
-};
-
-$("refreshAll").onclick = () => {
-  clearPages();
-  showPage(1);
 };
 
 $("switchProxy").onclick = async () => {
@@ -332,26 +182,13 @@ $("switchProxy").onclick = async () => {
     await proxy.rotate();
     say("Proxy switched");
     $("switchProxy").hidden = true;
-    if ($("app").style.display === "block") showPage(current);
   } catch (e) { say("Switch failed: " + ((e && e.message) || e)); }
   finally { $("switchProxy").disabled = false; }
 };
 
-for (const id of ["search", "maxHosts"]) $(id).addEventListener("input", () => renderRows());
-$("order").addEventListener("change", () => showPage(1));
-
 let pool = null;
 let picked = null;
 let scanning = null;
-
-function setTab(name) {
-  for (const t of ["Browse", "Random"]) {
-    $("tab" + t).hidden = t !== name;
-    $("btn" + t).classList.toggle("on", t === name);
-  }
-}
-$("btnBrowse").onclick = () => setTab("Browse");
-$("btnRandom").onclick = () => setTab("Random");
 
 const rangeOf = () => {
   const num = (id, d) => { const t = $(id).value.trim(); return t === "" ? d : Math.max(0, Math.floor(Number(t)) || 0); };

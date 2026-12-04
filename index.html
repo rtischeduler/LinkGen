@@ -95,36 +95,7 @@ td.num, th.num { text-align: right; font-variant-numeric: tabular-nums; }
   </form>
 
   <section id="app">
-    <div class="tabs">
-      <button id="btnBrowse" class="on" type="button">Browse</button>
-      <button id="btnRandom" type="button">Random</button>
-    </div>
-    <div id="tabBrowse">
-    <div class="toolbar">
-      <label class="search">Filter this page<input id="search" type="search" placeholder="Domain contains…"></label>
-      <label>Order
-        <select id="order">
-          <option value="least">Least used first</option>
-          <option value="most">Most used first</option>
-        </select>
-      </label>
-      <label>Max hosts<input id="maxHosts" type="search" inputmode="numeric" placeholder="Any" style="width:90px"></label>
-      <button id="reload">Reload page</button>
-      <button id="refreshAll">Refresh all</button>
-    </div>
-    <div class="progress"><div id="bar"></div></div>
-    <div class="meta"><span id="count"></span><span id="loaded"></span></div>
-    <div class="tablewrap">
-      <table>
-        <thead>
-          <tr><th class="num">#</th><th>Domain</th><th class="num">Length</th><th class="num">Hosts in use</th><th>Owner</th><th>Age</th><th></th></tr>
-        </thead>
-        <tbody id="rows"></tbody>
-      </table>
-    </div>
-    <div class="pager" id="pager"></div>
-    </div>
-    <div id="tabRandom" hidden>
+    <div id="tabRandom">
       <div class="toolbar">
         <label>Min hosts<input id="rMin" type="search" inputmode="numeric" value="1" style="width:90px"></label>
         <label>Max hosts<input id="rMax" type="search" inputmode="numeric" value="10" style="width:90px"></label>
