@@ -41,3 +41,15 @@ test("services and id parsing", () => {
   assert.deepEqual(SERVICES.map((s) => `${s.name}:${s.ip}`), ["Vercel:76.76.21.21", "Render:216.24.57.1"]);
   assert.equal(domainIdFromHref("https://freedns.afraid.org/subdomain/edit.php?edit_domain_id=987"), "987");
 });
+
+import { isLoginPage, toSite } from "../src/freedns.mjs";
+test("isLoginPage ignores signed-in pages", () => {
+  assert.equal(isLoginPage('<form><input type="password" name="password"></form>'), true);
+  assert.equal(isLoginPage('<a href="/logout/">Logout</a><input type=password>'), false);
+  assert.equal(isLoginPage("<form><input name=subdomain></form>"), false);
+});
+test("toSite forces https on FreeDNS host", () => {
+  assert.equal(toSite("http://freedns.afraid.org/subdomain/edit.php?edit_domain_id=5"), "https://freedns.afraid.org/subdomain/edit.php?edit_domain_id=5");
+  assert.equal(toSite("/securimage/show.php?x=1"), "https://freedns.afraid.org/securimage/show.php?x=1");
+  assert.equal(toSite("https://example.org/a"), "https://example.org/a");
+});

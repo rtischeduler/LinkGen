@@ -52,7 +52,17 @@ const parse = (html) => new DOMParser().parseFromString(html, "text/html");
 const clean = (s) => String(s || "").replace(/\s+/g, " ").trim();
 
 export function isLoginPage(html) {
-  return /<input[^>]+type=["']?password/i.test(html);
+  // A signed-in page always has a Logout link, so a password field next to one is not a login page.
+  return /<input[^>]+type=["']?password/i.test(html) && !/logout/i.test(html);
+}
+
+// Always talk to FreeDNS over https on its own host, whatever scheme the registry link used.
+export function toSite(url, site = SITE) {
+  try {
+    const u = new URL(url, site + "/");
+    if (/(^|\.)freedns\.afraid\.org$/i.test(u.hostname)) return site + u.pathname + u.search;
+    return u.href;
+  } catch { return url; }
 }
 
 const HOSTS_RE = /\(\s*([\d,]+)\s+hosts?\s+in\s+use\s*\)/i;
@@ -279,19 +289,25 @@ export function createFreeDNS({ fetch: send, log = () => {}, cookies = createCoo
 
   async function subdomainForm(href) {
     const id = domainIdFromHref(href);
-    const urls = [href, id && `${SITE}/subdomain/edit.php?edit_domain_id=${id}`].filter(Boolean);
+    const urls = [...new Set([id && `${SITE}/subdomain/edit.php?edit_domain_id=${id}`, toSite(href)].filter(Boolean))];
+    let loginAt = "";
     for (const url of urls) {
       const page = await request(url);
-      if (isLoginPage(page.html)) throw new FreeDNSError("Session expired", 401);
+      if (isLoginPage(page.html)) {
+        loginAt = page.url;
+        log("[freedns] sign-in page instead of form at", url, "->", page.url, "status", page.status, "cookies", cookies.size());
+        continue;
+      }
       const desc = describeSubdomainForm(page.html, page.url);
-      if (!desc) { log("[freedns] no add form at", url); continue; }
+      if (!desc) { log("[freedns] no add form at", url, clean(parse(page.html).body?.textContent || "").slice(0, 200)); continue; }
       let captcha = null;
       if (desc.captchaSrc) {
-        const img = await request(desc.captchaSrc, { headers: { Referer: page.url, Accept: "image/*,*/*;q=0.8" }, binary: true });
+        const img = await request(toSite(desc.captchaSrc), { headers: { Referer: page.url, Accept: "image/*,*/*;q=0.8" }, binary: true });
         if (img.status === 200 && img.bytes.length) captcha = { bytes: img.bytes, type: img.type };
       }
       return { url: page.url, desc, captcha };
     }
+    if (loginAt) throw new FreeDNSError("FreeDNS asked for sign-in again at " + loginAt, 401);
     throw new FreeDNSError("Could not find FreeDNS's add subdomain form for this domain");
   }
 
