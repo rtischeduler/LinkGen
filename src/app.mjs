@@ -1,5 +1,6 @@
 import { createProxy } from "./proxy.mjs";
 import { createFreeDNS, pageStats } from "./freedns.mjs";
+import { genSubdomain, pickDomain } from "./random.mjs";
 
 const $ = (id) => document.getElementById(id);
 const say = (text) => { $("status").textContent = text; };
@@ -308,6 +309,8 @@ $("logoutBtn").onclick = async () => {
   store.del("LG_LAST_PAGE");
   await dns.logout();
   clearPages();
+  pool = null;
+  $("rResult").hidden = true;
   rows = [];
   showLogin();
 };
@@ -336,6 +339,98 @@ $("switchProxy").onclick = async () => {
 
 for (const id of ["search", "maxHosts"]) $(id).addEventListener("input", () => renderRows());
 $("order").addEventListener("change", () => showPage(1));
+
+let pool = null;
+let picked = null;
+let scanning = null;
+
+function setTab(name) {
+  for (const t of ["Browse", "Random"]) {
+    $("tab" + t).hidden = t !== name;
+    $("btn" + t).classList.toggle("on", t === name);
+  }
+}
+$("btnBrowse").onclick = () => setTab("Browse");
+$("btnRandom").onclick = () => setTab("Random");
+
+const rangeOf = () => {
+  const num = (id, d) => { const t = $(id).value.trim(); return t === "" ? d : Math.max(0, Math.floor(Number(t)) || 0); };
+  const min = num("rMin", 1);
+  const max = num("rMax", Infinity);
+  return { min, max: Math.max(min, max) };
+};
+
+async function scanAll() {
+  if (scanning) return scanning;
+  scanning = (async () => {
+    await ensureMeta();
+    const { min } = rangeOf();
+    const last = min <= 0 ? meta.pages : meta.start;
+    const all = [];
+    let next = 1;
+    let done = 0;
+    let failed = 0;
+    const worker = async () => {
+      while (next <= last) {
+        const n = next++;
+        try { all.push(...(await getPage(n)).rows); } catch (e) { failed++; console.warn("[linkgen] scan page", n, e); }
+        $("rBar").style.width = Math.round((++done / last) * 100) + "%";
+        $("rInfo").textContent = `Scanning registry… ${done} of ${last} pages`;
+      }
+    };
+    await Promise.all(Array.from({ length: 4 }, worker));
+    pool = { ts: Date.now(), rows: all.filter((r) => allowed(r.domain)), failed };
+    $("rInfo").textContent = `Scanned ${last} pages: ${nf.format(pool.rows.length)} domains` + (failed ? ` (${failed} pages failed)` : "");
+    $("rBar").style.width = "100%";
+  })().finally(() => { scanning = null; });
+  return scanning;
+}
+
+function newName() {
+  const style = $("rStyle").value;
+  for (let i = 0; i < 20; i++) {
+    const sub = genSubdomain(Math.random, style);
+    if (allowed(sub)) return sub;
+  }
+  return genSubdomain(Math.random, "one");
+}
+
+function showPicked() {
+  const box = $("rResult");
+  if (!picked) { box.hidden = true; return; }
+  box.hidden = false;
+  $("rHost").textContent = `${picked.sub}.${picked.row.domain}`;
+  $("rDetail").textContent = `${picked.row.domain}: ${nf.format(picked.row.hosts)} hosts in use` + (picked.row.owner ? ` · owner ${picked.row.owner}` : "") + (picked.row.ageText ? ` · ${picked.row.ageText}` : "");
+}
+
+async function pickRandom() {
+  $("rPick").disabled = true;
+  try {
+    if (!pool || Date.now() - pool.ts > TTL) await scanAll();
+    const row = pickDomain(pool.rows, rangeOf());
+    if (!row) {
+      picked = null;
+      showPicked();
+      $("rInfo").textContent = "No domain has hosts in use in that range. Widen the range.";
+      return;
+    }
+    picked = { row, sub: newName() };
+    showPicked();
+  } catch (e) {
+    handleError(e);
+  } finally { $("rPick").disabled = false; }
+}
+
+$("rPick").onclick = pickRandom;
+$("rAnother").onclick = pickRandom;
+$("rScan").onclick = async () => { pool = null; $("rScan").disabled = true; try { await scanAll(); } catch (e) { handleError(e); } finally { $("rScan").disabled = false; } };
+$("rName").onclick = () => { if (picked) { picked.sub = newName(); showPicked(); } };
+$("rCopy").onclick = async () => {
+  if (!picked) return;
+  try { await navigator.clipboard.writeText($("rHost").textContent); $("rCopy").textContent = "Copied"; } catch { $("rCopy").textContent = "Failed"; }
+  setTimeout(() => { $("rCopy").textContent = "Copy"; }, 1200);
+};
+$("rOpen").onclick = () => { if (picked) open(picked.row.href || "https://freedns.afraid.org/domain/registry/", "_blank", "noopener"); };
 
 (async () => {
   showLogin();
