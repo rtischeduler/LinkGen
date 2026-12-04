@@ -55,38 +55,51 @@ export function isLoginPage(html) {
   return /<input[^>]+type=["']?password/i.test(html);
 }
 
+const HOSTS_RE = /\(\s*([\d,]+)\s+hosts?\s+in\s+use\s*\)/i;
+const AGO_RE = /\d[\d,]*\s+(?:second|minute|hour|day|week|month|year)s?\s+ago/i;
+
+// Pure row builder (testable without a DOM). texts = trimmed text of each cell,
+// linkText/href = the domain anchor if there is one. Returns null if this is not a domain row.
+export function rowFromTexts(texts, linkText = "", href = "", base = REGISTRY) {
+  const all = texts.join(" | ");
+  const hostsMatch = all.match(HOSTS_RE);
+  if (!hostsMatch) return null;
+  const first = texts[0] || "";
+  const domain = clean(linkText || first.replace(HOSTS_RE, "")).toLowerCase();
+  if (!/^[a-z0-9.-]+\.[a-z0-9-]+$/i.test(domain)) return null;
+  const rest = texts.slice(1);
+  const statusIndex = rest.findIndex((t) => /\b(public|private)\b/i.test(t));
+  const status = statusIndex >= 0 ? rest[statusIndex].match(/\b(public|private)\b/i)[1].toLowerCase() : "";
+  const ageText = (all.match(AGO_RE) || [""])[0];
+  const ageDays = /day/i.test(ageText) ? Number(ageText.match(/[\d,]+/)[0].replace(/,/g, "")) : 0;
+  const ownerCell = statusIndex >= 0 ? rest[statusIndex + 1] : "";
+  const owner = ownerCell && !AGO_RE.test(ownerCell) ? ownerCell : "";
+  let url = "";
+  try { url = href ? new URL(href, base).href : ""; } catch {}
+  return { domain, hosts: Number(hostsMatch[1].replace(/,/g, "")), status, owner, ageDays, ageText, href: url };
+}
+
 export function parseRegistry(html) {
   const doc = parse(html);
   const rows = [];
+  let seen = 0;
+  let sample = "";
   for (const tr of doc.querySelectorAll("tr")) {
+    if (tr.querySelector("tr")) continue; // layout row wrapping another table
     const cells = [...tr.children].filter((c) => /^(TD|TH)$/.test(c.tagName));
-    if (cells.length < 4) continue;
-    const first = clean(cells[0].textContent);
-    const hostsMatch = first.match(/\(([\d,]+)\s+hosts?\s+in\s+use\)/i);
-    if (!hostsMatch) continue;
-    const link = cells[0].querySelector("a");
-    const domain = clean(link ? link.textContent : first.replace(hostsMatch[0], "")).toLowerCase();
-    if (!/^[a-z0-9.-]+\.[a-z0-9-]+$/i.test(domain)) continue;
-    const texts = cells.slice(1).map((c) => clean(c.textContent));
-    const statusIndex = texts.findIndex((t) => /^(public|private)$/i.test(t));
-    const status = statusIndex >= 0 ? texts[statusIndex].toLowerCase() : "";
-    const ageText = texts.find((t) => /days? ago/i.test(t)) || "";
-    const ageDays = Number((ageText.match(/([\d,]+)\s+days?/i) || [])[1]?.replace(/,/g, "") || 0);
-    const owner = statusIndex >= 0 && texts[statusIndex + 1] && !/days? ago/i.test(texts[statusIndex + 1]) ? texts[statusIndex + 1] : "";
-    rows.push({
-      domain,
-      hosts: Number(hostsMatch[1].replace(/,/g, "")),
-      status,
-      owner,
-      ageDays,
-      ageText,
-      href: link ? new URL(link.getAttribute("href"), REGISTRY).href : "",
-    });
+    if (cells.length < 3) continue;
+    const texts = cells.map((c) => clean(c.textContent));
+    if (!HOSTS_RE.test(texts.join(" | "))) continue;
+    seen++;
+    if (!sample) sample = texts.join(" | ").slice(0, 300);
+    const link = cells[0].querySelector("a") || tr.querySelector("a");
+    const row = rowFromTexts(texts, link ? link.textContent : "", link ? link.getAttribute("href") : "");
+    if (row) rows.push(row);
   }
   const text = clean(doc.body ? doc.body.textContent : "");
   const total = Number((text.match(/of\s+([\d,]+)\s+total/i) || [])[1]?.replace(/,/g, "") || 0);
   const pages = Number((text.match(/Page\s*of\s+([\d,]+)/i) || text.match(/\(\s*\d+\s+of\s+([\d,]+)\s*\)/i) || [])[1]?.replace(/,/g, "") || 0);
-  return { rows, total, pages };
+  return { rows, total, pages, seen, sample };
 }
 
 export function createFreeDNS({ fetch: send, log = () => {}, cookies = createCookieJar() } = {}) {
@@ -166,7 +179,12 @@ export function createFreeDNS({ fetch: send, log = () => {}, cookies = createCoo
     const result = await request(url);
     if (result.status !== 200) throw new FreeDNSError("Registry page " + page + " returned " + result.status, result.status);
     if (isLoginPage(result.html)) throw new FreeDNSError("Session expired", 401);
-    return parseRegistry(result.html);
+    const parsed = parseRegistry(result.html);
+    if (!parsed.rows.length) {
+      log("[freedns] page", page, "parsed to 0 rows; candidate rows:", parsed.seen, "sample:", parsed.sample, "html length:", result.html.length);
+      throw new FreeDNSError(`Registry page ${page} had no readable domain rows (${parsed.seen} candidates, ${result.html.length} bytes)`, 502);
+    }
+    return parsed;
   }
 
   return { cookies, request, login, logout, registryPage };

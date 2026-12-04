@@ -68,14 +68,14 @@ async function withAuth(fn) {
 
 async function getPage(n) {
   const cached = store.get(PAGE_PREFIX + n);
-  if (cached && Date.now() - cached.ts < TTL) return cached;
+  if (cached && cached.rows && cached.rows.length && Date.now() - cached.ts < TTL) return cached;
   const res = await withAuth(() => dns.registryPage(n));
   const page = {
     ts: Date.now(),
     pages: res.pages,
     total: res.total,
     maxHosts: res.rows.reduce((m, r) => Math.max(m, r.hosts), 0),
-    rows: res.rows.filter((r) => r.status === "public").map((r) => ({ domain: r.domain, hosts: r.hosts, status: r.status, owner: r.owner, ageText: r.ageText, href: r.href })),
+    rows: res.rows.filter((r) => r.status !== "private").map((r) => ({ domain: r.domain, hosts: r.hosts, status: r.status, owner: r.owner, ageText: r.ageText, href: r.href })),
   };
   store.set(PAGE_PREFIX + n, page);
   return page;
@@ -84,7 +84,7 @@ async function getPage(n) {
 async function ensureMeta() {
   if (meta) return meta;
   const cached = store.get(META_KEY);
-  if (cached && Date.now() - cached.ts < TTL && cached.start) return (meta = cached);
+  if (cached && Date.now() - cached.ts < TTL && cached.start && (cached.start > 1 || cached.pages <= 1)) return (meta = cached);
   say("Loading registry…");
   const first = await getPage(1);
   const pages = first.pages || 1;
@@ -115,7 +115,7 @@ function visible() {
   const max = maxText === "" ? Infinity : Number(maxText);
   const least = $("order").value === "least";
   return rows
-    .filter((r) => r.status === "public" && r.hosts > 0 && allowed(r.domain) && (!q || r.domain.includes(q)) && (!(max >= 0) || r.hosts <= max))
+    .filter((r) => r.status !== "private" && r.hosts > 0 && allowed(r.domain) && (!q || r.domain.includes(q)) && (!(max >= 0) || r.hosts <= max))
     .sort((a, b) => (least ? a.hosts - b.hosts : b.hosts - a.hosts) || b.domain.length - a.domain.length || a.domain.localeCompare(b.domain));
 }
 
