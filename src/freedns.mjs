@@ -79,6 +79,17 @@ export function rowFromTexts(texts, linkText = "", href = "", base = REGISTRY) {
   return { domain, hosts: Number(hostsMatch[1].replace(/,/g, "")), status, owner, ageDays, ageText, href: url };
 }
 
+// Counts used to find the last page that still has usable (non-private, in-use) domains.
+export function pageStats(rows) {
+  const usable = rows.filter((r) => r.status !== "private");
+  return {
+    all: rows.length,
+    priv: rows.length - usable.length,
+    zero: usable.filter((r) => r.hosts === 0).length,
+    maxHosts: usable.reduce((m, r) => Math.max(m, r.hosts), 0),
+  };
+}
+
 export function parseRegistry(html) {
   const doc = parse(html);
   const rows = [];

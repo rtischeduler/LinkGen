@@ -1,13 +1,13 @@
 import { createProxy } from "./proxy.mjs";
-import { createFreeDNS } from "./freedns.mjs";
+import { createFreeDNS, pageStats } from "./freedns.mjs";
 
 const $ = (id) => document.getElementById(id);
 const say = (text) => { $("status").textContent = text; };
 const nf = new Intl.NumberFormat();
 const TTL = 6 * 3600000;
-const META_KEY = "LG_META";
+const META_KEY = "LG_META2";
 const CRED_KEY = "LG_CRED";
-const PAGE_PREFIX = "LG_P";
+const PAGE_PREFIX = "LG_Q";
 
 const BLOCK_ANYWHERE = ["fuck", "fuk", "fck", "shit", "bitch", "cunt", "nigger", "nigga", "faggot", "whore", "slut", "pussy", "bastard", "asshole", "dildo", "wanker", "twat", "bollock", "jackass", "dumbass", "badass", "drug"];
 const BLOCK_WORDS = ["ass", "arse", "damn", "hell", "dick", "dicks", "cock", "cocks", "cum", "piss", "crap", "tits", "fag", "fags", "prick", "douche", "wank"];
@@ -20,7 +20,11 @@ let rows = [];
 let viewToken = 0;
 let relogin = null;
 
-try { localStorage.removeItem("LG_REGISTRY"); } catch {}
+try {
+  localStorage.removeItem("LG_REGISTRY");
+  localStorage.removeItem("LG_META");
+  for (const k of Object.keys(localStorage)) if (/^LG_P\d/.test(k)) localStorage.removeItem(k);
+} catch {}
 
 const store = {
   get(k) { try { return JSON.parse(localStorage.getItem(k)); } catch { return null; } },
@@ -74,7 +78,8 @@ async function getPage(n) {
     ts: Date.now(),
     pages: res.pages,
     total: res.total,
-    maxHosts: res.rows.reduce((m, r) => Math.max(m, r.hosts), 0),
+    stats: pageStats(res.rows),
+    maxHosts: pageStats(res.rows).maxHosts,
     rows: res.rows.filter((r) => r.status !== "private").map((r) => ({ domain: r.domain, hosts: r.hosts, status: r.status, owner: r.owner, ageText: r.ageText, href: r.href })),
   };
   store.set(PAGE_PREFIX + n, page);
@@ -225,7 +230,10 @@ async function showPage(k) {
     const page = await getPage(registryFor(current));
     if (token !== viewToken) return;
     rows = page.rows;
-    renderRows();
+    const empty = !visible().length;
+    const st = page.stats || {};
+    renderRows(empty && !$("search").value.trim() ? `Registry page ${registryFor(current)}: ${st.all || 0} domains read, ${st.priv || 0} private, ${st.zero || 0} with 0 hosts in use, ${rows.length} public kept. Nothing usable here; try Most used first or another page.` : "");
+    if (empty) console.warn("[linkgen] empty page", registryFor(current), st);
     renderPager();
     $("bar").style.width = "100%";
     say("Signed in");

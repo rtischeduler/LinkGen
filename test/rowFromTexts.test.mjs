@@ -22,3 +22,9 @@ test("tolerates status inside a longer cell and age in other units", () => {
 test("ignores non-domain rows", () => {
   assert.equal(rowFromTexts(["Home", "Login", "Help"]), null);
 });
+
+import { pageStats } from "../src/freedns.mjs";
+test("pageStats ignores private rows when finding max hosts", () => {
+  const st = pageStats([{ status: "private", hosts: 50 }, { status: "public", hosts: 0 }, { status: "", hosts: 3 }]);
+  assert.deepEqual(st, { all: 3, priv: 1, zero: 1, maxHosts: 3 });
+});
