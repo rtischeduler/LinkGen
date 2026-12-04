@@ -70,6 +70,7 @@ td.num, th.num { text-align: right; font-variant-numeric: tabular-nums; }
 .captchaRow { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
 #regCaptcha { background: #fff; border-radius: 6px; padding: 4px; max-width: 100%; }
 #regPanel { display: grid; gap: 10px; border-top: 1px solid var(--line); padding-top: 14px; }
+#regDebug { margin: 0; padding: 10px; background: var(--bg); border: 1px solid var(--line); border-radius: 7px; font-size: 12px; white-space: pre-wrap; word-break: break-all; user-select: all; max-height: 240px; overflow: auto; }
 #regMsg.ok { color: #6bdc8b; }
 #regMsg.err { color: var(--bad); }
 .empty { padding: 30px; text-align: center; color: var(--muted); }
@@ -136,6 +137,7 @@ td.num, th.num { text-align: right; font-variant-numeric: tabular-nums; }
           <label>Type the code<input id="regCode" type="text" autocomplete="off" spellcheck="false"></label>
           <div class="actions"><button id="regSubmit" class="primary" type="submit">Register</button></div>
           <div id="regMsg" class="sub"></div>
+          <pre id="regDebug" hidden></pre>
         </form>
       </div>
     </div>

@@ -285,6 +285,7 @@ async function loadRegisterForm() {
   $("regNewCaptcha").disabled = true;
   $("regSubmit").disabled = true;
   regMsg("Loading FreeDNS form…");
+  $("regDebug").hidden = true;
   try {
     regForm = await withAuth(() => dns.subdomainForm(picked.row.href));
     const img = $("regCaptcha");
@@ -305,6 +306,7 @@ async function loadRegisterForm() {
     console.error(e);
     regForm = null;
     regMsg((e && e.message) || String(e), "err");
+    if (e && e.trail && e.trail.length) { $("regDebug").textContent = e.trail.join("\n"); $("regDebug").hidden = false; }
     $("switchProxy").hidden = false;
   } finally { $("regNewCaptcha").disabled = false; }
 }

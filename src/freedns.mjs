@@ -5,10 +5,11 @@ const UA = (globalThis.navigator && navigator.userAgent) || "Mozilla/5.0 (Window
 const JAR_KEY = "LG_COOKIES";
 
 export class FreeDNSError extends Error {
-  constructor(message, status = 0) {
+  constructor(message, status = 0, trail = []) {
     super(message);
     this.name = "FreeDNSError";
     this.status = status;
+    this.trail = trail;
   }
 }
 
@@ -17,6 +18,7 @@ export function createCookieJar(key = JAR_KEY) {
     try { return new Map(Object.entries(JSON.parse(localStorage.getItem(key)) || {})); } catch { return new Map(); }
   };
   const jar = load();
+  const dropped = [];
   const save = () => {
     try { localStorage.setItem(key, JSON.stringify(Object.fromEntries(jar))); } catch {}
   };
@@ -36,7 +38,7 @@ export function createCookieJar(key = JAR_KEY) {
         if (eq < 1) continue;
         const name = pair.slice(0, eq).trim();
         const value = pair.slice(eq + 1).trim();
-        if (/max-age=0|expires=thu, 01[- ]jan[- ]1970/i.test(line) || value === "" || value === "deleted") jar.delete(name);
+        if (/max-age=0|expires=thu, 01[- ]jan[- ]1970/i.test(line) || value === "" || value === "deleted") { jar.delete(name); dropped.push(name); }
         else jar.set(name, value);
       }
       save();
@@ -44,6 +46,8 @@ export function createCookieJar(key = JAR_KEY) {
     header: () => [...jar.entries()].map(([k, v]) => `${k}=${v}`).join("; "),
     has: (name) => jar.has(name),
     size: () => jar.size,
+    names: () => [...jar.keys()],
+    dropped: () => [...dropped],
     clear() { jar.clear(); save(); },
   };
 }
@@ -290,25 +294,28 @@ export function createFreeDNS({ fetch: send, log = () => {}, cookies = createCoo
   async function subdomainForm(href) {
     const id = domainIdFromHref(href);
     const urls = [...new Set([id && `${SITE}/subdomain/edit.php?edit_domain_id=${id}`, toSite(href)].filter(Boolean))];
+    const trail = [`registry link: ${href}`, `cookies held: ${cookies.names().join(", ") || "none"}; dropped by server: ${cookies.dropped().join(", ") || "none"}`];
     let loginAt = "";
     for (const url of urls) {
       const page = await request(url);
-      if (isLoginPage(page.html)) {
-        loginAt = page.url;
-        log("[freedns] sign-in page instead of form at", url, "->", page.url, "status", page.status, "cookies", cookies.size());
-        continue;
-      }
+      const text = clean(parse(page.html).body?.textContent || "").slice(0, 160);
+      const login = isLoginPage(page.html);
+      trail.push(`GET ${url} -> ${page.url} [${page.status}] ${page.html.length} bytes, sign-in page: ${login}, text: ${text}`);
+      if (login) { loginAt = page.url; continue; }
       const desc = describeSubdomainForm(page.html, page.url);
-      if (!desc) { log("[freedns] no add form at", url, clean(parse(page.html).body?.textContent || "").slice(0, 200)); continue; }
+      if (!desc) continue;
       let captcha = null;
       if (desc.captchaSrc) {
         const img = await request(toSite(desc.captchaSrc), { headers: { Referer: page.url, Accept: "image/*,*/*;q=0.8" }, binary: true });
+        trail.push(`captcha ${desc.captchaSrc} [${img.status}] ${img.bytes ? img.bytes.length : 0} bytes`);
         if (img.status === 200 && img.bytes.length) captcha = { bytes: img.bytes, type: img.type };
       }
       return { url: page.url, desc, captcha };
     }
-    if (loginAt) throw new FreeDNSError("FreeDNS asked for sign-in again at " + loginAt, 401);
-    throw new FreeDNSError("Could not find FreeDNS's add subdomain form for this domain");
+    trail.push(`cookies after: ${cookies.names().join(", ") || "none"}; dropped by server: ${cookies.dropped().join(", ") || "none"}`);
+    log("[freedns] form lookup failed\n" + trail.join("\n"));
+    if (loginAt) throw new FreeDNSError("FreeDNS asked for sign-in again at " + loginAt, 401, trail);
+    throw new FreeDNSError("Could not find FreeDNS's add subdomain form for this domain", 0, trail);
   }
 
   async function saveSubdomain(form, values) {
